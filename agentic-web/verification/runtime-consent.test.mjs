@@ -1,8 +1,8 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { AgentNetwork } from "../dist/runtime/kernel.js";
-import { buildToolTable, dispatchToolCall } from "../dist/runtime/runner.js";
+import { AgentNetwork, parseExternalAgent } from "../dist/runtime/kernel.js";
+import { buildToolTable, dispatchToolCall, safeName } from "../dist/runtime/runner.js";
 
 // Exercise the exact upstream runner shipped by the build, with controlled
 // consent and a fake peer transport. No LLM key, real peer call or browser UI.
@@ -38,7 +38,9 @@ function setup(decision) {
 async function discover(context) {
   const spec = context.network.getAgentSpec(context.frontMan);
   const {toolByName} = await buildToolTable(context, spec, [], "test");
-  const entry = toolByName.get("exercise_review");
+  const name = safeName(parseExternalAgent(peer, origin).agentName);
+  assert.ok(spec.instructions.includes(name), "Concierge must name the actual peer tool");
+  const entry = toolByName.get(name);
   assert.equal(entry?.kind, "remote");
   assert.equal(entry.url, peer);
   return entry;
