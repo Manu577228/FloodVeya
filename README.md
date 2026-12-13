@@ -59,7 +59,7 @@ The full original documentation follows. Existing illustrated section numbers ar
 
 ### Quick navigation
 
-- [Product demonstrations](#product-demo--video-showcase)
+- [Product demonstrations](#product-showcase)
 - [Try the exercise](#experience-hydrogrid-in-90-seconds)
 - [Step-by-step role guide](#step-by-step-role-guide)
 - [Algorithms and worked examples](#algorithmic-engineering-and-decision-intelligence)
