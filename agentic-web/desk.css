@@ -1,1 +1,30 @@
-*{box-sizing:border-box}body{margin:0;background:#f3f7fa;color:#142b3b;font:16px/1.6 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:clamp(18px,4vw,50px)}header{border-bottom:1px solid #b5c7d4;padding-bottom:24px}h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1;margin:12px 0}.eyebrow{font-size:.8rem;letter-spacing:.16em;font-weight:700}a{color:#075985}aside{margin:24px 0;padding:16px;border-left:4px solid #b45309;background:#fff8e8}section{background:white;padding:20px;border:1px solid #c7d8e4;border-radius:12px;margin:20px 0}button{font:inherit;padding:8px 12px;border-radius:6px;border:1px solid #075985;background:#fff;color:#075985;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #0369a1;outline-offset:3px}pre{overflow:auto;max-height:350px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.82rem}
+/* HydroGrid Mission Control — presentation only; runtime owns behavior. */
+:root{color-scheme:dark;--bg:#09090b;--panel:#111113;--raised:#18181b;--line:#303036;--ink:#fafafa;--muted:#a1a1aa;--blue:#60a5fa;--red:#f87171}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1440px;margin:auto;padding:clamp(16px,4vw,56px)}
+main>header{border-bottom:1px solid var(--line);padding:12px 0 32px}
+h1{font-size:clamp(2.6rem,7vw,6rem);line-height:1.02;letter-spacing:-.065em;margin:18px 0;font-weight:750}
+h2{font-size:1.35rem;letter-spacing:-.035em;margin:0 0 12px}
+.eyebrow{font-size:.72rem;letter-spacing:.18em;font-weight:750;color:var(--blue)}
+main>header>p:not(.eyebrow){color:var(--muted);max-width:65ch}
+a{color:var(--blue);text-underline-offset:4px}
+main>header>a{display:inline-block;font-size:.85rem;margin:5px 4px}
+main>aside{margin:24px 0;padding:14px 18px;border:1px solid #54282e;border-left:3px solid var(--red);background:#1c1114;border-radius:6px;color:#f4c8ce;font-size:.86rem}
+main>section{background:var(--panel);padding:clamp(14px,2.5vw,28px);border:1px solid var(--line);border-radius:12px;margin:20px 0;min-width:0}
+main>section>p{color:var(--muted);font-size:.88rem;max-width:85ch}
+#graph,#evidence{font:inherit;font-size:.85rem;font-weight:650;padding:10px 16px;border-radius:7px;border:1px solid #3b526f;background:#142238;color:#bfdbfe;cursor:pointer;margin:4px 4px 4px 0}
+#graph:hover,#evidence:hover{background:#1e3a5f}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+#result{overflow:auto;max-height:350px;white-space:pre-wrap;overflow-wrap:anywhere;font: .8rem/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px;color:#d4d4d8}
+#assistant-status{font: .75rem/1.5 ui-monospace,monospace;color:var(--blue)}
+#agent-app{min-width:0;border:1px solid var(--line);border-radius:10px;padding:clamp(8px,1.5vw,20px);background:var(--bg);color:var(--ink)}
+#agent-app .assistant-panels{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:16px;align-items:start}
+#agent-app [data-ns-slot]{min-width:0}
+#agent-app :is(input,textarea,select){color-scheme:dark;accent-color:#2563eb}
+#agent-app :is(input,textarea,select):not([type=checkbox]):not([type=radio]){background:#18181b;color:#fafafa;border-color:#52525b;border-radius:7px}
+#agent-app button{font-family:inherit;border-radius:7px}
+#agent-app a{color:var(--blue)}
+#agent-app pre{max-width:100%;overflow:auto}
+@media(max-width:800px){#agent-app .assistant-panels{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
