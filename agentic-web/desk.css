@@ -50,11 +50,18 @@ main>section{scroll-margin-top:20px}main>section h2{font-size:clamp(1.6rem,3vw,2
 .desk-footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.68rem}.desk-footer div{display:flex;gap:16px;flex-wrap:wrap}
 @media(max-width:700px){main>header.hero{grid-template-columns:1fr}.hero-index{display:none}.edition{display:none}.navlinks{margin-left:0;gap:14px}.masthead{gap:12px}.hero h1{font-size:clamp(2.3rem,9vw,4rem)}}
 
-/* Runtime palette: generated assistant.css defaults to light; override its documented tokens. */
-#agent-app{--ns-font:Inter,system-ui,sans-serif;--ns-bg:#09090b;--ns-fg:#fafafa;--ns-primary:#1d4ed8;--ns-accent:#1d4ed8;--ns-border:#3f3f46;--ns-panelbg:#18181b;--ns-msgbg:#202024;--ns-muted:#b4b4bd}
-#agent-app .ns-chat{background:var(--ns-bg);color:var(--ns-fg)}
-#agent-app .ns-header{background:var(--ns-panelbg);color:var(--ns-fg)}
+
+/* Hybrid workspace: light conversation and settings, dark agent network. */
+#agent-app{--ns-font:Inter,system-ui,sans-serif;--ns-bg:#ffffff;--ns-fg:#18181b;--ns-primary:#1d4ed8;--ns-accent:#1d4ed8;--ns-border:#d4d4d8;--ns-panelbg:#ffffff;--ns-msgbg:#f4f4f5;--ns-muted:#52525b;color-scheme:light;background:#fff;color:var(--ns-fg)}
+#agent-app .ns-chat,#agent-app .ns-header{background:var(--ns-bg);color:var(--ns-fg)}
+#agent-app .ns-chat{border-radius:10px}
+#agent-app :is(input,textarea,select){color-scheme:light}
+#agent-app :is(input,textarea,select):not([type=checkbox]):not([type=radio]){background:#fff;color:#18181b;border-color:#a1a1aa}
+#agent-app a{color:#1d4ed8}
+#agent-app .ns-w-choice,#agent-app .ns-w-choice:disabled:hover{background:#f4f4f5;color:#18181b}
+#agent-app [data-ns-slot="agents"]{--ns-bg:#111113;--ns-fg:#fafafa;--ns-panelbg:#18181b;--ns-msgbg:#27272a;--ns-border:#52525b;--ns-muted:#b4b4bd;background:#18181b;color:#fafafa;color-scheme:dark;border-radius:10px}
+#agent-app [data-ns-slot="agents"] a{color:#93c5fd}
 #agent-app .ns-consent{background:#fffbeb;color:#292524;color-scheme:light}
 #agent-app .ns-consent a{color:#1d4ed8}
-#agent-app .ns-w-choice{background:var(--ns-panelbg);color:var(--ns-fg)}
-#agent-app .ns-w-choice:disabled:hover{background:var(--ns-panelbg)}
+body > dialog{color-scheme:light;background:#fff;color:#18181b}
+body > dialog a{color:#1d4ed8}
