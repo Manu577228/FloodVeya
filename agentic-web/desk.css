@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
 /* HydroGrid Mission Control — presentation only; runtime owns behavior. */
 :root{color-scheme:dark;--bg:#09090b;--panel:#111113;--raised:#18181b;--line:#303036;--ink:#fafafa;--muted:#a1a1aa;--blue:#60a5fa;--red:#f87171}
 *{box-sizing:border-box}
@@ -28,3 +29,23 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 #agent-app pre{max-width:100%;overflow:auto}
 @media(max-width:800px){#agent-app .assistant-panels{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Editorial command-center layout */
+body{font-family:Inter,system-ui,sans-serif}
+h1,h2,.wordmark{font-family:"Space Grotesk",Inter,system-ui,sans-serif}
+.eyebrow,.edition,.section-label,.hero-index,.desk-footer,#assistant-status,#result{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.masthead{display:flex;align-items:center;gap:20px;border-bottom:1px solid var(--line);padding:0 0 22px;flex-wrap:wrap}
+.wordmark{font-size:1.5rem;font-weight:700;letter-spacing:-.08em;text-decoration:none;color:var(--ink)}
+.wordmark span{color:var(--blue)}.wordmark sup{font:500 .65rem "IBM Plex Mono",monospace;margin-left:5px;color:var(--muted)}
+.edition{font-size:.65rem;color:var(--muted);letter-spacing:.08em;border-left:1px solid var(--line);padding-left:16px}
+.navlinks{margin-left:auto;display:flex;gap:20px;flex-wrap:wrap}.navlinks a,.desk-footer a{font-size:.78rem;color:#d4d4d8;text-decoration:none}.navlinks a:hover,.desk-footer a:hover{color:var(--blue)}
+main>header.hero{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:32px;align-items:center;padding:clamp(30px,5vw,70px) 0}
+.hero h1{font-size:clamp(2.6rem,5.9vw,5.7rem);line-height:1.02;letter-spacing:-.065em;margin:16px 0 24px}.hero h1 span{color:#a1a1aa}
+.hero p:not(.eyebrow){max-width:62ch;color:#b4b4bd;font-size:clamp(.95rem,1.4vw,1.1rem)}
+.signal{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--blue);margin-right:6px}
+.primary-link{display:inline-flex;gap:20px;align-items:center;background:#2563eb;color:white;border-radius:6px;padding:12px 18px;text-decoration:none;font-size:.85rem;font-weight:600;margin-top:12px}.primary-link:hover{background:#1d4ed8}
+.hero-index{display:grid;gap:12px;padding:18px;border:1px solid var(--line);color:#71717a;font-size:.65rem;letter-spacing:.08em}.hero-index svg{width:100%;height:auto}
+.section-label{font-size:.68rem;color:var(--blue);letter-spacing:.12em;margin-bottom:10px}
+main>section{scroll-margin-top:20px}main>section h2{font-size:clamp(1.6rem,3vw,2.25rem);font-weight:600}
+.desk-footer{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.68rem}.desk-footer div{display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:700px){main>header.hero{grid-template-columns:1fr}.hero-index{display:none}.edition{display:none}.navlinks{margin-left:0;gap:14px}.masthead{gap:12px}.hero h1{font-size:clamp(2.3rem,9vw,4rem)}}
