@@ -81,3 +81,14 @@ main>section{box-shadow:0 2px 12px #18181b08}
 #agent-app .ns-consent a{color:#1d4ed8}
 #agent-app .ns-consent :is(input,textarea,select){color-scheme:light;background:#fff;color:#292524}
 body > dialog{--ns-bg:#fff;--ns-fg:#18181b;--ns-panelbg:#fff;--ns-muted:#52525b;--ns-border:#d4d4d8;--ns-primary:#1d4ed8;--ns-accent:#1d4ed8}
+
+/* Agent directory uses a deliberately light, high-contrast surface in both themes. */
+#agent-app [data-ns-slot="agents"]{
+  --ns-bg:#ffffff;--ns-fg:#18181b;--ns-panelbg:#ffffff;
+  --ns-msgbg:#f4f4f5;--ns-muted:#52525b;--ns-border:#d4d4d8;
+  color-scheme:light;background:#ffffff;color:#18181b;
+  border-radius:8px;
+}
+#agent-app [data-ns-slot="agents"] :is(h2,h3,h4,p,span,div,small,strong,code){color:#18181b}
+#agent-app [data-ns-slot="agents"] a{color:#1d4ed8;overflow-wrap:anywhere}
+#agent-app [data-ns-slot="agents"]{overflow-wrap:anywhere}
