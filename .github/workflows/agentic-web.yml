@@ -21,6 +21,8 @@ jobs:
           node-version: 22
       - run: npm test
       - run: npm run build
+      - name: Verify pinned runtime consent boundaries
+        run: node --test verification/runtime-consent.test.mjs
       - uses: actions/upload-artifact@v4
         with:
           name: hydrogrid-agentic-web
