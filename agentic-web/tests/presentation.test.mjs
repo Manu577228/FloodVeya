@@ -22,3 +22,13 @@ test("presentation retains runtime boot, both themes and text-only evidence rend
 });
 
 test("live example prompts and funded mode survive the redesign",()=>{const html=read("index.html"),js=read("site.js"),css=read("desk.css");assert.equal((html.match(/data-prompt=/g)||[]).length,6);assert.match(html,/id="demo-mode"/);assert.match(js,/publisher_funded/);assert.match(js,/input\.value=button\.dataset\.prompt/);assert.match(css,/\.example-grid/);});
+
+test("command center shows grounded historical metrics and responsive navigation",()=>{
+  const html=read("index.html"),js=read("site.js"),css=read("desk.css");
+  for(const id of ["summary-reports","summary-critical","summary-scenarios","overview","trust"])assert.equal(html.split('id="'+id+'"').length,2);
+  assert.match(js,/const summary=evidence\(\)/);
+  assert.match(html,/Conceptual network illustration, not a live map/);
+  assert.match(css,/\.app-shell/);
+  assert.match(css,/@media\(max-width:650px\)/);
+  assert.match(html,/Simulation only\. By design\./);
+});
