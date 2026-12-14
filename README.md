@@ -116,6 +116,8 @@ Free hosting may need about a minute to wake before the first step. The extended
 
 ## Open Agentic Web — Cognizant Open Agentic Web Challenge
 
+**Official directory listing — 14 December 2026 (IST):** HydroGrid Open Agentic Desk is listed in the [Cognizant AI Labs Open Agentic Web directory](https://github.com/cognizant-ai-labs/agentic-web/blob/70125e870b88f244fcd95345fd9346ef393c3be9/docs/agentic_websites.md#L135) following the maintainer-approved and merged [PR #214](https://github.com/cognizant-ai-labs/agentic-web/pull/214). This records public directory inclusion, not a competition award or certification.
+
 **HydroGrid Open Agentic Desk** is a dedicated, deployed extension of HydroGrid 3.0 for the [Cognizant Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/). It preserves the original GFG / Build with Codex application and evidence, adding a portable, browser-executed, read-only agent that grounds disaster exercise questions in public HydroGrid data.
 
 **[Launch Agentic Desk](https://hydrogrid-agentic-desk.vercel.app/)** · [Original HydroGrid 3.0](https://hydrogrid-response.vercel.app/) · [Agent manifest](https://hydrogrid-agentic-desk.vercel.app/agent-manifest.json) · [Portable network JSON](https://hydrogrid-agentic-desk.vercel.app/hydrogrid.network.json) · [Source and setup](agentic-web/README.md) · [Official MVP specification](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md)
