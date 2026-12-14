@@ -20,6 +20,8 @@
 </p>
 
 
+> **For Cognizant Open Agentic Web Challenge reviewers:** The dedicated challenge submission is visually marked in a slate-blue monochrome palette, separate from the original black-and-white HydroGrid / Build with Codex documentation. Jump directly to the [Cognizant challenge section](#open-agentic-web--cognizant-open-agentic-web-challenge), [live Agentic Desk](https://hydrogrid-agentic-desk.vercel.app/), [official directory entry](https://github.com/cognizant-ai-labs/agentic-web/blob/70125e870b88f244fcd95345fd9346ef393c3be9/docs/agentic_websites.md#L135) or [browser evidence](docs/evidence/cognizant/README.md). For live AI testing, configure your own compatible provider key in the Agentic Desk; public evidence buttons do not require a model key. The [ARIA voice guide](https://hydrogrid-voice-guide.vercel.app/) is also available without a visitor API key. All exercise outcomes are synthetic.
+
 <p align="center"><a href="https://hydrogrid-voice-guide.vercel.app/"><img src="docs/assets/aria-voice-guide.svg" width="100%" alt="ARIA — HydroGrid monochrome technical voice guide"></a></p>
 
 ## Meet ARIA — HydroGrid intelligence ambassador
@@ -114,6 +116,8 @@ HydroGrid is an accountable disaster-response prototype for citizens, coordinato
 
 Free hosting may need about a minute to wake before the first step. The extended walkthrough covers a real browser outage, reconnect and deduplication, an exercise flood detour, and a linked shelter check-in. Use Docker if the hosted service is unavailable. [Verified judge walkthrough](docs/demo.md) · [Two-minute demo storyboard](docs/demo-script.md) · [Local quick start](#run-the-demo)
 
+<p align="center"><img src="docs/assets/readme-v3/cognizant-challenge.svg" width="100%" alt="Cognizant Open Agentic Web Challenge — separate HydroGrid Agentic Desk submission"></p>
+
 ## Open Agentic Web — Cognizant Open Agentic Web Challenge
 
 **Official directory listing — 14 December 2026 (IST):** HydroGrid Open Agentic Desk is listed in the [Cognizant AI Labs Open Agentic Web directory](https://github.com/cognizant-ai-labs/agentic-web/blob/70125e870b88f244fcd95345fd9346ef393c3be9/docs/agentic_websites.md#L135) following the maintainer-approved and merged [PR #214](https://github.com/cognizant-ai-labs/agentic-web/pull/214). This records public directory inclusion, not a competition award or certification.
@@ -131,7 +135,7 @@ The original [HydroGrid production website](https://hydrogrid-response.vercel.ap
 2. In the Agentic Desk provider settings, configure your own Groq API key and select the supported model (the developer used `openai/gpt-oss-120b`).
 3. Ask the reproducible route question below or query exercise status, road closures and historical dispatch evidence.
 
-**Access and credentials:** Both website interfaces are publicly deployed, but AI inference currently uses bring-your-own-key (BYOK). Each visitor must supply a compatible provider key; the developer's key is not shared with visitors. Public keyless inference, a server-side Groq proxy and associated usage controls have not been implemented. Do not enter private incident or account information in the agent.
+**Access and credentials (11 December release):** Both website interfaces are publicly deployed, but AI inference currently uses bring-your-own-key (BYOK). Each visitor must supply a compatible provider key; the developer's key is not shared with visitors. At the time of this navigation release, public keyless inference and server-side usage controls were not implemented. The later optional publisher-funded proxy is documented in the [Agentic Desk setup guide](agentic-web/README.md); BYOK remains the default unless funding is explicitly configured. Do not enter private incident or account information in the agent.
 
 | Release check | Recorded result |
 | --- | --- |
@@ -151,7 +155,7 @@ The repeated route response matches the earlier documented deterministic referen
 <summary>Detailed agentic architecture — complete technical diagram</summary>
 
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"darkMode":false,"background":"#ffffff","mainBkg":"#ffffff","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#111111","secondaryColor":"#eeeeee","tertiaryColor":"#f5f5f5","lineColor":"#e05252","textColor":"#111111","fontFamily":"Arial, Helvetica, sans-serif","fontSize":"16px","clusterBkg":"#f5f5f5","clusterBorder":"#333333","edgeLabelBackground":"#ffffff","actorBkg":"#ffffff","actorBorder":"#111111","actorTextColor":"#111111","actorLineColor":"#b77777","signalColor":"#e05252","signalTextColor":"#e05252","labelBoxBkgColor":"#ffffff","labelBoxBorderColor":"#111111","labelTextColor":"#111111","noteBkgColor":"#eeeeee","noteBorderColor":"#333333","noteTextColor":"#111111","activationBkgColor":"#eeeeee","activationBorderColor":"#111111","sequenceNumberColor":"#ffffff","attributeBackgroundColorOdd":"#ffffff","attributeBackgroundColorEven":"#eeeeee"}}}%%
+%%{init: {"theme":"base","themeVariables":{"darkMode":false,"background":"#ffffff","mainBkg":"#ffffff","primaryColor":"#ffffff","primaryTextColor":"#172b45","primaryBorderColor":"#172b45","secondaryColor":"#e7edf4","tertiaryColor":"#f2f5f9","lineColor":"#43638c","textColor":"#172b45","fontFamily":"Arial, Helvetica, sans-serif","fontSize":"16px","clusterBkg":"#f2f5f9","clusterBorder":"#304b6c","edgeLabelBackground":"#ffffff","actorBkg":"#ffffff","actorBorder":"#172b45","actorTextColor":"#172b45","actorLineColor":"#7890ad","signalColor":"#43638c","signalTextColor":"#43638c","labelBoxBkgColor":"#ffffff","labelBoxBorderColor":"#172b45","labelTextColor":"#172b45","noteBkgColor":"#e7edf4","noteBorderColor":"#304b6c","noteTextColor":"#172b45","activationBkgColor":"#e7edf4","activationBorderColor":"#172b45","sequenceNumberColor":"#ffffff","attributeBackgroundColorOdd":"#ffffff","attributeBackgroundColorEven":"#e7edf4"}}}%%
 flowchart TB
     User["Visitor · synthetic exercise only"]
     subgraph Browser["Cognizant browser runtime · separate Vercel site"]
@@ -172,9 +176,9 @@ flowchart TB
     Proxy --> API["Existing HydroGrid Spring Boot API"]
     API --> Store["PostGIS · exercise graph"]
     Git["GitHub · pinned official runtime"] --> CI["Eight tests and official validator"] --> Browser
-    classDef mono fill:#f5f5f5,stroke:#111111,color:#111111,stroke-width:2px
+    classDef mono fill:#f2f5f9,stroke:#172b45,color:#172b45,stroke-width:2px
     class User,UI,Runtime,Tools,Manifest,Graph,Route,Evidence,Model,Proxy,API,Store,Git,CI mono
-    linkStyle default stroke:#e05252,stroke-width:3px
+    linkStyle default stroke:#43638c,stroke-width:3px
 ```
 
 </details>
@@ -271,6 +275,8 @@ Developer captures from 10 December 2026 (IST), showing the deployed Cognizant e
 ### Competition scope
 
 This integration was added separately on 10 December 2026 with ChatGPT assistance; it is not represented as historical Codex CLI evidence. The original HydroGrid implementation, demo and GFG evidence remain distinct. Official validator success and the live test support the technical submission, but organizer eligibility, licensing requirements, cross-event originality rules and final judging are not independently certified.
+
+---
 
 ### HydroGrid in six languages
 
