@@ -92,3 +92,6 @@ body > dialog{--ns-bg:#fff;--ns-fg:#18181b;--ns-panelbg:#fff;--ns-muted:#52525b;
 #agent-app [data-ns-slot="agents"] :is(h2,h3,h4,p,span,div,small,strong,code){color:#18181b}
 #agent-app [data-ns-slot="agents"] a{color:#1d4ed8;overflow-wrap:anywhere}
 #agent-app [data-ns-slot="agents"]{overflow-wrap:anywhere}
+
+/* Live examples: inherit the existing theme for legibility in both modes. */
+.example-prompts{margin:1.2rem 0 1.5rem}.example-prompts[hidden]{display:none}.example-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:8px}.example-grid button{text-align:left;font:inherit;font-size:.86rem;padding:12px 14px;color:inherit;background:transparent;border:1px solid currentColor;border-radius:6px;cursor:pointer}.example-grid button:hover,.example-grid button:focus-visible{outline:2px solid #3b82f6;outline-offset:2px}.example-hint{font-size:.85rem;opacity:.85;margin-top:.65rem}
