@@ -8,3 +8,17 @@ test("read allowlist and credential omission",async()=>{await assert.rejects(rea
 test("HTTP failure",async()=>{await assert.rejects(readPublic("graph",async()=>({ok:false,status:503})));});
 test("comparison uses one shared graph snapshot",async()=>{let calls=0;const r=await compareRoutes({from:"A",to:"C"},async()=>{calls++;return {ok:true,json:async()=>raw};});assert.equal(calls,1);assert.equal(r.closureAware.minutes,5);});
 test("all tools read-only and benchmark tradeoff disclosed",()=>{assert.equal(definitions().length,4);assert.ok(definitions().every(x=>x.effect==="read"));assert.equal(evidence().policies[2].criticalServed,138);assert.ok(evidence().limitations.includes("reduces total"));});
+
+import { registerActions as registerBridge } from "../bridge/bridge-actions.js";
+test("only public evidence button reads are shared with every caller",()=>{
+  const actions=[];
+  registerBridge({register:action=>actions.push(action)});
+  const publicNames=actions.filter(a=>a.callerOrigins.includes("*")).map(a=>a.name).sort();
+  assert.deepEqual(publicNames,["get_dispatch_evidence","get_exercise_graph"]);
+  assert.equal(actions.length,definitions().length);
+  for(const action of actions){
+    assert.equal(action.effect,"read");
+    assert.equal(action.availability,"bridge");
+    if(!publicNames.includes(action.name))assert.deepEqual(action.callerOrigins,[new URL("../bridge/bridge-actions.js",import.meta.url).origin]);
+  }
+});
