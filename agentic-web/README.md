@@ -44,3 +44,18 @@ HydroGrid Open Agentic Desk — https://hydrogrid-agentic-desk.vercel.app/ — r
 ### Public bridge access and grounding limits — 14 December 2026
 
 Following Rayo's crawler feedback, the bridge shares only the graph and benchmark payloads already displayed by the public evidence buttons. Other actions retain exact same-origin restrictions; no operational writes, private data, authenticated reads or broader outbound peer access are introduced. The concierge explicitly discloses its operational, privacy and simulation limits. Automated regression tests cover the bridge permission split and grounding text. Independent live cross-origin verification and any ranking change remain unverified.
+
+## Optional sponsored demo and live example prompts — 14 December 2026
+
+The pinned Cognizant runtime supports publisher-funded inference. The six example buttons prefill the actual chat composer; Send runs the real network, including tools and existing consent gates. No canned model response or new operational capability is added. Default builds remain BYOK. The original HydroGrid application is unaffected.
+
+To enable keyless access on the separate Agentic Desk Vercel project, provision a dedicated, provider-authorized Otari key for alibaba/qwen3.8-flash with a **hard provider-side spending/quota limit** and a dedicated HTTPS Upstash-compatible Redis REST database. Use Vercel's environment settings, never the repository or browser:
+
+- HYDROGRID_DEMO_API_KEY (dedicated provider secret)
+- HYDROGRID_DEMO_REDIS_URL and HYDROGRID_DEMO_REDIS_TOKEN (Redis REST endpoint and secret)
+- HYDROGRID_DEMO_BUDGET_CONFIRMED=1 only after configuring and verifying the hard provider cap
+- HYDROGRID_DEMO_ENABLED=1 to opt in
+
+Set the variables for the intended deployment environment and redeploy. Build-time configuration writes only the public router URL and publisher-funded flag into dist; secrets remain server-side. Preview uses its exact VERCEL_URL hostname. Without all values the build remains BYOK and the proxy refuses requests. The endpoint pins the model and upstream, caps payload and output tokens, rejects browser Authorization and uses atomic Redis reservations across serverless instances: 24 model calls per IP per UTC day, 100 total per day, and 500 total until deliberately replenished. These are model calls, not chat turns; tool/peer steps also consume allowance. Origin filtering is not authentication. Provider cap is mandatory; Redis failures deny inference. Keep the Redis lifetime counter and use a separate capped key; deleting it replenishes the proxy budget. Disable the mode and redeploy if needed. Do not reuse an unrestricted personal API key.
+
+Live acceptance: on the exact deployment hostname, open a clean browser, check settings say the site pays, select a live example and Send; confirm real model/tool results, peer approval/denial, safety refusal, BYOK switching, and rate-limit/error display. Check both themes. Verify provider-side usage and cap. No live sponsored inference claim until these checks pass. Unit tests cover config, request bounds and quota command shape, not actual Redis/provider execution.

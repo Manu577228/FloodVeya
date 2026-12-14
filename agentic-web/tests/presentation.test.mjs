@@ -20,3 +20,5 @@ test("presentation retains runtime boot, both themes and text-only evidence rend
   assert.match(css,/prefers-reduced-motion/);
   assert.match(css,/\.ns-consent/);
 });
+
+test("live example prompts and funded mode survive the redesign",()=>{const html=read("index.html"),js=read("site.js"),css=read("desk.css");assert.equal((html.match(/data-prompt=/g)||[]).length,6);assert.match(html,/id="demo-mode"/);assert.match(js,/publisher_funded/);assert.match(js,/input\.value=button\.dataset\.prompt/);assert.match(css,/\.example-grid/);});
