@@ -199,15 +199,7 @@ The route tool is a browser distance/speed calculation, not the Java dispatch en
 
 The Cognizant edition adds a consent-gated, declarative **Exercise Evidence Reviewer** hosted on a separate HTTPS origin (GitHub raw), pinned to an immutable commit. HydroGrid retrieves public synthetic evidence locally and can ask this peer to review a short summary for unsupported claims and missing assumptions. The peer runs in the caller's browser using the caller-selected inference provider; it is not an independent organization or an independent source of factual verification.
 
-```mermaid
-flowchart LR
-    A["HydroGrid Agentic Desk"] --> B["Public exercise evidence"]
-    B --> C{"Visitor consents?"}
-    C -->|Approve| D["Pinned peer manifest and network"]
-    D --> E["Caller browser executes reviewer"]
-    E --> F["Advisory evidence checklist"]
-    C -->|Decline| G["No peer review"]
-```
+![Consent-gated evidence intelligence — cross-origin architecture and trust boundaries](docs/assets/readme-v3/visual-peer-intelligence.svg)
 
 | Mechanism | Implemented mechanism |
 | --- | --- |
