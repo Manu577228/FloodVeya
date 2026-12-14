@@ -5,15 +5,15 @@
   <img src="docs/assets/readme-v3/hero.svg" width="100%" alt="HydroGrid 3.0 — Every SOS counts. Real-time disaster response and rescue coordination, created and built by Manu Bharadwaj.">
 </p>
 
-<h1 align="center">🌊 HydroGrid 3.0</h1>
+<h1 align="center"><img src="docs/assets/readme-icons/solid/wave.svg" width="32" height="32" align="absmiddle" alt=""> HydroGrid 3.0</h1>
 <h3 align="center">Real-Time Disaster Response and Rescue Coordination Platform</h3>
 <p align="center"><i>Every SOS counts — from an offline citizen report to a human-confirmed rescue, a responder milestone and a shelter bed.</i></p>
 
 <p align="center">
-<a href="https://hydrogrid-response.vercel.app/"><img src="https://img.shields.io/badge/▶_Live_App-dc2626?style=for-the-badge" alt="Live app"></a>
-<a href="https://hydrogrid-agentic-desk.vercel.app/"><img src="https://img.shields.io/badge/🤖_Agentic_Desk-43638c?style=for-the-badge" alt="Agentic Desk"></a>
-<a href="https://hydrogrid-voice-guide.vercel.app/"><img src="https://img.shields.io/badge/🎙️_Talk_to_ARIA-0f766e?style=for-the-badge" alt="ARIA voice guide"></a>
-<a href="https://drive.google.com/file/d/1FmsFFsrT8vD9kF-BMhG-OohGTDQN_t1L/view?usp=drive_link"><img src="https://img.shields.io/badge/🎬_Full_Demo-9333ea?style=for-the-badge" alt="Full demo video"></a>
+<a href="https://hydrogrid-response.vercel.app/"><img src="docs/assets/readme-icons/solid/button-play.svg" width="110" height="28" align="absmiddle" alt="Live app"></a>
+<a href="https://hydrogrid-agentic-desk.vercel.app/"><img src="docs/assets/readme-icons/solid/button-bot.svg" width="145" height="28" align="absmiddle" alt="Agentic Desk"></a>
+<a href="https://hydrogrid-voice-guide.vercel.app/"><img src="docs/assets/readme-icons/solid/button-microphone.svg" width="148" height="28" align="absmiddle" alt="ARIA voice guide"></a>
+<a href="https://drive.google.com/file/d/1FmsFFsrT8vD9kF-BMhG-OohGTDQN_t1L/view?usp=drive_link"><img src="docs/assets/readme-icons/solid/button-film.svg" width="118" height="28" align="absmiddle" alt="Full demo video"></a>
 </p>
 
 <p align="center"><a href="https://github.com/Manu577228/HydroGrid/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://github.com/Manu577228/HydroGrid/actions/workflows/ci.yml/badge.svg?branch=main" alt="HydroGrid checks on main"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-111827" alt="MIT License"></a> <img src="https://img.shields.io/badge/Java-21-b45309" alt="Java 21"> <img src="https://img.shields.io/badge/React-19-0369a1" alt="React 19"> <img src="https://img.shields.io/badge/PostGIS-3.5-312e81" alt="PostGIS 3.5"></p>
@@ -27,9 +27,9 @@
 > [!CAUTION]
 > **HydroGrid is a synthetic practice platform, not an emergency service.** For real emergencies in India, call [112](https://112.gov.in/).
 
-## 🧭 Judges: choose your track
+## <img src="docs/assets/readme-icons/solid/compass.svg" width="24" height="24" align="absmiddle" alt=""> Judges: choose your track
 
-| | 🟥 Build with Codex | 🟦 Cognizant Open Agentic Web |
+| | <img src="docs/assets/readme-icons/solid/code.svg" width="16" height="16" align="absmiddle" alt=""> Build with Codex | <img src="docs/assets/readme-icons/solid/network.svg" width="16" height="16" align="absmiddle" alt=""> Cognizant Open Agentic Web |
 | --- | --- | --- |
 | **Submission** | HydroGrid 3.0 platform | HydroGrid Open Agentic Desk |
 | **Try it** | [Live app](https://hydrogrid-response.vercel.app/) | [Agentic Desk](https://hydrogrid-agentic-desk.vercel.app/) |
@@ -41,7 +41,7 @@
 > - Public evidence buttons and the [ARIA voice guide](https://hydrogrid-voice-guide.vercel.app/) need no visitor API key.
 > - All exercise outcomes are synthetic.
 
-## 📚 Table of contents
+## <img src="docs/assets/readme-icons/solid/books.svg" width="24" height="24" align="absmiddle" alt=""> Table of contents
 
 | Part | Sections |
 | --- | --- |
@@ -71,7 +71,7 @@
 | Review competition evidence | [Codex Evidence Pack](docs/evidence/CODEX_EVIDENCE_PACK.md) · [Cognizant Agentic Web](#open-agentic-web--cognizant-open-agentic-web-challenge) |
 | Reproduce locally | [Complete setup](#complete-setup--from-zero-to-a-working-application) |
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s02.svg" width="100%" alt="Section 2 — Project at a Glance"></p>
 
@@ -134,7 +134,7 @@
 - Live Bengaluru shows independently sourced geographic and environmental information.
 - For an emergency in India, use the official 112 service. [Emergency Response Support System](https://112.gov.in/)
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s03.svg" width="100%" alt="Section 3 — Experience in 90 Seconds"></p>
 
@@ -150,7 +150,7 @@
 - The extended walkthrough covers a real browser outage, reconnect and deduplication, an exercise flood detour, and a linked shelter check-in.
 - Use Docker if the hosted service is unavailable. [Verified judge walkthrough](docs/demo.md) · [Two-minute demo storyboard](docs/demo-script.md) · [Local quick start](#run-the-demo)
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/part-II.svg" width="100%" alt="Part II — Hackathon Tracks"></p>
 
@@ -174,7 +174,7 @@
 
 [Full traceability matrix](docs/evidence/TRACEABILITY_MATRIX.md) · [Submission branch history](https://github.com/Manu577228/HydroGrid/commits/submission-final-audit/) · [Submission checklist](docs/submission-checklist.md)
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s05.svg" width="100%" alt="Section 5 — Development Lifecycle"></p>
 
@@ -220,7 +220,7 @@ flowchart LR
 | [Ship](docs/evidence/lifecycle/07-ship.md) | Connected Vercel to the Render API and Neon-backed state, retaining the combined app. | Verified exact provider revisions, public health, WebSockets and auth. | The Vercel app, Render API and fallback are publicly reachable. |
 | [Automate](docs/evidence/lifecycle/08-automate.md) | Connected pushes and PRs to verification and the approved branch to deployment. | Configured CI and verified migration, event and retry behavior. | Git-triggered Vercel deploy and successful backend and image-release jobs. |
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s06.svg" width="100%" alt="Section 6 — Open Agentic Web"></p>
 
@@ -470,7 +470,7 @@ Developer captures from 10 December 2026 (IST), showing the deployed Cognizant e
 - The original HydroGrid implementation, demo and GFG evidence remain distinct.
 - Official validator success and the live test support the technical submission, but organizer eligibility, licensing requirements, cross-event originality rules and final judging are not independently certified.
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/part-III.svg" width="100%" alt="Part III — The Product"></p>
 
@@ -491,7 +491,7 @@ Developer captures from 10 December 2026 (IST), showing the deployed Cognizant e
 
 The project contribution is the integration of those decisions into a small, reproducible exercise. The ranking rules, shortest-path algorithm, spatial queries, and transaction mechanisms are established techniques.
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s08.svg" width="100%" alt="Section 8 — Product Showcase"></p>
 
@@ -513,7 +513,7 @@ Short walkthroughs from HydroGrid’s original practice workspace (2.0 media ret
 
 [Full screenshot gallery, including light and dark themes](docs/showcase.md)
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s09.svg" width="100%" alt="Section 9 — Role Guide"></p>
 
@@ -565,7 +565,7 @@ Short walkthroughs from HydroGrid’s original practice workspace (2.0 media ret
 - Private device location and agency actions require their own access; they are not part of the anonymous exercise.
 - Never interpret the exercise flood polygons as actual road closures.
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s10.svg" width="100%" alt="Section 10 — Response Loop"></p>
 
@@ -667,7 +667,7 @@ sequenceDiagram
 
 [Dispatch, responder, shelter and real-time diagrams](docs/workflows/README.md) · [Transactional integration tests](backend/src/test/java/com/hydrogrid/HydroGridIntegrationTest.java)
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s11.svg" width="100%" alt="Section 11 — Meet ARIA"></p>
 
@@ -685,7 +685,7 @@ sequenceDiagram
 
 [Original ARIA neural guide](https://hydrogrid-agentic-desk.vercel.app/aria/) · [Agent configuration](docs/aria/agent-config.json) · [Original technical answers](agentic-web/aria/knowledge.mjs)
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/part-IV.svg" width="100%" alt="Part IV — Engineering"></p>
 
@@ -763,7 +763,7 @@ flowchart TB
 
 [Detailed C4 views](docs/architecture/README.md) · [ER and security views](docs/architecture/data-security.md) · [Deployment and CI architecture](docs/architecture/deployment.md) · [Operational sequences](docs/workflows/README.md) · [Stack and engineering trade-offs](docs/engineering.md)
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s13.svg" width="100%" alt="Section 13 — Algorithms"></p>
 
@@ -1098,7 +1098,7 @@ flowchart TB
 
 [Engineering details](docs/engineering.md) · [Backend architecture](docs/architecture/backend.md) · [Benchmark methodology and results](docs/benchmarks.md)
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s14.svg" width="100%" alt="Section 14 — The 3.0 Upgrade"></p>
 
@@ -1120,7 +1120,7 @@ These are synthetic simulation and isolated local test results, not real emergen
 [Measured release evidence](docs/3.0-release-evidence.md) · [Engineering roadmap](HYDROGRID_ROADMAP.md) · [Local monitoring](docs/monitoring.md)
 
 <details>
-<summary>🗺️ <b>View diagram</b></summary>
+<summary><img src="docs/assets/readme-icons/solid/map.svg" width="16" height="16" align="absmiddle" alt=""> <b>View diagram</b></summary>
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"darkMode":false,"background":"#ffffff","mainBkg":"#ffffff","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#111111","secondaryColor":"#eeeeee","tertiaryColor":"#f5f5f5","lineColor":"#e05252","textColor":"#111111","fontFamily":"Arial, Helvetica, sans-serif","fontSize":"16px","clusterBkg":"#f5f5f5","clusterBorder":"#333333","edgeLabelBackground":"#ffffff","actorBkg":"#ffffff","actorBorder":"#111111","actorTextColor":"#111111","actorLineColor":"#b77777","signalColor":"#e05252","signalTextColor":"#e05252","labelBoxBkgColor":"#ffffff","labelBoxBorderColor":"#111111","labelTextColor":"#111111","noteBkgColor":"#eeeeee","noteBorderColor":"#333333","noteTextColor":"#111111","activationBkgColor":"#eeeeee","activationBorderColor":"#111111","sequenceNumberColor":"#ffffff","attributeBackgroundColorOdd":"#ffffff","attributeBackgroundColorEven":"#eeeeee"}}}%%
@@ -1151,7 +1151,7 @@ flowchart LR
 
 </details>
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s15.svg" width="100%" alt="Section 15 — Kafka and Redis"></p>
 
@@ -1164,7 +1164,7 @@ flowchart LR
 ![Optional Kafka and STOMP event paths — conceptual execution trace](docs/assets/readme-v3/visual-streaming-architecture.svg)
 
 <details>
-<summary>🗺️ <b>View diagram</b></summary>
+<summary><img src="docs/assets/readme-icons/solid/map.svg" width="16" height="16" align="absmiddle" alt=""> <b>View diagram</b></summary>
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"darkMode":false,"background":"#ffffff","mainBkg":"#ffffff","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#111111","secondaryColor":"#eeeeee","tertiaryColor":"#f5f5f5","lineColor":"#e05252","textColor":"#111111","fontFamily":"Arial, Helvetica, sans-serif","fontSize":"16px","clusterBkg":"#f5f5f5","clusterBorder":"#333333","edgeLabelBackground":"#ffffff","actorBkg":"#ffffff","actorBorder":"#111111","actorTextColor":"#111111","actorLineColor":"#b77777","signalColor":"#e05252","signalTextColor":"#e05252","labelBoxBkgColor":"#ffffff","labelBoxBorderColor":"#111111","labelTextColor":"#111111","noteBkgColor":"#eeeeee","noteBorderColor":"#333333","noteTextColor":"#111111","activationBkgColor":"#eeeeee","activationBorderColor":"#111111","sequenceNumberColor":"#ffffff","attributeBackgroundColorOdd":"#ffffff","attributeBackgroundColorEven":"#eeeeee"}}}%%
@@ -1233,7 +1233,7 @@ docker compose -f compose.yaml -f compose.streaming.yaml up -d --build --wait
 - See [streaming documentation](docs/streaming.md) for replica configuration, benchmark reproduction and limitations.
 - Do not expose the local broker or cache publicly.
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s16.svg" width="100%" alt="Section 16 — Technology Stack"></p>
 
@@ -1262,7 +1262,7 @@ The stack below distinguishes application dependencies, infrastructure, external
 | Public data | OpenStreetMap, Open-Meteo, NDMA SACHET, Bengaluru Traffic Police via IUDX | Attributed street, weather, bulletin and traffic information |
 | Development assistance | Codex, repository AGENTS.md, recorded MCP workflows | Development lifecycle and traceable engineering evidence |
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/part-V.svg" width="100%" alt="Part V — Evidence"></p>
 
@@ -1329,7 +1329,7 @@ Three workloads and three seeds gave **nine paired runs**, each with a 120-minut
 - The beam advisory serves six more reports than the initial multi-unit policy in these nine synthetic replays, without increasing critical coverage.
 - It is a bounded heuristic, not a globally optimal or automatically executed dispatch policy. [Full results and trade-offs](docs/3.0-release-evidence.md)
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s18.svg" width="100%" alt="Section 18 — Streaming Benchmark"></p>
 
@@ -1359,7 +1359,7 @@ Three workloads and three seeds gave **nine paired runs**, each with a 120-minut
 - Separate CI runs, synthetic bursts and sequential probes limit causal and production-capacity conclusions.
 - Redis cache acceleration remains unmeasured.
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s19.svg" width="100%" alt="Section 19 — Security and Tests"></p>
 
@@ -1408,7 +1408,7 @@ Three workloads and three seeds gave **nine paired runs**, each with a 120-minut
 - No certification or guarantee of security is implied.
 - See [security documentation](docs/security.md) and [testing evidence](docs/testing.md) for existing controls and residual risks.
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/part-VI.svg" width="100%" alt="Part VI — Run It"></p>
 
@@ -1421,7 +1421,7 @@ Three workloads and three seeds gave **nine paired runs**, each with a 120-minut
 **Start here if you have never run HydroGrid before.** Choose one installation path. Docker is recommended because it builds the frontend, Java API and spatial database together. The public demo requires no installation.
 
 <details>
-<summary>🗺️ <b>View diagram</b></summary>
+<summary><img src="docs/assets/readme-icons/solid/map.svg" width="16" height="16" align="absmiddle" alt=""> <b>View diagram</b></summary>
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"darkMode":false,"background":"#ffffff","mainBkg":"#ffffff","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#111111","secondaryColor":"#eeeeee","tertiaryColor":"#f5f5f5","lineColor":"#e05252","textColor":"#111111","fontFamily":"Arial, Helvetica, sans-serif","fontSize":"16px","clusterBkg":"#f5f5f5","clusterBorder":"#333333","edgeLabelBackground":"#ffffff","actorBkg":"#ffffff","actorBorder":"#111111","actorTextColor":"#111111","actorLineColor":"#b77777","signalColor":"#e05252","signalTextColor":"#e05252","labelBoxBkgColor":"#ffffff","labelBoxBorderColor":"#111111","labelTextColor":"#111111","noteBkgColor":"#eeeeee","noteBorderColor":"#333333","noteTextColor":"#111111","activationBkgColor":"#eeeeee","activationBorderColor":"#111111","sequenceNumberColor":"#ffffff","attributeBackgroundColorOdd":"#ffffff","attributeBackgroundColorEven":"#eeeeee"}}}%%
@@ -1516,7 +1516,7 @@ docker compose ps
 - **First run:** Image downloads and compilation may take several minutes.
 
 <details>
-<summary>🗺️ <b>View diagram</b></summary>
+<summary><img src="docs/assets/readme-icons/solid/map.svg" width="16" height="16" align="absmiddle" alt=""> <b>View diagram</b></summary>
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"darkMode":false,"background":"#ffffff","mainBkg":"#ffffff","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#111111","secondaryColor":"#eeeeee","tertiaryColor":"#f5f5f5","lineColor":"#e05252","textColor":"#111111","fontFamily":"Arial, Helvetica, sans-serif","fontSize":"16px","clusterBkg":"#f5f5f5","clusterBorder":"#333333","edgeLabelBackground":"#ffffff","actorBkg":"#ffffff","actorBorder":"#111111","actorTextColor":"#111111","actorLineColor":"#b77777","signalColor":"#e05252","signalTextColor":"#e05252","labelBoxBkgColor":"#ffffff","labelBoxBorderColor":"#111111","labelTextColor":"#111111","noteBkgColor":"#eeeeee","noteBorderColor":"#333333","noteTextColor":"#111111","activationBkgColor":"#eeeeee","activationBorderColor":"#111111","sequenceNumberColor":"#ffffff","attributeBackgroundColorOdd":"#ffffff","attributeBackgroundColorEven":"#eeeeee"}}}%%
@@ -1567,7 +1567,7 @@ curl --fail --silent --show-error --retry 25 --retry-delay 2 --retry-all-errors 
 - **Analytics:** Inspect the simulation and compare policies using the same seeded scenario.
 
 <details>
-<summary>🗺️ <b>View diagram</b></summary>
+<summary><img src="docs/assets/readme-icons/solid/map.svg" width="16" height="16" align="absmiddle" alt=""> <b>View diagram</b></summary>
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"darkMode":false,"background":"#ffffff","mainBkg":"#ffffff","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#111111","secondaryColor":"#eeeeee","tertiaryColor":"#f5f5f5","lineColor":"#e05252","textColor":"#111111","fontFamily":"Arial, Helvetica, sans-serif","fontSize":"16px","clusterBkg":"#f5f5f5","clusterBorder":"#333333","edgeLabelBackground":"#ffffff","actorBkg":"#ffffff","actorBorder":"#111111","actorTextColor":"#111111","actorLineColor":"#b77777","signalColor":"#e05252","signalTextColor":"#e05252","labelBoxBkgColor":"#ffffff","labelBoxBorderColor":"#111111","labelTextColor":"#111111","noteBkgColor":"#eeeeee","noteBorderColor":"#333333","noteTextColor":"#111111","activationBkgColor":"#eeeeee","activationBorderColor":"#111111","sequenceNumberColor":"#ffffff","attributeBackgroundColorOdd":"#ffffff","attributeBackgroundColorEven":"#eeeeee"}}}%%
@@ -1612,7 +1612,7 @@ curl --fail http://127.0.0.1:8080/api/health
 - **Safety:** The overlay is local-only, single broker and unauthenticated. Do not expose it publicly or mix enabled and disabled replicas.
 
 <details>
-<summary>🗺️ <b>View diagram</b></summary>
+<summary><img src="docs/assets/readme-icons/solid/map.svg" width="16" height="16" align="absmiddle" alt=""> <b>View diagram</b></summary>
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"darkMode":false,"background":"#ffffff","mainBkg":"#ffffff","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#111111","secondaryColor":"#eeeeee","tertiaryColor":"#f5f5f5","lineColor":"#e05252","textColor":"#111111","fontFamily":"Arial, Helvetica, sans-serif","fontSize":"16px","clusterBkg":"#f5f5f5","clusterBorder":"#333333","edgeLabelBackground":"#ffffff","actorBkg":"#ffffff","actorBorder":"#111111","actorTextColor":"#111111","actorLineColor":"#b77777","signalColor":"#e05252","signalTextColor":"#e05252","labelBoxBkgColor":"#ffffff","labelBoxBorderColor":"#111111","labelTextColor":"#111111","noteBkgColor":"#eeeeee","noteBorderColor":"#333333","noteTextColor":"#111111","activationBkgColor":"#eeeeee","activationBorderColor":"#111111","sequenceNumberColor":"#ffffff","attributeBackgroundColorOdd":"#ffffff","attributeBackgroundColorEven":"#eeeeee"}}}%%
@@ -1684,7 +1684,7 @@ npm run dev
 - Open [http://127.0.0.1:5173/](http://127.0.0.1:5173/). Use the exact origin printed by Vite for cookie authentication.
 
 <details>
-<summary>🗺️ <b>View diagram</b></summary>
+<summary><img src="docs/assets/readme-icons/solid/map.svg" width="16" height="16" align="absmiddle" alt=""> <b>View diagram</b></summary>
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"darkMode":false,"background":"#ffffff","mainBkg":"#ffffff","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#111111","secondaryColor":"#eeeeee","tertiaryColor":"#f5f5f5","lineColor":"#e05252","textColor":"#111111","fontFamily":"Arial, Helvetica, sans-serif","fontSize":"16px","clusterBkg":"#f5f5f5","clusterBorder":"#333333","edgeLabelBackground":"#ffffff","actorBkg":"#ffffff","actorBorder":"#111111","actorTextColor":"#111111","actorLineColor":"#b77777","signalColor":"#e05252","signalTextColor":"#e05252","labelBoxBkgColor":"#ffffff","labelBoxBorderColor":"#111111","labelTextColor":"#111111","noteBkgColor":"#eeeeee","noteBorderColor":"#333333","noteTextColor":"#111111","activationBkgColor":"#eeeeee","activationBorderColor":"#111111","sequenceNumberColor":"#ffffff","attributeBackgroundColorOdd":"#ffffff","attributeBackgroundColorEven":"#eeeeee"}}}%%
@@ -1799,7 +1799,7 @@ docker compose -p hydrogrid-monitor -f compose.yaml -f compose.monitoring.yaml d
 - **Normal shutdown retains data.** Named volumes are not removed by these commands.
 - **Destructive reset:** Only add `-v` if you deliberately want to delete that project's local volumes. Check the project name first.
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s21.svg" width="100%" alt="Section 21 — Run the Demo"></p>
 
@@ -1825,7 +1825,7 @@ curl --fail http://127.0.0.1:8080/api/health
 
 [API reference and synthetic examples](docs/api.md) · [Vercel, Render, Neon, and rollback](docs/deployment.md) · [Direct backend health](https://hydrogrid-demo-7v9f.onrender.com/api/health) · [3.0 release evidence](docs/3.0-release-evidence.md) · [Historical 2.0 release notes](docs/release-2.0.md)
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/part-VII.svg" width="100%" alt="Part VII — Reference"></p>
 
@@ -1840,7 +1840,7 @@ curl --fail http://127.0.0.1:8080/api/health
 | [e2e](e2e/) and [deploy](deploy/) | Browser and API regression suites, benchmark runner and startup |
 | [Documentation index](docs/README.md) and [Evidence Pack](docs/evidence/CODEX_EVIDENCE_PACK.md) | Engineering, setup, data sources, verification and judging evidence |
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s23.svg" width="100%" alt="Section 23 — Limitations"></p>
 
@@ -1853,7 +1853,7 @@ curl --fail http://127.0.0.1:8080/api/health
 - Citizen accounts lack email verification and password recovery. Private operator enrollment requires local administrator configuration. Free hosting can sleep. The benchmark and isolated load checks establish prototype behavior.
 - Production extension would require authorized event feeds and operators, verified identity recovery and retention policies, and field validation with an agency. [Security and residual risks](docs/security.md) · [Data attribution and roadmap](docs/attribution.md)
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s24.svg" width="100%" alt="Section 24 — Credits"></p>
 
@@ -1906,5 +1906,5 @@ All fonts are embedded as subsets inside the SVGs (GitHub blocks external web fo
 
 <p align="center"><a href="https://github.com/Manu577228?tab=repositories"><b>Explore my other engineering projects and algorithm repositories</b></a></p>
 
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+<p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
