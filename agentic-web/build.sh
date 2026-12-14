@@ -13,6 +13,7 @@ node scripts/configure-demo.mjs
 cp bridge/bridge-actions.js dist/bridge/
 cp -R aria dist/aria
 cp -R "$skill/runtime" dist/runtime
+node scripts/patch-runtime.mjs
 cp "$skill/templates/assistant.css" dist/assistant.css
 cp "$work/agentic-web-349b090563e414c23acffd620d690e30dfa60952/LICENSE" dist/UPSTREAM-LICENSE
 node "$skill/scripts/build_network.mjs" dist/hydrogrid.hocon --manifest dist/agent-manifest.json
