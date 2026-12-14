@@ -32,3 +32,11 @@ test("command center shows grounded historical metrics and responsive navigation
   assert.match(css,/@media\(max-width:650px\)/);
   assert.match(html,/Simulation only\. By design\./);
 });
+test("chat uses compact supported markup and readable contained tables",()=>{
+  const css=read("desk.css"),net=JSON.parse(read("hydrogrid.hocon"));
+  assert.match(net.tools[0].instructions,/never emit LaTeX delimiters/);
+  assert.match(net.tools[0].instructions,/never label a snapshot with no closures as a hypothetical closure/);
+  assert.match(css,/\.ns-msg\.bot\.ns-rich/);
+  assert.match(css,/\.ns-table-scroll\{max-width:100%;overflow-x:auto/);
+  assert.match(css,/table-layout:auto/);
+});
