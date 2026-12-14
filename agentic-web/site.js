@@ -1,4 +1,10 @@
 import { exerciseGraph,evidence } from "./site-actions.js";
+const fallbackToggle=document.querySelector("#groq-fallback");
+if(fallbackToggle){
+  const key="hydrogrid-groq-fallback";
+  try{fallbackToggle.checked=localStorage.getItem(key)==="1";}catch{}
+  fallbackToggle.addEventListener("change",()=>{try{localStorage.setItem(key,fallbackToggle.checked?"1":"0");}catch{fallbackToggle.checked=false;}});
+}
 const themeToggle=document.querySelector("#theme-toggle");
 if(themeToggle){
   const key="hydrogrid-desk-theme";
