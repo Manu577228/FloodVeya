@@ -44,3 +44,13 @@ test("paired benchmark populations are explicitly shared and reviewer instructio
   const peer = read("peer/exercise_review.network.json").tools[0].instructions;
   assert.match(peer, /Never sum served counts across alternatives/);
 });
+
+test("grounding rules disclose operational and data access limits",()=>{
+  const instructions=read("hydrogrid.hocon").tools[0].instructions;
+  assert.match(instructions,/Grounding rules/);
+  assert.match(instructions,/cannot control physical water or emergency infrastructure/);
+  assert.match(instructions,/read authenticated or private incident data, or perform any write/);
+  assert.match(instructions,/cannot verify live road conditions, guarantee route safety/);
+  assert.match(instructions,/explicit visitor consent/);
+  assert.match(instructions,/never bypass consent/);
+});
