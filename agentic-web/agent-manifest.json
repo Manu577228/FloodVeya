@@ -29,7 +29,7 @@
   "peer_policy": {
     "mode": "closed",
     "deny_origins": [],
-    "note": "Closed policy: one pinned, data-only exercise review network on GitHub raw, subject to visitor consent. No external site actions or writes."
+    "note": "Closed outbound peer policy: one pinned, data-only exercise review network on GitHub raw, subject to visitor consent. No outbound site actions or writes. Inbound graph and benchmark reads match public evidence buttons; other bridge reads stay same-origin."
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",
