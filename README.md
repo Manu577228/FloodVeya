@@ -129,6 +129,8 @@ Free hosting may need about a minute to wake before the first step. The extended
 
 ### Public navigation and judge access — 11 December 2026 (IST)
 
+<p align="center"><img src="docs/assets/readme-v3/cognizant/section-01.svg" width="100%" alt="Judge access &amp; navigation — Cognizant edition"></p>
+
 The original [HydroGrid production website](https://hydrogrid-response.vercel.app/) now includes an **Agentic AI Desk** link in its desktop public navigation and the Intelligence section of its workspace sidebar and mobile navigation drawer. It opens the independent Agentic Desk in a new tab, without changing existing exercise workflows, backend authorization, database configuration or adding frontend dependencies.
 
 1. Open HydroGrid and select **Agentic AI Desk** (on mobile: open the navigation menu, then Intelligence).
@@ -136,6 +138,11 @@ The original [HydroGrid production website](https://hydrogrid-response.vercel.ap
 3. Ask the reproducible route question below or query exercise status, road closures and historical dispatch evidence.
 
 **Access and credentials (11 December release):** Both website interfaces are publicly deployed, but AI inference currently uses bring-your-own-key (BYOK). Each visitor must supply a compatible provider key; the developer's key is not shared with visitors. At the time of this navigation release, public keyless inference and server-side usage controls were not implemented. The later optional publisher-funded proxy is documented in the [Agentic Desk setup guide](agentic-web/README.md); BYOK remains the default unless funding is explicitly configured. Do not enter private incident or account information in the agent.
+
+<p align="center"><img src="docs/assets/readme-v3/cognizant/release-checks.svg" width="100%" alt="Navigation &amp; release checks — original table and source links available immediately below"></p>
+
+<details>
+<summary>Accessible text table and source links — Navigation &amp; release checks</summary>
 
 | Release check | Recorded result |
 | --- | --- |
@@ -145,9 +152,14 @@ The original [HydroGrid production website](https://hydrogrid-response.vercel.ap
 | Repeat agent test | Developer supplied a Groq key and reported matching N01 → N08 results: 7.76 minutes in both scenarios, N01 → N02 → N03 → N08, roads R01, R02, R30 |
 | [Post-merge CI #434](https://github.com/Manu577228/HydroGrid/actions/runs/48634519896) | Final outcome not recorded in this navigation update |
 
+</details>
+
+
 The repeated route response matches the earlier documented deterministic reference; it is a developer-reported functional check, not independent inspection of raw model tool calls or proof of keyless public inference.
 
 ### Architecture and implementation
+
+<p align="center"><img src="docs/assets/readme-v3/cognizant/section-02.svg" width="100%" alt="Architecture &amp; implementation — Cognizant edition"></p>
 
 ![Open Agentic Web — illustrated execution trace](docs/assets/readme-v3/visual-agentic-architecture.svg)
 
@@ -188,6 +200,11 @@ flowchart TB
 - Real model exercised by the developer: `openai/gpt-oss-120b`, on 10 December 2026 (IST); no mock inference in that session.
 - Dedicated HTTPS Vercel deployment from [merge commit 7fc6d40](https://github.com/Manu577228/HydroGrid/commit/7fc6d40c4f4f01bb9054baff403b145179e864c9). Production and original HydroGrid are separate projects.
 
+<p align="center"><img src="docs/assets/readme-v3/cognizant/website-actions.svg" width="100%" alt="Grounded website actions — original table and source links available immediately below"></p>
+
+<details>
+<summary>Accessible text table and source links — Grounded website actions</summary>
+
 | Website action | Grounded capability |
 | --- | --- |
 | `get_exercise_status` | Public readiness and synthetic-exercise flag |
@@ -195,15 +212,25 @@ flowchart TB
 | `compare_exercise_routes` | Baseline versus closure-aware Dijkstra travel-time estimates on one graph snapshot |
 | `get_dispatch_evidence` | Historical paired synthetic simulation results and tradeoffs |
 
+</details>
+
+
 The route tool is a browser distance/speed calculation, not the Java dispatch engine or real navigation advice. No private incidents, GPS, account tokens, dispatch, SOS submissions or shelter writes are exposed. The chosen inference provider receives chat messages and public tool data; users should not put private information into chat. The December 12 release adds an outbound declarative evidence-review peer; approved peer interaction is evidenced by the developer session below, and bridge reads remain restricted to same origin.
 
 ### Cross-origin evidence review — 12 December 2026 (merged and deployed)
+
+<p align="center"><img src="docs/assets/readme-v3/cognizant/section-03.svg" width="100%" alt="Cross-origin evidence review — Cognizant edition"></p>
 
 [Interoperability PR #68](https://github.com/Manu577228/HydroGrid/pull/68) · [Peer network source](agentic-web/peer/exercise_review.network.json) · [Peer manifest](agentic-web/peer/agent-manifest.json) · [Trust-boundary tests](agentic-web/tests/peer.test.mjs)
 
 The Cognizant edition adds a consent-gated, declarative **Exercise Evidence Reviewer** hosted on a separate HTTPS origin (GitHub raw), pinned to an immutable commit. HydroGrid retrieves public synthetic evidence locally and can ask this peer to review a short summary for unsupported claims and missing assumptions. The peer runs in the caller's browser using the caller-selected inference provider; it is not an independent organization or an independent source of factual verification.
 
 ![Consent-gated evidence intelligence — cross-origin architecture and trust boundaries](docs/assets/readme-v3/visual-peer-intelligence.svg)
+
+<p align="center"><img src="docs/assets/readme-v3/cognizant/peer-mechanisms.svg" width="100%" alt="Cross-origin trust &amp; consent — original table and source links available immediately below"></p>
+
+<details>
+<summary>Accessible text table and source links — Cross-origin trust &amp; consent</summary>
 
 | Mechanism | Implemented mechanism |
 | --- | --- |
@@ -214,6 +241,9 @@ The Cognizant edition adds a consent-gated, declarative **Exercise Evidence Revi
 | Build verification | Pinned official partner checker checks public artifacts and CORS; new regression tests check peer configuration |
 | Inference | Existing visitor-provided key; no additional paid service introduced |
 
+</details>
+
+
 **Judge acceptance prompt:** “Read the public dispatch benchmark and ask the exercise review peer to identify unsupported claims in a short synthetic summary. Show the peer's findings separately from HydroGrid's original results.”
 
 Approve the named peer if desired, inspect the developer log for invocation and result, and repeat with consent declined. No real emergency or private incident data should be supplied.
@@ -222,7 +252,14 @@ Approve the named peer if desired, inspect the developer log for invocation and 
 
 #### Live cross-origin browser acceptance — 12 December 2026, approximately 18:20 IST
 
+<p align="center"><img src="docs/assets/readme-v3/cognizant/section-04.svg" width="100%" alt="Live peer acceptance — Cognizant edition"></p>
+
 Developer-supplied browser transcript and three screenshots show the deployed Agentic Desk using **real LLM (openai/gpt-oss-120b)**, four connected website actions, the HydroGrid concierge and the separately hosted Exercise Evidence Reviewer partner network. The transcript records the runtime consent card for `raw.githubusercontent.com`, explicit approval ("Allowed"), and a separate peer-review findings table. The partner panel shows the pinned network at revision `5156cc37742a64674f47815929648df100a1f522`.
+
+<p align="center"><img src="docs/assets/readme-v3/cognizant/peer-acceptance.svg" width="100%" alt="Live peer acceptance evidence — original table and source links available immediately below"></p>
+
+<details>
+<summary>Accessible text table and source links — Live peer acceptance evidence</summary>
 
 | Acceptance check | Observed result |
 | --- | --- |
@@ -233,9 +270,19 @@ Developer-supplied browser transcript and three screenshots show the deployed Ag
 | Raw runtime tool-call trace | Not independently inspected |
 | Peer reasoning accuracy | Partial; one methodological error identified |
 
+</details>
+
+
 **Paired simulation caveat:** The peer correctly identified the critical-priority versus total-served trade-off, but incorrectly treated the policy rows as disjoint populations and summed their served counts (503 critical, 2,631 total). All four alternative policies are evaluated on the same 930 synthetic reports, including 141 critical reports, across nine scenarios. Counts must be compared per policy, not added across policies. This is a peer interpretation error, not evidence of inconsistent benchmark data. The reviewer is advisory and does not independently validate the benchmark or real-world rescue outcomes. On 13 December 2026 (IST), the source-level correction explicitly labeled the shared report population in tool evidence, strengthened the concierge and peer instructions, and updated the immutable peer reference to [b0db13c](https://github.com/Manu577228/HydroGrid/commit/b0db13cb6ab016dc19369425adb2c8458ce32fbf). The regression test covers the shared denominator contract and instruction guardrails. This does not establish model compliance or live consent rejection; rerun the documented browser acceptance checks on the updated deployment. [Reusable integration pattern and acceptance checklist](agentic-web/README.md#paired-benchmark-correctness-and-reusable-integration-pattern--13-december-2026).
 
 ### Live acceptance evidence — 10 December 2026 (IST)
+
+<p align="center"><img src="docs/assets/readme-v3/cognizant/section-05.svg" width="100%" alt="Live acceptance evidence — Cognizant edition"></p>
+
+<p align="center"><img src="docs/assets/readme-v3/cognizant/live-acceptance.svg" width="100%" alt="Live verification evidence — original table and source links available immediately below"></p>
+
+<details>
+<summary>Accessible text table and source links — Live verification evidence</summary>
 
 | Verification | Observed result |
 | --- | --- |
@@ -247,16 +294,29 @@ Developer-supplied browser transcript and three screenshots show the deployed Ag
 | Real browser interaction | Developer screenshots and transcript show real GPT-OSS-120B and four registered actions |
 | Exact route comparison | Independently recomputed from the hosted graph; matches the developer's second response |
 
+</details>
+
+
 **Reproducible route test:** Ask “Compare the route from N01 to N08 using website_compare_exercise_routes. Return the exact tool results, including baseline and closure-aware travel times. Do not estimate.”
+
+<p align="center"><img src="docs/assets/readme-v3/cognizant/route-comparison.svg" width="100%" alt="Deterministic route comparison — original table and source links available immediately below"></p>
+
+<details>
+<summary>Accessible text table and source links — Deterministic route comparison</summary>
 
 | Scenario | Reachable | Minutes | Nodes | Roads |
 | --- | --- | ---: | --- | --- |
 | Baseline | Yes | 7.76 | N01 → N02 → N03 → N08 | R01, R02, R30 |
 | Closure-aware | Yes | 7.76 | N01 → N02 → N03 → N08 | R01, R02, R30 |
 
+</details>
+
+
 The hosted graph had zero blocked roads, so the identical results are expected. The assistant's earlier broad answer estimated 4–5 minutes for this pair, inconsistent with the deterministic result; the exact follow-up corrects that estimate. Raw LLM tool-call traces, behavior under nonzero hosted closures, independent signed-out access and external peer interoperability remain unverified. Screenshots show the actual developer session, not proof of every runtime behavior.
 
 ### Screenshot evidence — real browser session
+
+<p align="center"><img src="docs/assets/readme-v3/cognizant/section-06.svg" width="100%" alt="Original browser evidence — Cognizant edition"></p>
 
 Developer captures from 10 December 2026 (IST), showing the deployed Cognizant edition with a real model and its connected tools. [Original captures and evidence notes](docs/evidence/cognizant/README.md).
 
@@ -273,6 +333,8 @@ Developer captures from 10 December 2026 (IST), showing the deployed Cognizant e
 <p align="center"><em>Figure 3 — Exact N01 to N08 route comparison — 7.76 minutes in both scenarios.</em></p>
 
 ### Competition scope
+
+<p align="center"><img src="docs/assets/readme-v3/cognizant/section-07.svg" width="100%" alt="Competition scope — Cognizant edition"></p>
 
 This integration was added separately on 10 December 2026 with ChatGPT assistance; it is not represented as historical Codex CLI evidence. The original HydroGrid implementation, demo and GFG evidence remain distinct. Official validator success and the live test support the technical submission, but organizer eligibility, licensing requirements, cross-event originality rules and final judging are not independently certified.
 
