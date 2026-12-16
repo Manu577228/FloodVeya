@@ -7,7 +7,7 @@ This page distinguishes **recorded Codex actions** from **repository engineering
 | Capability / engineering method | Evidence and fit | Evidence status |
 | --- | --- | --- |
 | Persistent repository instructions | [AGENTS.md](../../AGENTS.md) establishes commands, scope, evidence and release boundaries; useful across multi-layer changes | Public source; historical usage recorded below |
-| Repository inspection and planning | [PR #41](https://github.com/Manu577228/FloodVeya/pull/41) roadmap and [roadmap](../../HYDROGRID_ROADMAP.md) establish sequencing and constraints | Public artifact; new session actions unverified |
+| Repository inspection and planning | [PR #41](https://github.com/Manu577228/FloodVeya/pull/41) roadmap and [roadmap](../../FLOODVEYA_ROADMAP.md) establish sequencing and constraints | Public artifact; new session actions unverified |
 | Scoped implementation | [PR #21](https://github.com/Manu577228/FloodVeya/pull/21), [PR #44](https://github.com/Manu577228/FloodVeya/pull/44), [PR #49](https://github.com/Manu577228/FloodVeya/pull/49), [PR #55](https://github.com/Manu577228/FloodVeya/pull/55) separate Copilot, event consistency and fleet work | Merged artifacts; no inference of new agent delegation |
 | Terminal / test workflows | [recovery script](../../deploy/check-replica-recovery.mjs), [k6 smoke](../../deploy/k6-smoke.js), [CI 47225483839](https://github.com/Manu577228/FloodVeya/actions/runs/47225483839) | Reproducible artifacts; developer-reported local execution distinguished |
 | Review and diagnosis | [PR #23](https://github.com/Manu577228/FloodVeya/pull/23), [PR #32](https://github.com/Manu577228/FloodVeya/pull/32), [PR #43](https://github.com/Manu577228/FloodVeya/pull/43), [PR #50](https://github.com/Manu577228/FloodVeya/pull/50), [PR #58](https://github.com/Manu577228/FloodVeya/pull/58) show scoped fixes and regression/audit work | Public changes; independent Codex review method requires session evidence |
@@ -57,7 +57,7 @@ These entries document capabilities used on FloodVeya and the evidence each prod
 
 ## Original landing artwork
 
-Codex used ImageGen to create a fictional aerial scene. The app renders headline text separately and precaches the optimized scene with its Workbox shell. The [image asset](../../frontend/public/hydrogrid-aerial.webp) and [caching rules](../../frontend/vite.config.ts) are in Git. Product screenshots are captured from the running application.
+Codex used ImageGen to create a fictional aerial scene. The app renders headline text separately and precaches the optimized scene with its Workbox shell. The [image asset](../../frontend/public/floodveya-aerial.webp) and [caching rules](../../frontend/vite.config.ts) are in Git. Product screenshots are captured from the running application.
 
 <details>
 <summary>Recorded ImageGen prompt</summary>

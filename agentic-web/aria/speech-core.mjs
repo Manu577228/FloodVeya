@@ -1,7 +1,7 @@
 export function matchTopic(topics,query,project=''){
 const q=String(query??'').toLowerCase().trim();
 if(!q)return null;
-if(project==='hydrogrid'&&/\b(actual|real|urgent)\b.*\b(emergency|rescue|dispatch)\b|\b(call|dial)\s+112\b|\bdispatch\s+(a|an|the|me|my)\b/.test(q))return topics.find(t=>t.id==='safety');
+if(project==='floodveya'&&/\b(actual|real|urgent)\b.*\b(emergency|rescue|dispatch)\b|\b(call|dial)\s+112\b|\bdispatch\s+(a|an|the|me|my)\b/.test(q))return topics.find(t=>t.id==='safety');
 const stop=new Set('the how what does can you about please explain tell with and for floodveya hydrogrid contextheist aria is are a an of me do it work works'.split(' '));
 const words=[...new Set(q.match(/[a-z0-9]+/g)||[])].filter(w=>!stop.has(w)&&(w.length>2||/^\d+$/.test(w)||w==='ai'||w==='ci'));
 let best=0,winner=null;

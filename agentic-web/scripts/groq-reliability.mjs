@@ -1,4 +1,4 @@
-// HydroGrid-only policy for the direct Groq GPT-OSS transport.
+// FloodVeya-only policy for the direct Groq GPT-OSS transport.
 // Does not touch publisher-funded routes, other providers or API key storage.
 export const FALLBACK_KEY = "hydrogrid-groq-fallback";
 export const HISTORY_CHARS = 6000;

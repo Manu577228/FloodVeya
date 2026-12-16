@@ -305,7 +305,7 @@ def s_allpairs():
             text(d, (x0, 400), 'travel minutes, origin → destination', F('PlaywriteNG', 40), MID, 'la')
             if reuse:
                 pill(d, [1150, 1480, 1640, 1630], 'FIFO replay', F('Isometra', 50))
-                pill(d, [1700, 1480, 2370, 1630], 'HydroGrid replay', F('Isometra', 50))
+                pill(d, [1700, 1480, 2370, 1630], 'FloodVeya replay', F('Isometra', 50))
                 arrow(d, (2050, 1420), (1395, 1480), width=8, partial=t, head=40)
                 arrow(d, (2150, 1420), (2035, 1480), width=8, partial=t, head=40)
         return draw
@@ -584,7 +584,7 @@ def s_seed():
                 text(d, (1875, 1500), 'fixed scenario inputs', F('IndieFlower', 56), INK, 'mm')
             if stage >= 4:
                 pill(d, [120, 1300, 700, 1460], 'FIFO replay', f)
-                pill(d, [760, 1300, 1320, 1460], 'HydroGrid replay', F('Isometra', 46))
+                pill(d, [760, 1300, 1320, 1460], 'FloodVeya replay', F('Isometra', 46))
                 arrow(d, (1380, 1100), (410, 1300), width=8, head=36, partial=t if stage == 4 else 1)
                 arrow(d, (1380, 1100), (1040, 1300), width=8, head=36, partial=t if stage == 4 else 1)
             if stage >= 5:
@@ -596,6 +596,6 @@ def s_seed():
         S(draw=mk(2), log='Split streams: A generates three incidents, B two starting units.'),
         S(draw=mk(3), log='Generated incidents, units and route table become fixed inputs.',
           note='A seed means reproducibility, not real-world prediction.'),
-        S(draw=mk(4), log='FIFO and HydroGrid each replay the very same scenario.'),
+        S(draw=mk(4), log='FIFO and FloodVeya each replay the very same scenario.'),
         S(draw=mk(5), log='Differences come only from the scheduling and matching policies.'),
     ]

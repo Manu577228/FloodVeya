@@ -3,7 +3,7 @@
 ## FloodVeya 3.0 extension — 4 December 2026
 
 - 3.0 addresses larger incidents, multi-unit allocation, interrupted connectivity, operational insight and resilient events while retaining the original synthetic exercise boundary.
-- Citizens need durable reporting; coordinators need feasible advice; responders need consistent mission state; shelter operators need capacity protection. The [roadmap](../../../HYDROGRID_ROADMAP.md) and [PR #41](https://github.com/Manu577228/FloodVeya/pull/41) document the next engineering scope.
+- Citizens need durable reporting; coordinators need feasible advice; responders need consistent mission state; shelter operators need capacity protection. The [roadmap](../../../FLOODVEYA_ROADMAP.md) and [PR #41](https://github.com/Manu577228/FloodVeya/pull/41) document the next engineering scope.
 - Acceptance criteria: scoped data, deterministic eligibility, coordinator confirmation, matched benchmark inputs, clear source provenance and reproducible recovery.
 - No new field research, actual rescues or private Codex prompts were inspected.
 
@@ -65,7 +65,7 @@ flowchart LR
 | Need | Implemented direction | Acceptance evidence |
 | --- | --- | --- |
 | Delayed reports and unstable internet | A service-worker shell and durable action outbox with server acknowledgements. | Queue through a genuine Chromium disconnection and deliver once after reload and reconnect. [Browser tests](../../../e2e/tests/browser.spec.mjs) |
-| Blocked roads, finite equipment and shelter space | Explainable triage, open-edge routing, unit feasibility, explicit approval and separate capacity states. | Prove flood rerouting, no double assignment and no capacity oversubscription under tested races. [PostGIS tests](../../../backend/src/test/java/com/hydrogrid/HydroGridIntegrationTest.java) |
+| Blocked roads, finite equipment and shelter space | Explainable triage, open-edge routing, unit feasibility, explicit approval and separate capacity states. | Prove flood rerouting, no double assignment and no capacity oversubscription under tested races. [PostGIS tests](../../../backend/src/test/java/com/floodveya/FloodVeyaIntegrationTest.java) |
 | Fragmented role handoffs and no reproducible comparison | Read committed events across exercise pages. Replay the same workload with FIFO and urgency-aware dispatch. | Observe a linked workflow and audit history and independently rerun the study, including unfavorable results. [Judge walkthrough](../../demo.md) · [Dispatch study](../../benchmarks.md) |
 | Real-world context and privacy | Bound geography and license sources, gate GPS and operator records, and avoid transmitting actual GPS from practice mode. | Inspect coverage and issue timestamps. Use local fixtures for private write checks. [Attribution](../../attribution.md) · [Privacy boundaries](../../security.md) |
 

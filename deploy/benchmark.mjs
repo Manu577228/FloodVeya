@@ -8,7 +8,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                             ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -16,7 +16,7 @@
  *  ║  GITHUB     : https://github.com/Manu577228                      ║
  *  ║  YOUTUBE    : https://www.youtube.com/@code-with-Bharadwaj       ║
  *  ║  PORTFOLIO  : https://manu-bharadwaj-portfolio.vercel.app/       ║
- *  ║  DEPLOYMENT : https://hydrogrid-response.vercel.app/             ║
+ *  ║  DEPLOYMENT : https://floodveya-response.vercel.app/             ║
  *  ║                                                                  ║
  *  ║  © 2026 Manu Bharadwaj. All rights reserved.                     ║
  *  ║                                                                  ║
@@ -26,7 +26,7 @@
 import { randomBytes, randomUUID } from 'node:crypto';
 import { performance } from 'node:perf_hooks';
 
-const base = process.env.HYDROGRID_BASE_URL ?? 'http://127.0.0.1:8080';
+const base = (process.env.FLOODVEYA_BASE_URL ?? process.env.HYDROGRID_BASE_URL) ?? 'http://127.0.0.1:8080';
 const session = randomUUID();
 const request = async (path, body, headers) => {
   const response = await fetch(new URL(path, base), {
@@ -123,7 +123,7 @@ if (process.argv.includes('--study')) {
   console.log(JSON.stringify({ schema: 2, runs }, null, 2));
 } else {
 
-  console.log('# HydroGrid dispatch benchmark');
+  console.log('# FloodVeya dispatch benchmark');
   console.log('');
   console.log('100 synthetic reports, 15 units, 40% flood intensity, and 30% network disruption. The replay horizon is 120 minutes.');
   console.log('');
@@ -131,7 +131,7 @@ if (process.argv.includes('--study')) {
   console.log('| ---: | --- | ---: | ---: | ---: | ---: | ---: |');
   for (const seed of seeds) {
     const result = await request('/api/simulation', { seed, ...inputs }, headers);
-    for (const [label, metrics] of [['FIFO', result.baseline], ['HydroGrid 2.0', result.hydroGrid], ['HydroGrid 3.0', result.hydroGrid3]]) {
+    for (const [label, metrics] of [['FIFO', result.baseline], ['FloodVeya 2.0', result.hydroGrid], ['FloodVeya 3.0', result.hydroGrid3]]) {
       const average = metrics.averageResponseMinutes?.toFixed(2) ?? '—';
       const critical = `${metrics.criticalServed}/${metrics.criticalIncidents}`;
       const utilization = `${metrics.utilizationPercent.toFixed(2)}%`;

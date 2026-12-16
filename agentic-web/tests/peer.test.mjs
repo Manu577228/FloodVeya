@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 const read = name => JSON.parse(readFileSync(new URL("../"+name, import.meta.url), "utf8"));
 test("peer reference is immutable, HTTPS, labeled and closed-policy allowlisted", () => {
-  const network = read("hydrogrid.hocon"), manifest = read("agent-manifest.json");
+  const network = read("floodveya.hocon"), manifest = read("agent-manifest.json");
   const refs = network.tools[0].tools;
   assert.equal(refs.length, 1);
   assert.match(refs[0], /^https:\/\/raw\.githubusercontent\.com\/Manu577228\/FloodVeya\/[a-f0-9]{40}\/agentic-web\/peer\/exercise_review$/);
@@ -38,7 +38,7 @@ test("paired benchmark populations are explicitly shared and reviewer instructio
     assert.ok(row.totalServed <= e.totalReports);
     assert.ok(row.criticalServed <= row.totalServed);
   }
-  const instructions = read("hydrogrid.hocon").tools[0].instructions;
+  const instructions = read("floodveya.hocon").tools[0].instructions;
   assert.match(instructions, /Never add served counts across policies/);
   assert.match(instructions, /do not retry automatically/);
   const peer = read("peer/exercise_review.network.json").tools[0].instructions;
@@ -46,7 +46,7 @@ test("paired benchmark populations are explicitly shared and reviewer instructio
 });
 
 test("grounding rules disclose operational and data access limits",()=>{
-  const instructions=read("hydrogrid.hocon").tools[0].instructions;
+  const instructions=read("floodveya.hocon").tools[0].instructions;
   assert.match(instructions,/Grounding rules/);
   assert.match(instructions,/cannot control physical water or emergency infrastructure/);
   assert.match(instructions,/read authenticated or private incident data, or perform any write/);

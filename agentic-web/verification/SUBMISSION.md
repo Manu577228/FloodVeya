@@ -25,7 +25,7 @@ Open https://floodveya-agentic-desk.vercel.app/ in a fresh browser session. Conf
 
 The organizer directory lists independently maintained tools such as Agent Atlas (https://agent-atlas-phi.vercel.app/) and Agent Customs (https://montbaga.github.io/agent-customs/). Use their documented public site-check UI to examine the FloodVeya network URL. A discovery/conformance result is not a successful agent-to-agent invocation. Do not loosen the same-origin bridge policy or execute unreviewed peer instructions. Obtain actual evidence of a separately maintained agent's consent-gated call before claiming external interoperability.
 
-Network: https://floodveya-agentic-desk.vercel.app/hydrogrid.network.json
+Network: https://floodveya-agentic-desk.vercel.app/floodveya.network.json
 Manifest: https://floodveya-agentic-desk.vercel.app/agent-manifest.json
 
 ## Recording storyboard (target 1:45–1:55, entrant's own narration)
@@ -48,7 +48,7 @@ Keep final duration under two minutes, use your own spoken explanation, and uplo
 Official instructions: https://github.com/cognizant-ai-labs/agentic-web#agentic-websites . The organizer requires a pull request to docs/agentic_websites.md. Replace the team placeholder with the exact Devpost team name before submission.
 
 ```markdown
-|https://floodveya-agentic-desk.vercel.app/|HydroGrid Open Agentic Desk|Read-only synthetic disaster-exercise intelligence: browser-executed agent network with four grounded public actions, deterministic route comparisons and consent-gated evidence review on a separate origin. Visitor-owned model key required.|REPLACE_WITH_DEVPOST_TEAM|[Link](https://floodveya-agentic-desk.vercel.app/hydrogrid.network.json)|
+|https://floodveya-agentic-desk.vercel.app/|FloodVeya Open Agentic Desk|Read-only synthetic disaster-exercise intelligence: browser-executed agent network with four grounded public actions, deterministic route comparisons and consent-gated evidence review on a separate origin. Visitor-owned model key required.|REPLACE_WITH_DEVPOST_TEAM|[Link](https://floodveya-agentic-desk.vercel.app/floodveya.network.json)|
 ```
 
 Do not claim the listing was accepted until the upstream maintainers merge it. Do not claim complete specification conformance merely because the pinned validator passed.

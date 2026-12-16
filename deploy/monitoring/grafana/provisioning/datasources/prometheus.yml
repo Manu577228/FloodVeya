@@ -1,7 +1,7 @@
 apiVersion: 1
 
 datasources:
-  - name: HydroGrid Prometheus
+  - name: FloodVeya Prometheus
     uid: hydrogrid-prometheus
     type: prometheus
     access: proxy

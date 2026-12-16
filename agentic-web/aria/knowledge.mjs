@@ -6,7 +6,7 @@ export const topics = [
     "tag": "PRODUCT",
     "keywords": "overview introduction demo what is innovation floodveya sos citizen rescue workflow",
     "answer": "FloodVeya is a synthetic disaster-response practice platform. A citizen submits an exercise SOS, even with intermittent connectivity. A coordinator inspects explainable triage, eligible units and routes, then explicitly approves dispatch. Responders record milestones and shelter operators manage admission. The database and audit history reflect committed changes. FloodVeya is not an emergency service.",
-    "source": "README.md#experience-hydrogrid-in-90-seconds",
+    "source": "README.md — project walkthrough (archived revision)",
     "url": "https://github.com/Manu577228/FloodVeya/blob/01d58fc5b84eb51305862153c1e616dbd0f9dc46/README.md#experience-hydrogrid-in-90-seconds"
   },
   {
@@ -33,7 +33,7 @@ export const topics = [
     "tag": "ALGORITHMS",
     "keywords": "beam search batch fleet planner lookahead width heuristic critical fastest alternative multi unit",
     "answer": "FleetBatchPlanner preserves the supplied request order. It uses beam width 8 and a lookahead constant of 8 (current request plus up to eight subsequent requests). It expands feasible multi-unit alternatives by excluding individual initially selected units, allowing no extra arrival time for critical incidents and up to two minutes for noncritical incidents, with no increase in allocation count. Rank states by critical coverage, then total coverage, then smaller summed last-arrival time. Retain at most eight states, select the first assignment, remove its units, and repeat. This is a bounded read-only advisory, not a globally optimal solver or a reservation.",
-    "source": "backend/src/main/java/com/hydrogrid/engine/FleetBatchPlanner.java",
+    "source": "FleetBatchPlanner.java — archived algorithm source",
     "url": "https://github.com/Manu577228/FloodVeya/blob/01d58fc5b84eb51305862153c1e616dbd0f9dc46/backend/src/main/java/com/hydrogrid/engine/FleetBatchPlanner.java"
   },
   {
@@ -112,4 +112,4 @@ export const topics = [
 export const sourceRevision = "01d58fc5b84eb51305862153c1e616dbd0f9dc46";
 export {matchTopic} from './speech-core.mjs';
 import {matchTopic} from './speech-core.mjs';
-export function findTopic(query){return matchTopic(topics,query,'hydrogrid');}
+export function findTopic(query){return matchTopic(topics,query,'floodveya');}

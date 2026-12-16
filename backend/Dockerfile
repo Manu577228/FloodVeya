@@ -6,8 +6,8 @@ RUN mvn -B -DskipTests package
 
 FROM eclipse-temurin:21-jre
 WORKDIR /app
-RUN groupadd --system hydrogrid && useradd --system --gid hydrogrid hydrogrid
-COPY --from=build /app/target/hydrogrid-api-0.1.0.jar app.jar
-USER hydrogrid
+RUN groupadd --system floodveya && useradd --system --gid floodveya floodveya
+COPY --from=build /app/target/floodveya-api-0.1.0.jar app.jar
+USER floodveya
 EXPOSE 8080
 ENTRYPOINT ["java", "-XX:MaxRAMPercentage=70", "-XX:+ExitOnOutOfMemoryError", "-jar", "app.jar"]

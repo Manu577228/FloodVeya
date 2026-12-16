@@ -1,4 +1,4 @@
-name: HydroGrid release audit
+name: FloodVeya release audit
 
 on:
   workflow_dispatch:

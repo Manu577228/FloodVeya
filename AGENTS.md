@@ -21,7 +21,7 @@ curl --fail --retry 25 --retry-delay 2 --retry-all-errors http://127.0.0.1:8080/
 (cd e2e && npm ci && npx playwright install chromium && npm test)
 ```
 
-Use a different Compose project and `HYDROGRID_PORT` when another app instance is running. Set `HYDROGRID_BASE_URL` for Playwright when targeting that port. See [setup](docs/setup.md) and [testing](docs/testing.md) for prerequisite versions and local-only private fixtures.
+Use a different Compose project and `FLOODVEYA_PORT` when another app instance is running. Set `FLOODVEYA_BASE_URL` for Playwright when targeting that port. See [setup](docs/setup.md) and [testing](docs/testing.md) for prerequisite versions and local-only private fixtures.
 
 ## Engineering boundaries
 

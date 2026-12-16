@@ -28,7 +28,7 @@ Try: "Read the public dispatch benchmark and ask the exercise review peer to ide
 
 The tool evidence now explicitly marks the comparison as paired alternatives: each policy is evaluated on the same 930 synthetic reports, of which 141 are critical, across nine scenarios. Compare counts and coverage per policy; do not sum outcomes across alternative policies. The concierge and the immutable reviewer revision both enforce this distinction in their instructions. The regression test checks the shared denominator contract and these instruction guardrails. These checks are not proof of model compliance or runtime consent enforcement.
 
-Other website implementers can reuse the pattern in [site-actions.js](site-actions.js), [hydrogrid.hocon](hydrogrid.hocon), [agent-manifest.json](agent-manifest.json), [peer](peer/) and [tests/peer.test.mjs](tests/peer.test.mjs), subject to the repository and upstream license terms. Keep public tool payloads projected to the minimum necessary data; retain an explicit closed peer policy, immutable peer reference and consent boundary. Preserve source attribution and use common population denominators for paired comparisons.
+Other website implementers can reuse the pattern in [site-actions.js](site-actions.js), [floodveya.hocon](floodveya.hocon), [agent-manifest.json](agent-manifest.json), [peer](peer/) and [tests/peer.test.mjs](tests/peer.test.mjs), subject to the repository and upstream license terms. Keep public tool payloads projected to the minimum necessary data; retain an explicit closed peer policy, immutable peer reference and consent boundary. Preserve source attribution and use common population denominators for paired comparisons.
 
 ### Reproducible acceptance checklist
 
@@ -51,10 +51,10 @@ The pinned Cognizant runtime supports publisher-funded inference. The six exampl
 
 To enable keyless access on the separate Agentic Desk Vercel project, provision a dedicated, provider-authorized Otari key for alibaba/qwen3.8-flash with a **hard provider-side spending/quota limit** and a dedicated HTTPS Upstash-compatible Redis REST database. Use Vercel's environment settings, never the repository or browser:
 
-- HYDROGRID_DEMO_API_KEY (dedicated provider secret)
-- HYDROGRID_DEMO_REDIS_URL and HYDROGRID_DEMO_REDIS_TOKEN (Redis REST endpoint and secret)
-- HYDROGRID_DEMO_BUDGET_CONFIRMED=1 only after configuring and verifying the hard provider cap
-- HYDROGRID_DEMO_ENABLED=1 to opt in
+- FLOODVEYA_DEMO_API_KEY (dedicated provider secret)
+- FLOODVEYA_DEMO_REDIS_URL and FLOODVEYA_DEMO_REDIS_TOKEN (Redis REST endpoint and secret)
+- FLOODVEYA_DEMO_BUDGET_CONFIRMED=1 only after configuring and verifying the hard provider cap
+- FLOODVEYA_DEMO_ENABLED=1 to opt in
 
 Set the variables for the intended deployment environment and redeploy. Build-time configuration writes only the public router URL and publisher-funded flag into dist; secrets remain server-side. Preview uses its exact VERCEL_URL hostname. Without all values the build remains BYOK and the proxy refuses requests. The endpoint pins the model and upstream, caps payload and output tokens, rejects browser Authorization and uses atomic Redis reservations across serverless instances: 24 model calls per IP per UTC day, 100 total per day, and 500 total until deliberately replenished. These are model calls, not chat turns; tool/peer steps also consume allowance. Origin filtering is not authentication. Provider cap is mandatory; Redis failures deny inference. Keep the Redis lifetime counter and use a separate capped key; deleting it replenishes the proxy budget. Disable the mode and redeploy if needed. Do not reuse an unrestricted personal API key.
 
@@ -63,3 +63,5 @@ Live acceptance: on the exact deployment hostname, open a clean browser, check s
 ## Groq free-tier resilience
 
 The build applies a small fail-closed FloodVeya integration patch to the pinned runtime. Direct Groq GPT-OSS requests use low reasoning effort, at most 1,600 completion tokens and serial tool calls. Prior complete conversation turns are bounded to 6,000 characters; current messages and tool evidence remain intact. On HTTP 429, retry the rejected model request at most once if the provider exposes a retry-after of at most five seconds; otherwise, for explicit short-term limits, the visitor may opt into a single GPT-OSS 20B fallback on the same Groq endpoint and key. Daily quota errors, non-429 failures, streamed responses and publisher-funded requests are not retried or switched. The provider response and recovery event remain in the developer trace. No complete agent turn or previously executed tool is replayed. The pinned runtime already permits one approved invocation per peer per turn; the concierge instructs against retry after failure or refusal. Free-tier capacity is not guaranteed; large requests or other clients sharing the organization may still hit 429. The existing route tool compares actual snapshot closures, not hypothetical changes. Tests use mocked HTTP, not a real key. See [Groq rate limits](https://console.groq.com/docs/rate-limits) and [API reference](https://console.groq.com/docs/api-reference).
+
+The canonical network is `floodveya.network.json`, with the `floodveya_assistant` front agent. Existing peer clients can continue to call the previous published network path. Existing deployment variable names and sponsored quota keys remain compatible to prevent quota resets.

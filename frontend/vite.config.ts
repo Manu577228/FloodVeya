@@ -28,7 +28,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import { VitePWA } from 'vite-plugin-pwa'
 
-const apiTarget = process.env.HYDROGRID_API_URL || 'http://localhost:8081'
+const apiTarget = process.env.FLOODVEYA_API_URL || process.env.HYDROGRID_API_URL || 'http://localhost:8081'
 
 export default defineConfig({
   plugins: [
@@ -45,8 +45,8 @@ export default defineConfig({
         background_color: '#07111e',
         display: 'standalone',
         icons: [
-          { src: '/icon-hydrogrid-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
-          { src: '/icon-hydrogrid-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+          { src: '/icon-floodveya-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+          { src: '/icon-floodveya-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
         ],
       },
       workbox: {

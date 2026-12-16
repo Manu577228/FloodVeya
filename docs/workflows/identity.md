@@ -49,7 +49,7 @@ sequenceDiagram
   end
 ```
 
-The server calculates against a placeholder BCrypt hash for an unknown email. Active profile requests require the JWT to resolve to a valid account session. Login and registration can reject a request before writing when rate or validation checks fail. [Account endpoint implementation](../../backend/src/main/java/com/hydrogrid/api/AccountController.java)
+The server calculates against a placeholder BCrypt hash for an unknown email. Active profile requests require the JWT to resolve to a valid account session. Login and registration can reject a request before writing when rate or validation checks fail. [Account endpoint implementation](../../backend/src/main/java/com/floodveya/api/AccountController.java)
 
 ## Session restoration
 
@@ -96,7 +96,7 @@ sequenceDiagram
   end
 ```
 
-The account session expires 14 days after creation. Rotation keeps that deadline. The access token expires after up to 10 minutes. Concurrent reuse of the old digest can succeed once because the database updates the matching digest atomically. The browser uses Web Locks when available and a local request queue otherwise. [SQL rotation and profile checks](../../backend/src/main/java/com/hydrogrid/api/AccountStore.java) · [Browser refresh](../../frontend/src/account.tsx)
+The account session expires 14 days after creation. Rotation keeps that deadline. The access token expires after up to 10 minutes. Concurrent reuse of the old digest can succeed once because the database updates the matching digest atomically. The browser uses Web Locks when available and a local request queue otherwise. [SQL rotation and profile checks](../../backend/src/main/java/com/floodveya/api/AccountStore.java) · [Browser refresh](../../frontend/src/account.tsx)
 
 ## Logout
 
@@ -115,7 +115,7 @@ sequenceDiagram
   Note over A,D: Further protected profile calls require an active session
 ```
 
-Logout revokes the current matching session. The protected profile route sends signed-out users to login. Browser-owned exercises and the local outbox have their own credentials. [Logout implementation](../../backend/src/main/java/com/hydrogrid/api/AccountController.java) · [Profile route](../../frontend/src/pages/Account.tsx)
+Logout revokes the current matching session. The protected profile route sends signed-out users to login. Browser-owned exercises and the local outbox have their own credentials. [Logout implementation](../../backend/src/main/java/com/floodveya/api/AccountController.java) · [Profile route](../../frontend/src/pages/Account.tsx)
 
 ## Demo workspace access
 
@@ -138,7 +138,7 @@ sequenceDiagram
   end
 ```
 
-The proof is random and independent of the workspace ID. Both are origin-local browser storage. Knowing the ID alone cannot reopen the workspace. These tokens apply to practice actions. [Demo token issuance](../../backend/src/main/java/com/hydrogrid/api/DemoController.java) · [Ownership and seed](../../backend/src/main/java/com/hydrogrid/store/SessionStore.java) · [Browser credentials](../../frontend/src/api.ts)
+The proof is random and independent of the workspace ID. Both are origin-local browser storage. Knowing the ID alone cannot reopen the workspace. These tokens apply to practice actions. [Demo token issuance](../../backend/src/main/java/com/floodveya/api/DemoController.java) · [Ownership and seed](../../backend/src/main/java/com/floodveya/store/SessionStore.java) · [Browser credentials](../../frontend/src/api.ts)
 
 ## Private field workspace access
 
@@ -161,4 +161,4 @@ sequenceDiagram
   end
 ```
 
-A FIELD token gives access to the shared test board, subject to its access version and expiration. Exercise and operator roles are authorized separately. Location sharing starts with an explicit action. When the configured access changes, version checks invalidate prior tokens. The board is intended for authorized testers. [Field access checks](../../backend/src/main/java/com/hydrogrid/api/FieldController.java) · [GPS workflow](live-data.md#device-permission-and-private-sharing)
+A FIELD token gives access to the shared test board, subject to its access version and expiration. Exercise and operator roles are authorized separately. Location sharing starts with an explicit action. When the configured access changes, version checks invalidate prior tokens. The board is intended for authorized testers. [Field access checks](../../backend/src/main/java/com/floodveya/api/FieldController.java) · [GPS workflow](live-data.md#device-permission-and-private-sharing)

@@ -2,9 +2,9 @@
   "brand": "FloodVeya | Open Agentic Desk",
   "networks": [
     {
-      "name": "hydrogrid",
-      "front_man": "hydrogrid_assistant",
-      "hocon": "./hydrogrid.network.json",
+      "name": "floodveya",
+      "front_man": "floodveya_assistant",
+      "hocon": "./floodveya.network.json",
       "description": "Read public synthetic FloodVeya graph data, compare modeled routes and inspect dispatch evidence. No real emergency operations.",
       "tags": [
         "agentified-website"
@@ -33,8 +33,8 @@
   },
   "agent_mcp": {
     "protocol": "nsdeploy-agent-mcp/v1",
-    "network": "hydrogrid",
-    "front_man": "hydrogrid_assistant",
+    "network": "floodveya",
+    "front_man": "floodveya_assistant",
     "available": false,
     "reason": "Static browser bundle; no public MCP facade."
   },
@@ -45,13 +45,15 @@
     "protocol": "nsdeploy-link/v1",
     "exports": [
       {
-        "network": "hydrogrid",
-        "front_man": "hydrogrid_assistant",
+        "network": "floodveya",
+        "front_man": "floodveya_assistant",
         "aliases": [
+          "floodveya",
+          "floodveya_assistant",
           "hydrogrid",
           "hydrogrid_assistant"
         ],
-        "url": "hydrogrid"
+        "url": "floodveya"
       }
     ],
     "imports": [],

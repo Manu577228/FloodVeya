@@ -86,7 +86,7 @@ export function Overview() {
         <span className="landing-instant">The exercise is available without an account.</span>
       </div>
       <figure className="landing-scene">
-        <img src="/hydrogrid-aerial.webp" width={1774} height={887} alt="Illustration of a flooded canal and road bridge at dusk" fetchPriority="high" />
+        <img src="/floodveya-aerial.webp" width={1774} height={887} alt="Illustration of a flooded canal and road bridge at dusk" fetchPriority="high" />
         <figcaption><MapPinned size={15} aria-hidden="true" /><span>Bengaluru-inspired exercise illustration</span></figcaption>
       </figure>
     </section>

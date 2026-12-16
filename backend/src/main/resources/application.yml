@@ -9,7 +9,7 @@ server:
     include-message: never
 spring:
   application:
-    name: hydrogrid
+    name: floodveya
   mvc:
     problemdetails:
       enabled: true
@@ -18,7 +18,7 @@ spring:
       pool:
         size: 3
   kafka:
-    bootstrap-servers: ${HYDROGRID_KAFKA_BOOTSTRAP:localhost:9092}
+    bootstrap-servers: ${FLOODVEYA_KAFKA_BOOTSTRAP:${HYDROGRID_KAFKA_BOOTSTRAP:localhost:9092}}
     consumer:
       auto-offset-reset: earliest
       enable-auto-commit: false
@@ -37,7 +37,7 @@ spring:
         max.block.ms: 2000
   data:
     redis:
-      url: ${HYDROGRID_REDIS_URL:redis://localhost:6379}
+      url: ${FLOODVEYA_REDIS_URL:${HYDROGRID_REDIS_URL:redis://localhost:6379}}
       timeout: 500ms
       connect-timeout: 500ms
   datasource:
@@ -67,7 +67,7 @@ management:
       discovery:
         enabled: false
       exposure:
-        include: ${HYDROGRID_ACTUATOR_EXPOSURE:health}
+        include: ${FLOODVEYA_ACTUATOR_EXPOSURE:${HYDROGRID_ACTUATOR_EXPOSURE:health}}
   endpoint:
     health:
       show-details: never
@@ -84,13 +84,13 @@ management:
     tracing:
       export:
         enabled: false
-hydrogrid:
-  kafka-enabled: ${HYDROGRID_KAFKA_ENABLED:false}
-  redis-enabled: ${HYDROGRID_REDIS_ENABLED:false}
-  demo-enabled: ${HYDROGRID_DEMO_ENABLED:true}
-  frontend-origin: ${HYDROGRID_FRONTEND_ORIGIN:}
-  additional-frontend-origin: ${HYDROGRID_ADDITIONAL_FRONTEND_ORIGIN:}
-  jwt-secret: ${HYDROGRID_JWT_SECRET:}
-  allow-custom-reports: ${HYDROGRID_ALLOW_CUSTOM_REPORTS:false}
-  field-access-code: ${HYDROGRID_FIELD_ACCESS_CODE:}
-  operator-accounts: ${HYDROGRID_OPERATOR_ACCOUNTS:}
+floodveya:
+  kafka-enabled: ${FLOODVEYA_KAFKA_ENABLED:${HYDROGRID_KAFKA_ENABLED:${hydrogrid.kafka-enabled:false}}}
+  redis-enabled: ${FLOODVEYA_REDIS_ENABLED:${HYDROGRID_REDIS_ENABLED:${hydrogrid.redis-enabled:false}}}
+  demo-enabled: ${FLOODVEYA_DEMO_ENABLED:${HYDROGRID_DEMO_ENABLED:${hydrogrid.demo-enabled:true}}}
+  frontend-origin: ${FLOODVEYA_FRONTEND_ORIGIN:${HYDROGRID_FRONTEND_ORIGIN:${hydrogrid.frontend-origin:}}}
+  additional-frontend-origin: ${FLOODVEYA_ADDITIONAL_FRONTEND_ORIGIN:${HYDROGRID_ADDITIONAL_FRONTEND_ORIGIN:${hydrogrid.additional-frontend-origin:}}}
+  jwt-secret: ${FLOODVEYA_JWT_SECRET:${HYDROGRID_JWT_SECRET:${hydrogrid.jwt-secret:}}}
+  allow-custom-reports: ${FLOODVEYA_ALLOW_CUSTOM_REPORTS:${HYDROGRID_ALLOW_CUSTOM_REPORTS:${hydrogrid.allow-custom-reports:false}}}
+  field-access-code: ${FLOODVEYA_FIELD_ACCESS_CODE:${HYDROGRID_FIELD_ACCESS_CODE:${hydrogrid.field-access-code:}}}
+  operator-accounts: ${FLOODVEYA_OPERATOR_ACCOUNTS:${HYDROGRID_OPERATOR_ACCOUNTS:${hydrogrid.operator-accounts:}}}

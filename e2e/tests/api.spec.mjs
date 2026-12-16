@@ -8,7 +8,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                             ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -127,7 +127,7 @@ test('STOMP delivers new incident events to the correct workspace', async ({ pag
   const citizen = await apiRole(request, session, 'CITIZEN');
   const coordinator = await apiRole(request, session, 'COORDINATOR');
   await page.goto('/');
-  const url = new URL(process.env.HYDROGRID_TEST_WS_URL ?? '/ws', baseURL);
+  const url = new URL((process.env.FLOODVEYA_TEST_WS_URL ?? process.env.HYDROGRID_TEST_WS_URL) ?? '/ws', baseURL);
   if (url.protocol === 'https:') url.protocol = 'wss:';
   if (url.protocol === 'http:') url.protocol = 'ws:';
 

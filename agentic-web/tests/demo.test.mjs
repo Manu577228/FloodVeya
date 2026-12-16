@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { configureManifest, demoConfig, LIMITS, MODEL } from "../demo-config.mjs";
 import { validatedBody, reserve } from "../api/demo/chat/completions.js";
-const env = { VERCEL_ENV: "production", HYDROGRID_DEMO_ENABLED: "1", HYDROGRID_DEMO_BUDGET_CONFIRMED: "1", HYDROGRID_DEMO_API_KEY: "test-secret", HYDROGRID_DEMO_REDIS_URL: "https://quota.example.com", HYDROGRID_DEMO_REDIS_TOKEN: "test-quota-token" };
+const env = { VERCEL_ENV: "production", FLOODVEYA_DEMO_ENABLED: "1", FLOODVEYA_DEMO_BUDGET_CONFIRMED: "1", FLOODVEYA_DEMO_API_KEY: "test-secret", FLOODVEYA_DEMO_REDIS_URL: "https://quota.example.com", FLOODVEYA_DEMO_REDIS_TOKEN: "test-quota-token" };
 test("manifest fails closed without all secrets and explicit budget confirmation", () => {
   for (const key of Object.keys(env)) assert.equal(demoConfig({...env, [key]: ""}), null);
   const manifest = {llm_router:{base_url:"https://api.otari.ai/api/v1",mock:false}};
@@ -31,4 +31,10 @@ test("atomic quota request includes per-IP, global-day and lifetime counters; no
   assert.deepEqual(request.slice(6),[LIMITS.perIpDay,LIMITS.globalDay,LIMITS.lifetime]);
   assert.equal(await reserve(demoConfig(env),"192.0.2.1",async()=>({ok:true,json:async()=>({result:0})})),false);
   await assert.rejects(reserve(demoConfig(env),"192.0.2.1",async()=>({ok:false})));
+});
+
+test("legacy deployment variables remain accepted; canonical opt-out remains fail-closed", () => {
+  const legacy = Object.fromEntries(Object.entries(env).map(([key,value]) => [key.replace(/^FLOODVEYA_/, "HYDROGRID_"),value]));
+  assert.deepEqual(demoConfig(legacy), demoConfig(env));
+  assert.equal(demoConfig({...legacy, FLOODVEYA_DEMO_ENABLED: ""}), null);
 });

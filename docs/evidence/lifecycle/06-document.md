@@ -3,7 +3,7 @@
 ## FloodVeya 3.0 extension — 4 December 2026
 
 - Judge path: [main pack](../CODEX_EVIDENCE_PACK.md), [walkthrough](../../demo.md), [checklist](../../submission-checklist.md).
-- Engineer path: [README](../../../README.md), [roadmap](../../../HYDROGRID_ROADMAP.md), [architecture](../../architecture/README.md), [workflows](../../workflows/README.md).
+- Engineer path: [README](../../../README.md), [roadmap](../../../FLOODVEYA_ROADMAP.md), [architecture](../../architecture/README.md), [workflows](../../workflows/README.md).
 - Verifier path: [release evidence](../../3.0-release-evidence.md), [tests](../../testing.md), [review](../REVIEW_FINDINGS.md), [traceability](../TRACEABILITY_MATRIX.md).
 - Codex provenance: [capabilities](../CAPABILITY_MATRIX.md), [decision log](../MODEL_DECISION_LOG.md), [AGENTS.md](../../../AGENTS.md). Preserve original exact prompts and settings rather than reconstruct new ones.
 - [PR #57](https://github.com/Manu577228/FloodVeya/pull/57) and [PR #59](https://github.com/Manu577228/FloodVeya/pull/59) record roadmap/showcase and README updates. This documentation-only pass distinguishes source, local measurements, deployment and missing session evidence. No new screenshots or transcripts were fabricated.

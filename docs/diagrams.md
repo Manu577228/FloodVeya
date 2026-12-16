@@ -2,7 +2,7 @@
 
 The README contains five overview diagrams. The supporting views show the system, database, security, deployment and engineering workflows in greater detail. All diagrams below were rendered as SVG in Chromium with Mermaid 11.17.2. The standalone SVGs use the same definitions as the two corresponding README diagrams.
 
-[System architecture SVG](assets/hydrogrid-system-architecture.svg) · [Eight-stage lifecycle SVG](assets/hydrogrid-lifecycle.svg) · [Documentation index](README.md)
+[System architecture SVG](assets/floodveya-system-architecture.svg) · [Eight-stage lifecycle SVG](assets/floodveya-lifecycle.svg) · [Documentation index](README.md)
 
 ## README diagrams
 

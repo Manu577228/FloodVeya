@@ -82,7 +82,7 @@ BASE_CSS = """
 
 # ------------------------------------------------------------------ section banners
 SECTIONS = [
- ('Technology stack — what powers HydroGrid 3.0', '⚙', 'React · Java 21 · Spring Boot · PostGIS · Kafka · Redis',
+ ('Technology stack — what powers FloodVeya 3.0', '⚙', 'React · Java 21 · Spring Boot · PostGIS · Kafka · Redis',
   ['ತಂತ್ರಜ್ಞಾನ ಸ್ಟ್ಯಾಕ್', 'तकनीकी स्टैक', 'సాంకేతిక స్టాక్', 'தொழில்நுட்ப அடுக்கு', 'സാങ്കേതിക സ്റ്റാക്ക്']),
  ('Complete setup — from zero to a working application', '⚒', 'Hosted demo · Docker · native development',
   ['ಸಂಪೂರ್ಣ ಸ್ಥಾಪನೆ', 'पूर्ण सेटअप', 'పూర్తి సెటప్', 'முழுமையான அமைப்பு', 'സമ്പൂർണ്ണ സജ്ജീകരണം']),
@@ -90,9 +90,9 @@ SECTIONS = [
   ['ಇಲ್ಲಿಂದ ಪ್ರಾರಂಭಿಸಿ', 'यहाँ से शुरू करें', 'ఇక్కడ ప్రారంభించండి', 'இங்கே தொடங்குங்கள்', 'ഇവിടെ തുടങ്ങുക']),
  ('Product Demo & Video Showcase', '⛳', 'Full walkthrough and presentation',
   ['ಉತ್ಪನ್ನ ಡೆಮೊ ಮತ್ತು ವೀಡಿಯೊ', 'उत्पाद डेमो और वीडियो', 'ఉత్పత్తి డెమో & వీడియో', 'தயாரிப்பு டெமோ & காணொளி', 'ഉൽപ്പന്ന ഡെമോ & വീഡിയോ']),
- ('HydroGrid 3.0 — engineering upgrade', '⚛', 'What changed in the third generation',
+ ('FloodVeya 3.0 — engineering upgrade', '⚛', 'What changed in the third generation',
   ['ಎಂಜಿನಿಯರಿಂಗ್ ಉನ್ನತೀಕರಣ', 'इंजीनियरिंग उन्नयन', 'ఇంజనీరింగ్ అప్‌గ్రేడ్', 'பொறியியல் மேம்பாடு', 'എഞ്ചിനീയറിംഗ് നവീകരണം']),
- ('Experience HydroGrid in 90 Seconds', '⚐', 'The shortest path through the product',
+ ('Experience FloodVeya in 90 Seconds', '⚐', 'The shortest path through the product',
   ['90 ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಅನುಭವಿಸಿ', '90 सेकंड में अनुभव करें', '90 సెకన్లలో అనుభవించండి', '90 வினாடிகளில் அனுபவியுங்கள்', '90 സെക്കൻഡിൽ അനുഭവിക്കൂ']),
  ('Step-by-step role guide', '☸', 'Citizen · Coordinator · Responder · Shelter · Analyst',
   ['ಹಂತ-ಹಂತದ ಪಾತ್ರ ಮಾರ್ಗದರ್ಶಿ', 'चरण-दर-चरण भूमिका मार्गदर्शिका', 'దశల వారీ పాత్ర మార్గదర్శి', 'படிப்படியான பங்கு வழிகாட்டி', 'ഘട്ടം ഘട്ടമായുള്ള റോൾ ഗൈഡ്']),
@@ -163,7 +163,7 @@ def section(i, title, sym, sub, tr):
 # ------------------------------------------------------------------ hero
 def hero():
     W, H = 1600, 640
-    s = SVG(W, H, 'HydroGrid 3.0 — Every SOS counts. Real-time disaster response and rescue coordination.')
+    s = SVG(W, H, 'FloodVeya 3.0 — Every SOS counts. Real-time disaster response and rescue coordination.')
     s.css.append(BASE_CSS + """
 .cyc{opacity:0;animation:cy 15s infinite}
 @keyframes cy{0%{opacity:0}2%{opacity:1}18%{opacity:1}20%{opacity:0}100%{opacity:0}}
@@ -182,8 +182,8 @@ def hero():
               f'<animate attributeName="stroke-opacity" from=".8" to="0" dur="3s" begin="{k}s" repeatCount="indefinite"/></circle>')
     s.raw('<circle cx="1360" cy="190" r="16" fill="#fff"/>')
     s.t('iso', 'SOS', 1360, 250 + 20, 30, '#fff', 'middle')
-    s.t('pw', 'HYDROGRID · VERSION 3.0', 90, 70, 22, '#bdbdbd', cls='fade')
-    s.t('iso', 'HydroGrid 3.0', 84, 210, 120, cls='rise')
+    s.t('pw', 'FLOODVEYA · VERSION 3.0', 90, 70, 22, '#bdbdbd', cls='fade')
+    s.t('iso', 'FloodVeya 3.0', 84, 210, 120, cls='rise')
     s.raw('<path d="M90 240 H1080" stroke="#fff" stroke-width="4" class="draw"/>')
     s.t('pw', 'Every SOS counts.', 90, 300, 40, cls='fade', extra='style="animation-delay:.6s"')
     s.t('pw', 'Real-time disaster response and rescue coordination', 90, 348, 24, '#cfcfcf', cls='fade',
@@ -208,7 +208,7 @@ def hero():
 NOTES = {
  'note-setup': 'Docker is the easiest path: it builds the React frontend, the Java API and the PostGIS database together. The hosted demo needs no installation at all.',
  'note-algos': 'Every animation below follows one concrete input all the way to its result. Monochrome, 4K, with the trace on the right and the algorithm name in five Indian languages along the bottom.',
- 'note-safety': 'HydroGrid is a synthetic training exercise. It is not a real emergency service — in an emergency, contact your local authorities.',
+ 'note-safety': 'FloodVeya is a synthetic training exercise. It is not a real emergency service — in an emergency, contact your local authorities.',
  'note-streaming': 'Kafka and Redis are optional. PostgreSQL always stays the authoritative store, and the ordinary exercise never needs either of them.',
 }
 
@@ -247,7 +247,7 @@ def signature():
     s.t('mdh', 'Manu Bharadwaj', W / 2, 165, 130, '#0a0a0a', 'middle')
     s.raw('</g>')
     s.raw('<path d="M220 190 C 420 175, 620 205, 800 182" stroke="#111" stroke-width="2.5" fill="none" class="draw" style="animation-delay:2.6s"/>')
-    s.t('pw', 'Software engineer · HydroGrid creator', W / 2, 238, 22, '#333', 'middle', cls='fade', extra='style="animation-delay:3s"')
+    s.t('pw', 'Software engineer · FloodVeya creator', W / 2, 238, 22, '#333', 'middle', cls='fade', extra='style="animation-delay:3s"')
     s.t('kn', 'ಧನ್ಯವಾದಗಳು', 150, 276, 18, '#555', 'middle', cls='fade', extra='style="animation-delay:3.3s"')
     s.t('hi', 'धन्यवाद', 330, 276, 18, '#555', 'middle', cls='fade', extra='style="animation-delay:3.5s"')
     s.t('te', 'ధన్యవాదాలు', 500, 276, 18, '#555', 'middle', cls='fade', extra='style="animation-delay:3.7s"')
