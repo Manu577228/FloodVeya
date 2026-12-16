@@ -7,7 +7,7 @@
  * ║  █   █ █   █ █  ██ █   █     █   █ █   █ █   █ █  █  █   █ █   █ ██ ██ █   █ █   █  ║
  * ║  █   █ █   █ █   █  ███      ████  █   █ █   █ █   █ █   █ ████  █   █ █   █  ███   ║
  * ║                                                                                     ║
- * ║  HYDROGRID    — Designed & Developed                                                ║
+ * ║  FLOODVEYA    — Designed & Developed                                                ║
  * ║                                                                                     ║
  * ║  AUTHOR    : Manu Bharadwaj                                                         ║
  * ║  GITHUB    : https://github.com/Manu577228                                          ║
@@ -29,7 +29,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -261,7 +261,7 @@ export function DashboardPage() {
       <div className="intel-actions">
         <label className="intel-inline-label">Period <select className="standalone-select" value={hours} onChange={(event) => setHours(Number(event.target.value) as Period)}>{periodOptions.map((value) => <option key={value} value={value}>Last {value} {value === 1 ? 'hour' : 'hours'}</option>)}</select></label>
         <Button size="sm" variant="outline" disabled={offline || dashboard.isFetching} onClick={() => { void dashboard.refetch(); void graph.refetch() }}><RefreshCw size={14} /> Refresh</Button>
-        <Button size="sm" variant="outline" disabled={!data} onClick={() => downloadCsv('hydrogrid-dashboard', reportColumns, [
+        <Button size="sm" variant="outline" disabled={!data} onClick={() => downloadCsv('floodveya-dashboard', reportColumns, [
           ['Period start', data?.since ?? null], ['As of', data?.generatedAt ?? null], ...metrics.map(({ title, value }): [string, string | number | null] => [title, value ?? null]),
         ])}><Download size={14} /> Export summary</Button>
       </div>
@@ -330,7 +330,7 @@ export function DashboardPage() {
         <PanelTitle title="Simulation performance comparison" detail="Compare measured results under identical inputs" icon={<ChartNoAxesCombined size={17} />}
           actions={<Link className="text-link" to="/simulation">Simulation lab <ArrowUpRight size={14} /></Link>} />
         <div className="intel-benchmark-empty">
-          <p>Run the published seed to compare FIFO with HydroGrid dispatch.</p>
+          <p>Run the published seed to compare FIFO with FloodVeya dispatch.</p>
           <Button size="sm" variant="outline" disabled={offline || runComparison.isPending} onClick={() => runComparison.mutate()}><FlaskConical size={15} /> {runComparison.isPending ? 'Running seed 1337' : 'Run seed 1337'}</Button>
         </div>
         <ErrorNotice error={runComparison.error} />

@@ -7,7 +7,7 @@
  * ║  █   █ █   █ █  ██ █   █     █   █ █   █ █   █ █  █  █   █ █   █ ██ ██ █   █ █   █  ║
  * ║  █   █ █   █ █   █  ███      ████  █   █ █   █ █   █ █   █ ████  █   █ █   █  ███   ║
  * ║                                                                                     ║
- * ║  HYDROGRID    — Designed & Developed                                                ║
+ * ║  FLOODVEYA    — Designed & Developed                                                ║
  * ║                                                                                     ║
  * ║  AUTHOR    : Manu Bharadwaj                                                         ║
  * ║  GITHUB    : https://github.com/Manu577228                                          ║
@@ -127,7 +127,7 @@ function CopilotAnswer({ reply, units, explain, canAsk }: {
   const answer = lines.filter((line) => !line.startsWith(legacyPrefix)).join('\n')
   const review = reply.reviewSuggestion ?? lines.find((line) => line.startsWith(legacyPrefix))?.slice(legacyPrefix.length).trim()
   return <div className="copilot-answer">
-    <div className="copilot-author"><Bot size={16} aria-hidden="true" /> HydroGrid intelligence</div>
+    <div className="copilot-author"><Bot size={16} aria-hidden="true" /> FloodVeya intelligence</div>
     <p className="copilot-answer-text">{answer}</p>
     {references.length > 0 && <div className="copilot-answer-section">
       <h3>Referenced incidents</h3>

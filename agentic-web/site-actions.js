@@ -3,7 +3,7 @@ const apiBase = new URL("./api/", import.meta.url);
 export async function readPublic(path, fetcher = fetch) {
   if (!["health","graph"].includes(path)) throw new Error("Unsupported public read");
   const response = await fetcher(new URL(path, apiBase), {method:"GET",credentials:"omit",cache:"no-store",redirect:"error",signal:AbortSignal.timeout(20000)});
-  if (!response.ok) throw new Error("HydroGrid public API unavailable: "+response.status);
+  if (!response.ok) throw new Error("FloodVeya public API unavailable: "+response.status);
   return response.json();
 }
 export function projectGraph(raw) {
@@ -40,10 +40,10 @@ export function shortest(graph,from,to,avoidClosures=true) {
 }
 export async function exerciseGraph(fetcher=fetch){return projectGraph(await readPublic("graph",fetcher));}
 export async function compareRoutes({from,to},fetcher=fetch){const graph=await exerciseGraph(fetcher);return {synthetic:true,method:"Browser distance/speed Dijkstra; undirected exercise roads; not production dispatcher or navigation advice",intensity:graph.intensity,baseline:shortest(graph,from,to,false),closureAware:shortest(graph,from,to,true),source};}
-export const evidence=()=>({synthetic:true,scenarios:9,criticalReports:141,totalReports:930,comparisonDesign:"paired-alternative-policies",policyPopulations:"All four policies evaluate the same 930 synthetic reports, including the same 141 critical reports, across nine scenarios. Policy rows are alternatives, not disjoint cohorts; never sum served counts across policies.",policies:[{name:"FIFO",criticalServed:92,totalServed:670},{name:"HydroGrid 2.0",criticalServed:135,totalServed:659},{name:"Initial 3.0",criticalServed:138,totalServed:648},{name:"Experimental beam",criticalServed:138,totalServed:654}],limitations:"Historical paired synthetic simulations, not actual rescues; critical-priority tradeoff reduces total served vs FIFO.",source:"https://github.com/Manu577228/HydroGrid/blob/main/docs/3.0-release-evidence.md"});
+export const evidence=()=>({synthetic:true,scenarios:9,criticalReports:141,totalReports:930,comparisonDesign:"paired-alternative-policies",policyPopulations:"All four policies evaluate the same 930 synthetic reports, including the same 141 critical reports, across nine scenarios. Policy rows are alternatives, not disjoint cohorts; never sum served counts across policies.",policies:[{name:"FIFO",criticalServed:92,totalServed:670},{name:"FloodVeya 2.0",criticalServed:135,totalServed:659},{name:"Initial 3.0",criticalServed:138,totalServed:648},{name:"Experimental beam",criticalServed:138,totalServed:654}],limitations:"Historical paired synthetic simulations, not actual rescues; critical-priority tradeoff reduces total served vs FIFO.",source:"https://github.com/Manu577228/FloodVeya/blob/main/docs/3.0-release-evidence.md"});
 const empty={type:"object",properties:{},additionalProperties:false};
 export function definitions(){return [
-{name:"get_exercise_status",description:"Read public HydroGrid readiness and synthetic flag only.",effect:"read",inputSchema:empty,execute:async()=>{const h=await readPublic("health");return {status:h.status==="UP"?"UP":"DOWN",synthetic:h.synthetic===true,source};}},
+{name:"get_exercise_status",description:"Read public FloodVeya readiness and synthetic flag only.",effect:"read",inputSchema:empty,execute:async()=>{const h=await readPublic("health");return {status:h.status==="UP"?"UP":"DOWN",synthetic:h.synthetic===true,source};}},
 {name:"get_exercise_graph",description:"Read anonymous exercise nodes, roads and closure IDs; no private or live incident data.",effect:"read",inputSchema:empty,execute:()=>exerciseGraph()},
 {name:"compare_exercise_routes",description:"Compare distance/speed estimates with and without modeled closures using exercise node IDs; not actual navigation.",effect:"read",inputSchema:{type:"object",properties:{from:{type:"string",maxLength:80},to:{type:"string",maxLength:80}},required:["from","to"],additionalProperties:false},execute:args=>compareRoutes(args)},
 {name:"get_dispatch_evidence",description:"Read historical synthetic paired dispatch benchmark with shared denominators; compare policy rows, never add them. Includes limitations.",effect:"read",inputSchema:empty,execute:evidence}

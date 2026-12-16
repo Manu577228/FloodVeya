@@ -7,7 +7,7 @@
  * ║  █   █ █   █ █  ██ █   █     █   █ █   █ █   █ █  █  █   █ █   █ ██ ██ █   █ █   █  ║
  * ║  █   █ █   █ █   █  ███      ████  █   █ █   █ █   █ █   █ ████  █   █ █   █  ███   ║
  * ║                                                                                     ║
- * ║  HYDROGRID    — Designed & Developed                                                ║
+ * ║  FLOODVEYA    — Designed & Developed                                                ║
  * ║                                                                                     ║
  * ║  AUTHOR    : Manu Bharadwaj                                                         ║
  * ║  GITHUB    : https://github.com/Manu577228                                          ║
@@ -29,7 +29,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -84,7 +84,7 @@ export function FieldPanel({ field, board, freshFix, showOnMap }: {
         <div className="live-board-status" role="status">
           <RadioTower size={17} />
           <div><strong>{field.boardFailed ? board ? 'Last received board' : 'Board unavailable' : board ? 'Board connected' : 'Connecting to board…'}</strong>
-            <span>{field.updated ? 'HydroGrid server · ' + bengaluruTime(field.updated) : 'HydroGrid server'}</span></div>
+            <span>{field.updated ? 'FloodVeya server · ' + bengaluruTime(field.updated) : 'FloodVeya server'}</span></div>
         </div>
         <div className="live-field-controls">
           <section aria-label="Share a device location" className="live-field-card">

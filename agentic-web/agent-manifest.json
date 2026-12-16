@@ -1,16 +1,16 @@
 {
-  "brand": "HydroGrid | Open Agentic Desk",
+  "brand": "FloodVeya | Open Agentic Desk",
   "networks": [
     {
       "name": "hydrogrid",
       "front_man": "hydrogrid_assistant",
       "hocon": "./hydrogrid.network.json",
-      "description": "Read public synthetic HydroGrid graph data, compare modeled routes and inspect dispatch evidence. No real emergency operations.",
+      "description": "Read public synthetic FloodVeya graph data, compare modeled routes and inspect dispatch evidence. No real emergency operations.",
       "tags": [
         "agentified-website"
       ],
       "sample_queries": [
-        "Is HydroGrid ready for a synthetic exercise?",
+        "Is FloodVeya ready for a synthetic exercise?",
         "Which exercise roads are blocked?",
         "Compare routes between two exercise nodes.",
         "What does the dispatch benchmark demonstrate?",

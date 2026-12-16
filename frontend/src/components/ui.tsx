@@ -7,7 +7,7 @@
  * ║  █   █ █   █ █  ██ █   █     █   █ █   █ █   █ █  █  █   █ █   █ ██ ██ █   █ █   █  ║
  * ║  █   █ █   █ █   █  ███      ████  █   █ █   █ █   █ █   █ ████  █   █ █   █  ███   ║
  * ║                                                                                     ║
- * ║  HYDROGRID    — Designed & Developed                                                ║
+ * ║  FLOODVEYA    — Designed & Developed                                                ║
  * ║                                                                                     ║
  * ║  AUTHOR    : Manu Bharadwaj                                                         ║
  * ║  GITHUB    : https://github.com/Manu577228                                          ║
@@ -29,7 +29,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -128,7 +128,7 @@ export function ErrorNotice({ error }: { error: unknown }) {
   return <div className="notice notice-error" role="alert"><CircleAlert size={17} /><span>{error instanceof Error ? error.message : String(error)}</span></div>
 }
 
-export function Loading({ label = 'Loading HydroGrid' }: { label?: string }) {
+export function Loading({ label = 'Loading FloodVeya' }: { label?: string }) {
   return <div className="empty-state platform-loading" role="status">
     <span><LoaderCircle className="animate-spin" size={17} aria-hidden="true" />{label}</span>
     <div className="platform-skeleton" aria-hidden="true"><i /><i /></div>

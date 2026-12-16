@@ -7,7 +7,7 @@
  * ║  █   █ █   █ █  ██ █   █     █   █ █   █ █   █ █  █  █   █ █   █ ██ ██ █   █ █   █  ║
  * ║  █   █ █   █ █   █  ███      ████  █   █ █   █ █   █ █   █ ████  █   █ █   █  ███   ║
  * ║                                                                                     ║
- * ║  HYDROGRID    — Designed & Developed                                                ║
+ * ║  FLOODVEYA    — Designed & Developed                                                ║
  * ║                                                                                     ║
  * ║  AUTHOR    : Manu Bharadwaj                                                         ║
  * ║  GITHUB    : https://github.com/Manu577228                                          ║
@@ -29,7 +29,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -139,7 +139,7 @@ export function SimulationPage() {
         </form>
       </section>
       <section className="panel simulation-playback">
-        <PanelTitle icon={<Activity size={18} />} title="Scenario playback" detail={result ? 'Seed ' + result.scenario.seed + ' · ' + result.summary.offlineReports + ' reports delayed' : 'Run a simulation to see the reports arrive and rescue teams move'} actions={result && <select className="standalone-select" aria-label="Playback strategy" value={strategy} onChange={(event) => setStrategy(event.target.value as typeof strategy)}>{result.hydroGrid3Dispatches && <option value="hydroGrid3">HydroGrid 3.0 · fleet allocation</option>}<option value="hydroGrid">HydroGrid 2.0 · by urgency</option><option value="baseline">FIFO · by arrival order</option></select>} />
+        <PanelTitle icon={<Activity size={18} />} title="Scenario playback" detail={result ? 'Seed ' + result.scenario.seed + ' · ' + result.summary.offlineReports + ' reports delayed' : 'Run a simulation to see the reports arrive and rescue teams move'} actions={result && <select className="standalone-select" aria-label="Playback strategy" value={strategy} onChange={(event) => setStrategy(event.target.value as typeof strategy)}>{result.hydroGrid3Dispatches && <option value="hydroGrid3">FloodVeya 3.0 · fleet allocation</option>}<option value="hydroGrid">FloodVeya 2.0 · by urgency</option><option value="baseline">FIFO · by arrival order</option></select>} />
         {playback ? <OperatingMap graph={playback.graph} incidents={playback.incidents} units={playback.units} /> : graph.data ? <OperatingMap graph={graph.data} /> : offline ? <Empty>The scenario map loads when connected.</Empty> : graph.isError && !graph.isFetching ? <div className="simulation-map-state">
           <ErrorNotice error={graph.error} />
           <Button variant="outline" size="sm" onClick={() => void graph.refetch()}><RefreshCw size={15} /> Retry map</Button>

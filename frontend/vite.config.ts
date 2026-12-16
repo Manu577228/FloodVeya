@@ -8,7 +8,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -38,8 +38,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       strategies: 'generateSW',
       manifest: {
-        name: 'HydroGrid Disaster Response',
-        short_name: 'HydroGrid',
+        name: 'FloodVeya Disaster Response',
+        short_name: 'FloodVeya',
         description: 'A simulated disaster response and offline reporting workspace.',
         theme_color: '#07111e',
         background_color: '#07111e',

@@ -8,7 +8,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -92,7 +92,7 @@ test('the dashboard reacts to committed exercise events and supports chart and s
   } finally {
     releaseIncidentChunk();
   }
-  const palette = page.getByRole('dialog', { name: 'Search HydroGrid' });
+  const palette = page.getByRole('dialog', { name: 'Search FloodVeya' });
   await palette.getByRole('searchbox', { name: 'Search workspace' }).fill('Central Relief Hub');
   await palette.getByRole('link', { name: /Central Relief Hub/ }).click();
   await expect(page).toHaveURL(/#\/shelters\?shelter=/);

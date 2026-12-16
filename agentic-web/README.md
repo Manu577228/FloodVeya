@@ -1,4 +1,4 @@
-# HydroGrid Open Agentic Desk
+# FloodVeya Open Agentic Desk
 
 Separate Cognizant competition candidate, added 10 December 2026. Original GFG application, backend, database, deployment and evidence remain unchanged. This is a ChatGPT-assisted integration, not a newly verified Codex CLI session. No eligibility or deployment claim is made before acceptance.
 
@@ -39,7 +39,7 @@ Other website implementers can reuse the pattern in [site-actions.js](site-actio
 
 ### Directory candidate (not submitted)
 
-HydroGrid Open Agentic Desk — https://hydrogrid-agentic-desk.vercel.app/ — read-only synthetic disaster-exercise evidence, deterministic route comparisons and consent-gated declarative evidence review. Public manifest: https://hydrogrid-agentic-desk.vercel.app/agent-manifest.json . Source: https://github.com/Manu577228/HydroGrid/tree/main/agentic-web . Official directory inclusion is subject to the organizer's contribution process and approval.
+FloodVeya Open Agentic Desk — https://hydrogrid-agentic-desk.vercel.app/ — read-only synthetic disaster-exercise evidence, deterministic route comparisons and consent-gated declarative evidence review. Public manifest: https://hydrogrid-agentic-desk.vercel.app/agent-manifest.json . Source: https://github.com/Manu577228/FloodVeya/tree/main/agentic-web . Official directory inclusion is subject to the organizer's contribution process and approval.
 
 ### Public bridge access and grounding limits — 14 December 2026
 
@@ -47,7 +47,7 @@ Following Rayo's crawler feedback, the bridge shares only the graph and benchmar
 
 ## Optional sponsored demo and live example prompts — 14 December 2026
 
-The pinned Cognizant runtime supports publisher-funded inference. The six example buttons prefill the actual chat composer; Send runs the real network, including tools and existing consent gates. No canned model response or new operational capability is added. Default builds remain BYOK. The original HydroGrid application is unaffected.
+The pinned Cognizant runtime supports publisher-funded inference. The six example buttons prefill the actual chat composer; Send runs the real network, including tools and existing consent gates. No canned model response or new operational capability is added. Default builds remain BYOK. The original FloodVeya application is unaffected.
 
 To enable keyless access on the separate Agentic Desk Vercel project, provision a dedicated, provider-authorized Otari key for alibaba/qwen3.8-flash with a **hard provider-side spending/quota limit** and a dedicated HTTPS Upstash-compatible Redis REST database. Use Vercel's environment settings, never the repository or browser:
 
@@ -62,4 +62,4 @@ Live acceptance: on the exact deployment hostname, open a clean browser, check s
 
 ## Groq free-tier resilience
 
-The build applies a small fail-closed HydroGrid integration patch to the pinned runtime. Direct Groq GPT-OSS requests use low reasoning effort, at most 1,600 completion tokens and serial tool calls. Prior complete conversation turns are bounded to 6,000 characters; current messages and tool evidence remain intact. On HTTP 429, retry the rejected model request at most once if the provider exposes a retry-after of at most five seconds; otherwise, for explicit short-term limits, the visitor may opt into a single GPT-OSS 20B fallback on the same Groq endpoint and key. Daily quota errors, non-429 failures, streamed responses and publisher-funded requests are not retried or switched. The provider response and recovery event remain in the developer trace. No complete agent turn or previously executed tool is replayed. The pinned runtime already permits one approved invocation per peer per turn; the concierge instructs against retry after failure or refusal. Free-tier capacity is not guaranteed; large requests or other clients sharing the organization may still hit 429. The existing route tool compares actual snapshot closures, not hypothetical changes. Tests use mocked HTTP, not a real key. See [Groq rate limits](https://console.groq.com/docs/rate-limits) and [API reference](https://console.groq.com/docs/api-reference).
+The build applies a small fail-closed FloodVeya integration patch to the pinned runtime. Direct Groq GPT-OSS requests use low reasoning effort, at most 1,600 completion tokens and serial tool calls. Prior complete conversation turns are bounded to 6,000 characters; current messages and tool evidence remain intact. On HTTP 429, retry the rejected model request at most once if the provider exposes a retry-after of at most five seconds; otherwise, for explicit short-term limits, the visitor may opt into a single GPT-OSS 20B fallback on the same Groq endpoint and key. Daily quota errors, non-429 failures, streamed responses and publisher-funded requests are not retried or switched. The provider response and recovery event remain in the developer trace. No complete agent turn or previously executed tool is replayed. The pinned runtime already permits one approved invocation per peer per turn; the concierge instructs against retry after failure or refusal. Free-tier capacity is not guaranteed; large requests or other clients sharing the organization may still hit 429. The existing route tool compares actual snapshot closures, not hypothetical changes. Tests use mocked HTTP, not a real key. See [Groq rate limits](https://console.groq.com/docs/rate-limits) and [API reference](https://console.groq.com/docs/api-reference).

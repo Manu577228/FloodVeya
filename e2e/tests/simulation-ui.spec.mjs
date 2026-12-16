@@ -8,7 +8,7 @@ test('analytics restores the latest simulation after a direct offline visit', as
   await page.getByRole('button', { name: 'Run simulation' }).click();
   const comparison = page.getByRole('region', { name: 'Dispatch strategy comparison' });
   const table = comparison.getByRole('table', { name: 'Dispatch outcomes for simulation seed 42' });
-  await expect(table.getByRole('columnheader', { name: 'HydroGrid 3.0', exact: true })).toBeVisible();
+  await expect(table.getByRole('columnheader', { name: 'FloodVeya 3.0', exact: true })).toBeVisible();
 
   await page.evaluate(() => localStorage.setItem('hydrogrid-no-network', 'true'));
   await page.goto('/#/analytics');
@@ -20,7 +20,7 @@ test('analytics restores the latest simulation after a direct offline visit', as
 
   const download = page.waitForEvent('download');
   await comparison.getByRole('button', { name: 'Export JSON' }).click();
-  expect((await download).suggestedFilename()).toBe('hydrogrid-seed-42.json');
+  expect((await download).suggestedFilename()).toBe('floodveya-seed-42.json');
 
   await page.getByRole('link', { name: 'Simulation lab', exact: true }).click();
   await expect(seed).toHaveValue('42');
