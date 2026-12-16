@@ -1,4 +1,4 @@
-name: hydrogrid
+name: floodveya
 
 services:
   db:
