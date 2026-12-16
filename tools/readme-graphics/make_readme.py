@@ -8,27 +8,27 @@ A = 'docs/assets/readme-v3'
 out = []
 
 HERO = f'''<p align="center">
-  <img src="{A}/hero.svg" width="100%" alt="HydroGrid 3.0 — Every SOS counts. Real-time disaster response and rescue coordination, created and built by Manu Bharadwaj.">
+  <img src="{A}/hero.svg" width="100%" alt="FloodVeya 3.0 — Every SOS counts. Real-time disaster response and rescue coordination, created and built by Manu Bharadwaj.">
 </p>
 
-<h1 align="center">HydroGrid 3.0</h1>
+<h1 align="center">FloodVeya 3.0</h1>
 <h3 align="center"><b>Real-Time Disaster Response and Rescue Coordination Platform</b></h3>
 <p align="center"><i>Every SOS counts — from an offline citizen report to a human-confirmed rescue, a responder milestone and a shelter bed.</i></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Manu577228/HydroGrid/main/docs/assets/manu-bharadwaj.png" width="120" alt="Portrait of HydroGrid creator Manu Bharadwaj">
+  <img src="https://raw.githubusercontent.com/Manu577228/FloodVeya/main/docs/assets/manu-bharadwaj.png" width="120" alt="Portrait of FloodVeya creator Manu Bharadwaj">
 </p>
 
-<p align="center"><b>Created and built by <a href="https://github.com/Manu577228">Manu Bharadwaj</a></b><br><i>Solo developer · Built with Codex · HydroGrid 3.0</i></p>
+<p align="center"><b>Created and built by <a href="https://github.com/Manu577228">Manu Bharadwaj</a></b><br><i>Solo developer · Built with Codex · FloodVeya 3.0</i></p>
 
 <p align="center">
-  <a href="https://hydrogrid-response.vercel.app/"><b>Live app</b></a> ·
+  <a href="https://floodveya-response.vercel.app/"><b>Live app</b></a> ·
   <a href="docs/demo.md"><b>Judge walkthrough</b></a> ·
   <a href="#algorithmic-engineering-and-decision-intelligence"><b>12 animated algorithms</b></a> ·
   <a href="docs/evidence/CODEX_EVIDENCE_PACK.md"><b>Codex Evidence Pack</b></a>
 </p>
 
-### HydroGrid in six languages
+### FloodVeya in six languages
 
 | Language | *Every SOS counts* | *What it is* | *What it is not* |
 | --- | --- | --- | --- |

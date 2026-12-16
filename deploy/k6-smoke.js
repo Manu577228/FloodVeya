@@ -1,7 +1,7 @@
 import http from 'k6/http';
 import { check, sleep } from 'k6';
 
-const base = __ENV.HYDROGRID_BASE_URL || 'http://127.0.0.1:8080';
+const base = __ENV.FLOODVEYA_BASE_URL || __ENV.HYDROGRID_BASE_URL || 'http://127.0.0.1:8080';
 if (!/^http:\/\/(127\.0\.0\.1|localhost)(:[0-9]{1,5})?$/.test(base)) {
   throw new Error('Only an isolated loopback HTTP target is allowed');
 }

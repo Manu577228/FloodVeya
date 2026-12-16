@@ -14,7 +14,7 @@ Each run generates one incident stream and fleet from its seed and replays both 
 | Flood surge | 150 | 12 | 70% | 50% |
 | Lighter demand | 60 | 18 | 20% | 10% |
 
-The simulation generates severity from the report factors. The distribution is an outcome of the workload and seed. Shelter capacity belongs to the separate application workflow and does not participate in this dispatch replay. [Simulation implementation](../backend/src/main/java/com/hydrogrid/engine/DispatchSimulation.java) · [Paired trace exporter](../deploy/benchmark.mjs)
+The simulation generates severity from the report factors. The distribution is an outcome of the workload and seed. Shelter capacity belongs to the separate application workflow and does not participate in this dispatch replay. [Simulation implementation](../backend/src/main/java/com/floodveya/engine/DispatchSimulation.java) · [Paired trace exporter](../deploy/benchmark.mjs)
 
 ## All results
 

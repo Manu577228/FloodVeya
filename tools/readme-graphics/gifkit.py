@@ -1,4 +1,4 @@
-"""Monochrome UHD (3840x2160) GIF kit for the HydroGrid README algorithm section."""
+"""Monochrome UHD (3840x2160) GIF kit for the FloodVeya README algorithm section."""
 import math, os
 from PIL import Image, ImageDraw, ImageFont
 
@@ -209,7 +209,7 @@ def chrome(img, meta, steps, si, t):
     text(d, (90, 150), meta['badge'], F('NotoSymbols', 170), INK, 'lm')
     text(d, (310, 112), meta['title'], fit(d, meta['title'], 'Isometra', 118, 2700), INK, 'lm')
     text(d, (316, 222), meta['subtitle'], F('PlaywriteNG', 52), MID, 'lm')
-    text(d, (W - 90, 112), 'HydroGrid 3.0', F('Isometra', 70), INK, 'rm')
+    text(d, (W - 90, 112), 'FloodVeya 3.0', F('Isometra', 70), INK, 'rm')
     text(d, (W - 90, 222), f'step {si + 1} of {len(steps)}', F('IndieFlower', 64), MID, 'rm')
     # right panel: step log
     d.line([(PANEL_X - 40, 330), (PANEL_X - 40, 1660)], fill=SOFT, width=4)

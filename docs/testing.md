@@ -33,10 +33,10 @@ Release verification covers the deployed main revision `940edb064d90053414370add
 Run the public browser suite from `e2e`. Set the hosted-account opt-in only for an authorized synthetic account smoke test. The private GPS and operator write tests use isolated local fixtures.
 
 ```sh
-HYDROGRID_BASE_URL=https://floodveya-response.vercel.app \
-HYDROGRID_TEST_WS_URL=wss://hydrogrid-demo-7v9f.onrender.com/ws \
-HYDROGRID_TEST_HOSTED_ACCOUNT=1 npm test
-HYDROGRID_BASE_URL=https://floodveya-response.vercel.app npm run check:accessibility
+FLOODVEYA_BASE_URL=https://floodveya-response.vercel.app \
+FLOODVEYA_TEST_WS_URL=wss://hydrogrid-demo-7v9f.onrender.com/ws \
+FLOODVEYA_TEST_HOSTED_ACCOUNT=1 npm test
+FLOODVEYA_BASE_URL=https://floodveya-response.vercel.app npm run check:accessibility
 ```
 
 ## Final submission sanity check
@@ -61,7 +61,7 @@ node deploy/benchmark.mjs --study > dispatch-study.json
 
 A first burst of eight account tests hit the normal per-address registration limit after five successes. The repeated test passed eight times in two groups of four, with a restart of the disposable QA container between groups. The complete 17-test run passed after the second group.
 
-The Maven suite uses Testcontainers and a disposable PostGIS database. It covers triage, routes, replay, time-bucketed dashboard queries, account rotation and revocation, duplicate reports, and concurrent assignment and shelter updates. Playwright checks physical browser disconnection, persistence across reload, idempotent sync, seeded comparison, token and ownership gates, workspace-scoped STOMP, login and profile, private GPS fixture and enrolled operator fixture. Set the target URL through `HYDROGRID_BASE_URL` after checking the target’s scope. The accessibility and benchmark commands are intended for local playback.
+The Maven suite uses Testcontainers and a disposable PostGIS database. It covers triage, routes, replay, time-bucketed dashboard queries, account rotation and revocation, duplicate reports, and concurrent assignment and shelter updates. Playwright checks physical browser disconnection, persistence across reload, idempotent sync, seeded comparison, token and ownership gates, workspace-scoped STOMP, login and profile, private GPS fixture and enrolled operator fixture. Set the target URL through `FLOODVEYA_BASE_URL` after checking the target’s scope. The accessibility and benchmark commands are intended for local playback.
 
 ## Accessibility and manual workflow
 

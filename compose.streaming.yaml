@@ -6,10 +6,10 @@ services:
       redis:
         condition: service_healthy
     environment:
-      HYDROGRID_KAFKA_ENABLED: "true"
-      HYDROGRID_KAFKA_BOOTSTRAP: kafka:9092
-      HYDROGRID_REDIS_ENABLED: "true"
-      HYDROGRID_REDIS_URL: redis://redis:6379
+      FLOODVEYA_KAFKA_ENABLED: "true"
+      FLOODVEYA_KAFKA_BOOTSTRAP: kafka:9092
+      FLOODVEYA_REDIS_ENABLED: "true"
+      FLOODVEYA_REDIS_URL: redis://redis:6379
   kafka:
     image: apache/kafka:4.0.0
     environment:

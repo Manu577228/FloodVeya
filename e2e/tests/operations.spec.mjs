@@ -8,7 +8,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                             ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -25,8 +25,8 @@
 
 import { expect, test } from '@playwright/test';
 
-const operatorCode = process.env.HYDROGRID_TEST_OPERATOR_CODE;
-const testHost = new URL(process.env.HYDROGRID_BASE_URL ?? 'http://127.0.0.1:8080').hostname;
+const operatorCode = (process.env.FLOODVEYA_TEST_OPERATOR_CODE ?? process.env.HYDROGRID_TEST_OPERATOR_CODE);
+const testHost = new URL((process.env.FLOODVEYA_BASE_URL ?? process.env.HYDROGRID_BASE_URL) ?? 'http://127.0.0.1:8080').hostname;
 
 test('the public operations page directs callers to 112 and protects the operator board', async ({ page, request }) => {
   await page.goto('/#/operations');

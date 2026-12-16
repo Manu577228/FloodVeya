@@ -6,16 +6,21 @@ import { buildToolTable, dispatchToolCall, safeName } from "../dist/runtime/runn
 
 // Exercise the exact upstream runner shipped by the build, with controlled
 // consent and a fake peer transport. No LLM key, real peer call or browser UI.
-const config = JSON.parse(readFileSync(new URL("../dist/hydrogrid.network.json", import.meta.url), "utf8"));
+const config = JSON.parse(readFileSync(new URL("../dist/floodveya.network.json", import.meta.url), "utf8"));
+const previousConfig = JSON.parse(readFileSync(new URL("../dist/hydrogrid.network.json", import.meta.url), "utf8"));
+const previousFront = previousConfig.tools.find(t => t.name === "hydrogrid_assistant");
+if (!previousFront) throw new Error("Compatibility network must retain its published front agent");
+previousFront.name = "floodveya_assistant";
+if (JSON.stringify(previousConfig) !== JSON.stringify(config)) throw new Error("Compatibility network must match canonical behavior");
 const origin = "https://floodveya-agentic-desk.vercel.app";
 const peer = config.tools[0].tools[0];
 const summary = "Public paired simulation: 930 total, 141 critical; four alternative policies.";
 function setup(decision) {
   const events = [], notes = [], requests = [];
-  const network = new AgentNetwork(config, "hydrogrid");
+  const network = new AgentNetwork(config, "floodveya");
   const context = {
     network, baseOrigin: origin, displayOrigin: origin,
-    frontMan: "hydrogrid_assistant", isTop: true, mock: true,
+    frontMan: "floodveya_assistant", isTop: true, mock: true,
     slyData: { private_location: "synthetic sentinel", backend_token: "fake sentinel" },
     trace: { note: (kind, data) => notes.push({kind, ...data}) },
     requestConsent: async info => {

@@ -34,7 +34,7 @@ sequenceDiagram
   end
 ```
 
-A local receipt means IndexedDB wrote the report. **Delivered** means the API returned a committed incident receipt and the browser updated the outbox. If the local write fails, the page shows an error. The API enforces its own DTO limits and exercise roles and snaps synthetic reports to the nearest exercise node. Retriable network and server failures leave delivery pending. Other rejected submissions can show **Needs attention** with an explicit retry. This workflow initiates a practice incident only. [Request and role checks](../../backend/src/main/java/com/hydrogrid/api/OperationsController.java) · [Transaction](../../backend/src/main/java/com/hydrogrid/store/IncidentStore.java) · [Browser verification](../../e2e/tests/browser.spec.mjs)
+A local receipt means IndexedDB wrote the report. **Delivered** means the API returned a committed incident receipt and the browser updated the outbox. If the local write fails, the page shows an error. The API enforces its own DTO limits and exercise roles and snaps synthetic reports to the nearest exercise node. Retriable network and server failures leave delivery pending. Other rejected submissions can show **Needs attention** with an explicit retry. This workflow initiates a practice incident only. [Request and role checks](../../backend/src/main/java/com/floodveya/api/OperationsController.java) · [Transaction](../../backend/src/main/java/com/floodveya/store/IncidentStore.java) · [Browser verification](../../e2e/tests/browser.spec.mjs)
 
 ## Offline synchronization
 

@@ -1,4 +1,4 @@
-name: HydroGrid checks
+name: FloodVeya checks
 
 on:
   push:
@@ -40,7 +40,7 @@ jobs:
       - run: npx playwright install --with-deps chromium
         working-directory: e2e
       - run: docker compose up -d --build --wait
-      - name: Wait for HydroGrid to accept requests
+      - name: Wait for FloodVeya to accept requests
         run: |
           curl --fail --silent --show-error --max-time 5 --retry 25 --retry-delay 2 --retry-all-errors \
             http://127.0.0.1:8080/api/health

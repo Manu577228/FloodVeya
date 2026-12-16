@@ -124,7 +124,7 @@
 
 [![FloodVeya checks on main](https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml?query=branch%3Amain)
 
-[Live Vercel app](https://floodveya-response.vercel.app/) · [Render fallback](https://hydrogrid-demo-7v9f.onrender.com/) · [Backend health](https://hydrogrid-demo-7v9f.onrender.com/api/health) · [Judge walkthrough](docs/demo.md)
+[Live Vercel app](https://floodveya-response.vercel.app/) · [Backend deployment and fallback](docs/deployment.md) · [Backend health](https://floodveya-response.vercel.app/api/health) · [Judge walkthrough](docs/demo.md)
 
 [Codex Evidence Pack](docs/evidence/CODEX_EVIDENCE_PACK.md) · [Architecture](docs/architecture/README.md) · [Latest CI](https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml?query=branch%3Amain) · [Benchmark results](docs/benchmarks.md) · [Documentation index](docs/README.md)
 
@@ -140,7 +140,7 @@
 
 <p align="center"><img src="docs/assets/readme-v4/s03.svg" width="100%" alt="Section 3 — Experience in 90 Seconds"></p>
 
-<a id="experience-hydrogrid-in-90-seconds"></a>
+<a id="experience-floodveya-in-90-seconds"></a>
 
 ## Experience FloodVeya in 90 Seconds
 
@@ -186,7 +186,7 @@
 
 ![development lifecycle — illustrated execution trace](docs/assets/readme-v3/visual-development-lifecycle.svg)
 
-[Original animation](docs/assets/readme-gifs/development-lifecycle.gif)
+[Original animation](docs/assets/monochrome-gifs/development-lifecycle.gif)
 
 <details>
 <summary>Static development lifecycle</summary>
@@ -236,7 +236,7 @@ flowchart LR
 - **FloodVeya Open Agentic Desk** is a dedicated, deployed extension of FloodVeya 3.0 for the [Cognizant Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/).
 - It preserves the original GFG / Build with Codex application and evidence, adding a portable, browser-executed, read-only agent that grounds disaster exercise questions in public FloodVeya data.
 
-**[Launch Agentic Desk](https://floodveya-agentic-desk.vercel.app/)** · [Original FloodVeya 3.0](https://floodveya-response.vercel.app/) · [Agent manifest](https://floodveya-agentic-desk.vercel.app/agent-manifest.json) · [Portable network JSON](https://floodveya-agentic-desk.vercel.app/hydrogrid.network.json) · [Source and setup](agentic-web/README.md) · [Official MVP specification](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md)
+**[Launch Agentic Desk](https://floodveya-agentic-desk.vercel.app/)** · [Original FloodVeya 3.0](https://floodveya-response.vercel.app/) · [Agent manifest](https://floodveya-agentic-desk.vercel.app/agent-manifest.json) · [Portable network JSON](https://floodveya-agentic-desk.vercel.app/floodveya.network.json) · [Source and setup](agentic-web/README.md) · [Official MVP specification](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md)
 
 ### Public navigation and judge access — 11 December 2026 (IST)
 
@@ -505,15 +505,15 @@ Short walkthroughs from FloodVeya’s original practice workspace (2.0 media ret
 
 | Operations dashboard | Command center |
 | --- | --- |
-| ![Practice dashboard walkthrough shows incident and fleet totals, the exercise map, and the critical incident queue.](docs/assets/readme-gifs/dashboard.gif) | ![Command center walkthrough selects a ranked SOS, inspects the route, and reviews the River 02 recommendation.](docs/assets/readme-gifs/command.gif) |
+| ![Practice dashboard walkthrough shows incident and fleet totals, the exercise map, and the critical incident queue.](docs/assets/monochrome-gifs/dashboard.gif) | ![Command center walkthrough selects a ranked SOS, inspects the route, and reviews the River 02 recommendation.](docs/assets/monochrome-gifs/command.gif) |
 | Time-window metrics and committed exercise activity. | Review priorities, route availability, and unit fit before dispatch. |
 
 | Offline SOS | Dispatch simulation |
 | --- | --- |
-| ![Practice SOS is saved on the device, appears as queued offline, and is ready for delivery after reconnect.](docs/assets/readme-gifs/sos-offline.gif) | ![Simulation lab shows the scenario seed, playback controls, and a FIFO versus FloodVeya comparison for the exercise run.](docs/assets/readme-gifs/simulation.gif) |
+| ![Practice SOS is saved on the device, appears as queued offline, and is ready for delivery after reconnect.](docs/assets/monochrome-gifs/sos-offline.gif) | ![Simulation lab shows the scenario seed, playback controls, and a FIFO versus FloodVeya comparison for the exercise run.](docs/assets/monochrome-gifs/simulation.gif) |
 | IndexedDB preserves the practice report until delivery. | Inspect coverage, elapsed response, utilization, and unserved reports. |
 
-<img src="docs/assets/readme-gifs/sos-mobile.gif" width="300" alt="Mobile practice SOS walkthrough shows selecting hazard and urgency, choosing a landmark, and adding people, depth, and conditions." />
+<img src="docs/assets/monochrome-gifs/sos-mobile.gif" width="300" alt="Mobile practice SOS walkthrough shows selecting hazard and urgency, choosing a landmark, and adding people, depth, and conditions." />
 
 [Full screenshot gallery, including light and dark themes](docs/showcase.md)
 
@@ -577,7 +577,7 @@ Short walkthroughs from FloodVeya’s original practice workspace (2.0 media ret
 
 ![response workflow — illustrated execution trace](docs/assets/readme-v3/visual-response-workflow.svg)
 
-[Original animation](docs/assets/readme-gifs/response-workflow.gif)
+[Original animation](docs/assets/monochrome-gifs/response-workflow.gif)
 
 <details>
 <summary>Detailed response workflow — complete technical diagram</summary>
@@ -617,7 +617,7 @@ flowchart LR
 | Capability | Implementation and verification |
 | --- | --- |
 | Citizen, coordination, and responder | **Implemented and verified.** Offline SOS and mission outboxes, idempotent retries, routed recommendations, confirmation, and mission transition checks. [Browser tests](e2e/tests/browser.spec.mjs) · [API tests](e2e/tests/api.spec.mjs) |
-| Shelter, dashboard, and audit | **Implemented and verified.** Transactional capacity and check-in, scoped dashboard and event feeds, incident detail and exports. [Backend integration](backend/src/test/java/com/hydrogrid/HydroGridIntegrationTest.java) · [Dashboard tests](e2e/tests/platform.spec.mjs) |
+| Shelter, dashboard, and audit | **Implemented and verified.** Transactional capacity and check-in, scoped dashboard and event feeds, incident detail and exports. [Backend integration](backend/src/test/java/com/floodveya/FloodVeyaIntegrationTest.java) · [Dashboard tests](e2e/tests/platform.spec.mjs) |
 | Geospatial view and field test | **Implemented and verified within a bounded area.** Exercise routing excludes intersecting closures. Live Bengaluru uses a separate OSM extract, modeled weather, and sourced bulletins. Opt-in device sharing uses private field access. [Live and field tests](e2e/tests/live.spec.mjs) |
 | Authentication and city operations | **Implemented and verified in isolated fixtures.** Citizen accounts, browser-owned demo roles, and separately configured agency roles. The authorized traffic feed provides sourced observations when available. [Security](docs/security.md) · [Scoped operations](docs/operations.md) |
 | Policy evaluation | **Experimental.** Fixed-seed paired replay with timing and coverage distributions. [Measured study](docs/benchmarks.md) |
@@ -631,7 +631,7 @@ flowchart LR
 
 ![offline sync — illustrated execution trace](docs/assets/readme-v3/visual-offline-sync.svg)
 
-[Original animation](docs/assets/readme-gifs/offline-sync.gif)
+[Original animation](docs/assets/monochrome-gifs/offline-sync.gif)
 
 <details>
 <summary>Detailed synchronization sequence</summary>
@@ -669,13 +669,13 @@ sequenceDiagram
 - A shelter operator reserves space and records admission separately. The transaction moves reserved places into admitted places, so a check-in does not free the same places again.
 - The dashboard and audit use committed state. A scoped STOMP event prompts the React query cache to refresh. Reconnection and polling recover missed updates.
 
-[Dispatch, responder, shelter and real-time diagrams](docs/workflows/README.md) · [Transactional integration tests](backend/src/test/java/com/hydrogrid/HydroGridIntegrationTest.java)
+[Dispatch, responder, shelter and real-time diagrams](docs/workflows/README.md) · [Transactional integration tests](backend/src/test/java/com/floodveya/FloodVeyaIntegrationTest.java)
 
 <p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
 <p align="center"><img src="docs/assets/readme-v4/s11.svg" width="100%" alt="Section 11 — Meet ARIA"></p>
 
-<a id="meet-aria--hydrogrid-intelligence-ambassador"></a>
+<a id="meet-aria--floodveya-intelligence-ambassador"></a>
 
 ## Meet ARIA — FloodVeya intelligence ambassador
 
@@ -701,7 +701,7 @@ sequenceDiagram
 
 ![system architecture — illustrated execution trace](docs/assets/readme-v3/visual-system-architecture.svg)
 
-[Original animation](docs/assets/readme-gifs/system-architecture.gif)
+[Original animation](docs/assets/monochrome-gifs/system-architecture.gif)
 
 <details>
 <summary>Detailed system architecture — complete technical diagram</summary>
@@ -782,15 +782,15 @@ FloodVeya combines graph algorithms, data structures, computational geometry, an
 | State-augmented Dijkstra | Finds shortest-distance routes on a directed Bengaluru street graph while tracking active turn-restriction prefixes. | [geography.ts — findStreetRoute](frontend/src/geography.ts) |
 | Trie (prefix tree) | Represents prohibited road-edge sequences, including multi-edge turn restrictions. | [geography.ts — graphFor](frontend/src/geography.ts) |
 | Custom binary min-heap | Selects the lowest-distance street-routing candidate; insertion and extraction take O(log n). | [geography.ts — enqueue / dequeue](frontend/src/geography.ts) |
-| Weighted Dijkstra | Minimizes estimated rescue travel time while excluding blocked roads; reconstructs the selected path. | [RoadNetwork.java — route](backend/src/main/java/com/hydrogrid/engine/RoadNetwork.java) |
-| Greedy constrained resource allocation | Filters units by availability, equipment, capacity and reachability, then ranks eligible units by travel time and resource fit. | [HydroEngine.java — match](backend/src/main/java/com/hydrogrid/engine/HydroEngine.java) |
-| All-pairs route precomputation | Runs pairwise Dijkstra searches once per simulation scenario and reuses the resulting routes during the policy replays. | [DispatchSimulation.java — routes](backend/src/main/java/com/hydrogrid/engine/DispatchSimulation.java) |
-| Line–polygon intersection | Detects exercise roads crossing or lying inside flood polygons using Java geometry and PostGIS spatial predicates. | [RoadNetwork.java](backend/src/main/java/com/hydrogrid/engine/RoadNetwork.java) · [SpatialGraph.java](backend/src/main/java/com/hydrogrid/store/SpatialGraph.java) |
-| Geospatial nearest-neighbor lookup | Maps coordinates to the nearest exercise graph node using PostGIS geography distance ordering. | [SpatialGraph.java — nearest](backend/src/main/java/com/hydrogrid/store/SpatialGraph.java) |
-| Haversine formula | Estimates great-circle distances between geographic waypoints. | [RoadNetwork.java — greatCircleKm](backend/src/main/java/com/hydrogrid/engine/RoadNetwork.java) |
-| Dynamic priority scheduling | Recomputes incident urgency using severity, affected people, medical needs, vulnerability, water depth and waiting time. | [HydroEngine.java — triage](backend/src/main/java/com/hydrogrid/engine/HydroEngine.java) · [DispatchSimulation.java — sortByPriority](backend/src/main/java/com/hydrogrid/engine/DispatchSimulation.java) |
-| Fixed-time-step simulation | Models incident arrivals, offline delivery delays, vehicle availability, travel and service duration over 120 minutes. | [DispatchSimulation.java — replay](backend/src/main/java/com/hydrogrid/engine/DispatchSimulation.java) |
-| Seeded pseudorandom generation | Uses SplittableRandom to generate reproducible incidents and fleet configurations shared by both dispatch policies. | [DispatchSimulation.java — run](backend/src/main/java/com/hydrogrid/engine/DispatchSimulation.java) |
+| Weighted Dijkstra | Minimizes estimated rescue travel time while excluding blocked roads; reconstructs the selected path. | [RoadNetwork.java — route](backend/src/main/java/com/floodveya/engine/RoadNetwork.java) |
+| Greedy constrained resource allocation | Filters units by availability, equipment, capacity and reachability, then ranks eligible units by travel time and resource fit. | [HydroEngine.java — match](backend/src/main/java/com/floodveya/engine/HydroEngine.java) |
+| All-pairs route precomputation | Runs pairwise Dijkstra searches once per simulation scenario and reuses the resulting routes during the policy replays. | [DispatchSimulation.java — routes](backend/src/main/java/com/floodveya/engine/DispatchSimulation.java) |
+| Line–polygon intersection | Detects exercise roads crossing or lying inside flood polygons using Java geometry and PostGIS spatial predicates. | [RoadNetwork.java](backend/src/main/java/com/floodveya/engine/RoadNetwork.java) · [SpatialGraph.java](backend/src/main/java/com/floodveya/store/SpatialGraph.java) |
+| Geospatial nearest-neighbor lookup | Maps coordinates to the nearest exercise graph node using PostGIS geography distance ordering. | [SpatialGraph.java — nearest](backend/src/main/java/com/floodveya/store/SpatialGraph.java) |
+| Haversine formula | Estimates great-circle distances between geographic waypoints. | [RoadNetwork.java — greatCircleKm](backend/src/main/java/com/floodveya/engine/RoadNetwork.java) |
+| Dynamic priority scheduling | Recomputes incident urgency using severity, affected people, medical needs, vulnerability, water depth and waiting time. | [HydroEngine.java — triage](backend/src/main/java/com/floodveya/engine/HydroEngine.java) · [DispatchSimulation.java — sortByPriority](backend/src/main/java/com/floodveya/engine/DispatchSimulation.java) |
+| Fixed-time-step simulation | Models incident arrivals, offline delivery delays, vehicle availability, travel and service duration over 120 minutes. | [DispatchSimulation.java — replay](backend/src/main/java/com/floodveya/engine/DispatchSimulation.java) |
+| Seeded pseudorandom generation | Uses SplittableRandom to generate reproducible incidents and fleet configurations shared by both dispatch policies. | [DispatchSimulation.java — run](backend/src/main/java/com/floodveya/engine/DispatchSimulation.java) |
 
 ### Visual guide to every algorithm
 
@@ -879,7 +879,7 @@ The depot is S and the incident is T. Each road costs `distanceKm × 60 / speedK
 
 - Reverse the predecessor chain to get **S → B → T in 7 minutes**.
 - Before the closure, S → A → T took 4 minutes.
-- If the queue empties before reaching T, FloodVeya returns an unreachable result with an empty path. [`RoadNetwork.route`](backend/src/main/java/com/hydrogrid/engine/RoadNetwork.java)
+- If the queue empties before reaching T, FloodVeya returns an unreachable result with an empty path. [`RoadNetwork.route`](backend/src/main/java/com/floodveya/engine/RoadNetwork.java)
 
 #### 5. Greedy constrained resource allocation — choosing a rescue unit
 
@@ -918,7 +918,7 @@ flowchart TB
 - **How it works:** the scoring function adds route travel minutes, `0.35 × spareCapacity`, and penalties for reserving specialist boat/medical capability unnecessarily.
 - **Result:** candidates sorted by score, then travel minutes and unit ID; the coordinator—not the greedy algorithm—approves the dispatch.
 - **Limitation:** local greedy ranking does not solve global fleet assignment optimally.
-- **Code:** [`HydroEngine.match`](backend/src/main/java/com/hydrogrid/engine/HydroEngine.java).
+- **Code:** [`HydroEngine.match`](backend/src/main/java/com/floodveya/engine/HydroEngine.java).
 
 #### 6. All-pairs route precomputation — fair policy replay
 
@@ -932,7 +932,7 @@ flowchart TB
 2. **Store each ordered pair.** The simulator calls `engine.route(from, to, blockedRoadIds)` for all `4 × 4 = 16` origin–destination pairs, including same-node routes at zero minutes. Each `Route` stores reachability, path and travel time. The matrix displays the travel times.
 3. **Reuse the routes in both replays.** When either policy considers a unit at `S` for an incident at `T`, `routes.get("S").get("T")` returns the stored 7-minute route via `B`. If `B–T` is also closed, the recomputed `S → T` entry has `reachable=false`, and both replays skip that candidate.
 
-[Route precomputation and replay](backend/src/main/java/com/hydrogrid/engine/DispatchSimulation.java) · [Dijkstra and route reconstruction](backend/src/main/java/com/hydrogrid/engine/RoadNetwork.java)
+[Route precomputation and replay](backend/src/main/java/com/floodveya/engine/DispatchSimulation.java) · [Dijkstra and route reconstruction](backend/src/main/java/com/floodveya/engine/RoadNetwork.java)
 
 #### 7. Line–polygon intersection — identifying flooded roads
 
@@ -948,7 +948,7 @@ flowchart TB
 
 - The exercise database uses `ST_Intersects` on the road geometry and flood footprint.
 - The simulation checks each polygon boundary segment for intersection, then checks whether either road endpoint lies inside.
-- Boundary contact alone is sufficient. [`SpatialGraph`](backend/src/main/java/com/hydrogrid/store/SpatialGraph.java) · [`RoadNetwork.blockedRoads`](backend/src/main/java/com/hydrogrid/engine/RoadNetwork.java)
+- Boundary contact alone is sufficient. [`SpatialGraph`](backend/src/main/java/com/floodveya/store/SpatialGraph.java) · [`RoadNetwork.blockedRoads`](backend/src/main/java/com/floodveya/engine/RoadNetwork.java)
 
 #### 8. Geospatial nearest-neighbor lookup — snap SOS to a graph node
 
@@ -963,7 +963,7 @@ flowchart TB
 - The closest three are **N06 (Market Cross), ≈311 m**, **N07 (Canal Bridge), ≈813 m**, and **N02 (North Junction), ≈1,055 m**.
 
 - The query orders by `position::geography <-> point`, then by node ID to break ties, and returns one row with `LIMIT 1`.
-- **N06** becomes the report's graph endpoint for routing and unit matching. [`SpatialGraph.nearest`](backend/src/main/java/com/hydrogrid/store/SpatialGraph.java) · [PostGIS distance operator](https://postgis.net/docs/geometry_distance_knn.html)
+- **N06** becomes the report's graph endpoint for routing and unit matching. [`SpatialGraph.nearest`](backend/src/main/java/com/floodveya/store/SpatialGraph.java) · [PostGIS distance operator](https://postgis.net/docs/geometry_distance_knn.html)
 
 #### 9. Haversine formula — geographic waypoint distances
 
@@ -976,7 +976,7 @@ flowchart TB
 1. Start with **N06 (12.9806° N, 77.6092° E)** and **N07 (12.9788° N, 77.6194° E)**. Convert the latitude and longitude differences to radians. `Δφ ≈ −0.0000314159 rad` and `Δλ ≈ 0.000178024 rad`.
 2. With `φ₁` and `φ₂` in radians, compute `a = sin²(Δφ/2) + cos(φ₁) cos(φ₂) sin²(Δλ/2) ≈ 7.77014 × 10⁻⁹`. The central angle is `θ = 2 asin(√a) ≈ 0.000176297 rad`.
 3. Multiply by Earth’s modeled radius. `6,371 km × θ ≈ 1.123187 km` along the sphere. FloodVeya combines the factor of two and radius in `12_742 × asin(√a)`.
-4. For exercise road **R05**, apply the bend allowance to the unrounded distance and round to three decimals. `round(1.123186628… × 1.12, 3) = 1.258 km`. [`RoadNetwork.greatCircleKm` and `addRoad`](backend/src/main/java/com/hydrogrid/engine/RoadNetwork.java)
+4. For exercise road **R05**, apply the bend allowance to the unrounded distance and round to three decimals. `round(1.123186628… × 1.12, 3) = 1.258 km`. [`RoadNetwork.greatCircleKm` and `addRoad`](backend/src/main/java/com/floodveya/engine/RoadNetwork.java)
 
 #### 10. Dynamic priority scheduling — triage changes over time
 
@@ -1012,7 +1012,7 @@ flowchart LR
 - **How it works:** inferred/reported severity establishes a band; contributions include up to 20 points for people, 25 medical, 15 vulnerable, up to 8 water depth, and up to 30 waiting minutes. Band base is 0/100/200/300.
 - **Result:** pending incidents sort by descending score every replay minute when dispatch is possible, with deterministic FIFO-style tie-breaking.
 - **Comparison:** baseline FIFO uses report availability/creation order rather than dynamic score.
-- **Code:** [`HydroEngine.triage`](backend/src/main/java/com/hydrogrid/engine/HydroEngine.java) · [`sortByPriority`](backend/src/main/java/com/hydrogrid/engine/DispatchSimulation.java).
+- **Code:** [`HydroEngine.triage`](backend/src/main/java/com/floodveya/engine/HydroEngine.java) · [`sortByPriority`](backend/src/main/java/com/floodveya/engine/DispatchSimulation.java).
 
 #### 11. Fixed-time-step simulation — tracking the rescue clock
 
@@ -1046,7 +1046,7 @@ flowchart LR
 - **Used for:** replaying incident arrivals, offline delivery delays, matching, travel, service and unit re-availability over a fixed 120-minute scenario.
 - **How it works:** loop from minute `0` through `119`; add newly delivered incidents, identify available units, optionally reorder pending reports, dispatch eligible pairs, and update the unit's next free minute.
 - **Result:** served/unserved counts, critical coverage, mean response minutes, and fleet utilization. An arrival is counted as served only when it is within the 120-minute horizon.
-- **Code:** [`DispatchSimulation.replay`](backend/src/main/java/com/hydrogrid/engine/DispatchSimulation.java).
+- **Code:** [`DispatchSimulation.replay`](backend/src/main/java/com/floodveya/engine/DispatchSimulation.java).
 
 #### 12. Seeded pseudorandom generation — reproducible scenarios
 
@@ -1086,7 +1086,7 @@ flowchart TB
 - **How it works:** Java `SplittableRandom(seed)` supplies split streams for incident and fleet generation; the policy replays consume the same generated incident list, unit list and precomputed route table.
 - **Result:** repeatable FIFO-versus-FloodVeya experiments whose differences come from scheduling/matching policies, not different random scenarios.
 - **Boundary:** a seed ensures reproducibility, not real-world predictive validity.
-- **Code:** [`DispatchSimulation.run` / `incidents` / `units`](backend/src/main/java/com/hydrogrid/engine/DispatchSimulation.java).
+- **Code:** [`DispatchSimulation.run` / `incidents` / `units`](backend/src/main/java/com/floodveya/engine/DispatchSimulation.java).
 
 ---
 
@@ -1108,7 +1108,7 @@ flowchart TB
 
 <p align="center"><img src="docs/assets/readme-v4/s14.svg" width="100%" alt="Section 14 — The 3.0 Upgrade"></p>
 
-<a id="hydrogrid-30--engineering-upgrade"></a>
+<a id="floodveya-30--engineering-upgrade"></a>
 
 ## FloodVeya 3.0 — engineering upgrade
 
@@ -1125,7 +1125,7 @@ The 3.0 release candidate extends the existing exercise without changing its hum
 
 These are synthetic simulation and isolated local test results, not real emergency outcomes or production capacity guarantees. The existing production dispatcher is unchanged. Database failover and exactly-once client delivery are not claimed.
 
-[Measured release evidence](docs/3.0-release-evidence.md) · [Engineering roadmap](HYDROGRID_ROADMAP.md) · [Local monitoring](docs/monitoring.md)
+[Measured release evidence](docs/3.0-release-evidence.md) · [Engineering roadmap](FLOODVEYA_ROADMAP.md) · [Local monitoring](docs/monitoring.md)
 
 <details>
 <summary><img src="docs/assets/readme-icons/solid/map.svg" width="16" height="16" align="absmiddle" alt=""> <b>View diagram</b></summary>
@@ -1245,7 +1245,7 @@ docker compose -f compose.yaml -f compose.streaming.yaml up -d --build --wait
 
 <p align="center"><img src="docs/assets/readme-v4/s16.svg" width="100%" alt="Section 16 — Technology Stack"></p>
 
-<a id="technology-stack--what-powers-hydrogrid-30"></a>
+<a id="technology-stack--what-powers-floodveya-30"></a>
 
 ## Technology stack — what powers FloodVeya 3.0
 
@@ -1284,7 +1284,7 @@ The stack below distinguishes application dependencies, infrastructure, external
 
 ![paired benchmark — illustrated execution trace](docs/assets/readme-v3/visual-paired-benchmark.svg)
 
-[Original animation](docs/assets/readme-gifs/paired-benchmark.gif)
+[Original animation](docs/assets/monochrome-gifs/paired-benchmark.gif)
 
 <details>
 <summary>Detailed comparison workflow</summary>
@@ -1676,7 +1676,7 @@ docker compose -p hydrogrid-dev -f compose.yaml -f compose.development.yaml up -
 
 ```sh
 cd backend
-PORT=8081 SPRING_DATASOURCE_PASSWORD="${HYDROGRID_DB_PASSWORD:-hydrogrid-local-only}" mvn spring-boot:run
+PORT=8081 SPRING_DATASOURCE_PASSWORD="${FLOODVEYA_DB_PASSWORD:-hydrogrid-local-only}" mvn spring-boot:run
 ```
 
 - Starts Spring Boot on **8081**, using the development database.
@@ -1735,15 +1735,15 @@ docker compose -p hydrogrid-monitor -f compose.yaml -f compose.monitoring.yaml u
 
 | Variable | Purpose |
 | --- | --- |
-| `HYDROGRID_PORT` | Local application port; defaults to 8080 |
-| `HYDROGRID_DB_PASSWORD` | Local database password; set before first initialization |
-| `HYDROGRID_JWT_SECRET` | Stable signing secret; at least 32 UTF-8 bytes |
-| `HYDROGRID_IUDX_CLIENT_ID` / `HYDROGRID_IUDX_CLIENT_SECRET` | Authorized traffic data |
-| `HYDROGRID_FIELD_ACCESS_CODE` | Private field access |
-| `HYDROGRID_OPERATOR_ACCOUNTS` | Independently enrolled operator configuration |
-| `HYDROGRID_KAFKA_ENABLED` / `HYDROGRID_KAFKA_BOOTSTRAP` | Optional broker connection |
-| `HYDROGRID_REDIS_ENABLED` / `HYDROGRID_REDIS_URL` | Optional public snapshot cache |
-| `HYDROGRID_BASE_URL` | Browser tests and benchmark target |
+| `FLOODVEYA_PORT` | Local application port; defaults to 8080 |
+| `FLOODVEYA_DB_PASSWORD` | Local database password; set before first initialization |
+| `FLOODVEYA_JWT_SECRET` | Stable signing secret; at least 32 UTF-8 bytes |
+| `FLOODVEYA_IUDX_CLIENT_ID` / `FLOODVEYA_IUDX_CLIENT_SECRET` | Authorized traffic data |
+| `FLOODVEYA_FIELD_ACCESS_CODE` | Private field access |
+| `FLOODVEYA_OPERATOR_ACCOUNTS` | Independently enrolled operator configuration |
+| `FLOODVEYA_KAFKA_ENABLED` / `FLOODVEYA_KAFKA_BOOTSTRAP` | Optional broker connection |
+| `FLOODVEYA_REDIS_ENABLED` / `FLOODVEYA_REDIS_URL` | Optional public snapshot cache |
+| `FLOODVEYA_BASE_URL` | Browser tests and benchmark target |
 
 - **Never commit credentials.** Keep production values in the hosting platform secret store.
 - **Private fixtures:** Follow [setup.md](docs/setup.md) and [operations.md](docs/operations.md).
@@ -1772,7 +1772,7 @@ Run these commands from the repository root. Docker must be running for Testcont
 | Symptom | What to do |
 | --- | --- |
 | Docker daemon unavailable | Start Docker Desktop or Docker Engine; run `docker info`. |
-| Port 8080 occupied | Run `HYDROGRID_PORT=8088 docker compose -p hydrogrid-alt up -d --build --wait`; use port 8088 in health checks. |
+| Port 8080 occupied | Run `FLOODVEYA_PORT=8088 docker compose -p hydrogrid-alt up -d --build --wait`; use port 8088 in health checks. |
 | Database not ready | Inspect `docker compose logs db app`; verify architecture support and credentials. |
 | Password changed after initialization | The existing volume retains its original database credentials. Restore matching settings. |
 | Frontend login fails | Use the exact Vite origin and its API proxy. |
@@ -1823,7 +1823,7 @@ curl --fail http://127.0.0.1:8080/api/health
 ```
 
 - Open [localhost:8080](http://127.0.0.1:8080/).
-- Use another loopback port with `HYDROGRID_PORT` and stop with `docker compose down`.
+- Use another loopback port with `FLOODVEYA_PORT` and stop with `docker compose down`.
 - Docker Compose brings up a local PostGIS database and Flyway applies migrations during startup. [Fresh setup, test commands, and troubleshooting](docs/setup.md)
 
 | Interface | Example entry points |
@@ -1833,7 +1833,7 @@ curl --fail http://127.0.0.1:8080/api/health
 | Account and field | Scoped account, field, and operations endpoints with separate credentials |
 | Realtime | `/ws` with an authorized STOMP connection and subscription |
 
-[API reference and synthetic examples](docs/api.md) · [Vercel, Render, Neon, and rollback](docs/deployment.md) · [Direct backend health](https://hydrogrid-demo-7v9f.onrender.com/api/health) · [3.0 release evidence](docs/3.0-release-evidence.md) · [Historical 2.0 release notes](docs/release-2.0.md)
+[API reference and synthetic examples](docs/api.md) · [Vercel, Render, Neon, and rollback](docs/deployment.md) · [Direct backend health](https://floodveya-response.vercel.app/api/health) · [3.0 release evidence](docs/3.0-release-evidence.md) · [Historical 2.0 release notes](docs/release-2.0.md)
 
 <p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
@@ -1869,7 +1869,7 @@ curl --fail http://127.0.0.1:8080/api/health
 
 ## Copyright and credits
 
-<a id="hydrogrid-in-six-languages"></a>
+<a id="floodveya-in-six-languages"></a>
 
 ### FloodVeya in six languages
 
@@ -1908,7 +1908,7 @@ All fonts are embedded as subsets inside the SVGs (GitHub blocks external web fo
 - Open-Meteo, NDMA SACHET, and Bengaluru Traffic Police via IUDX retain their respective terms.
 - The landing artwork is an illustration. [Source attribution and acknowledgments](docs/attribution.md)
 
-[Live FloodVeya](https://floodveya-response.vercel.app/) · [Render fallback](https://hydrogrid-demo-7v9f.onrender.com/) · [Public repository](https://github.com/Manu577228/FloodVeya) · [Codex Evidence Pack](docs/evidence/CODEX_EVIDENCE_PACK.md) · [Final checklist](docs/submission-checklist.md)
+[Live FloodVeya](https://floodveya-response.vercel.app/) · [Backend deployment and fallback](docs/deployment.md) · [Public repository](https://github.com/Manu577228/FloodVeya) · [Codex Evidence Pack](docs/evidence/CODEX_EVIDENCE_PACK.md) · [Final checklist](docs/submission-checklist.md)
 
 ---
 
@@ -1920,3 +1920,6 @@ All fonts are embedded as subsets inside the SVGs (GitHub blocks external web fo
 
 <p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
+
+
+**Compatibility note:** The current code and build names use FloodVeya. Legacy deployment variables, browser storage keys, database and Flyway history, message topics, metrics and simulation response field names are deliberately retained at compatibility boundaries so upgrades do not reset accounts, queues or stored data. Backend and hosted agent settings accept the preferred `FLOODVEYA_` prefix with legacy fallbacks; the new local Compose variable names are preferred and the older names remain supported; the monitoring file still reads its original secret-source variable names. Archived screenshots and animations document earlier builds.

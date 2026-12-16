@@ -12,7 +12,7 @@
 ## Connect the IUDX traffic feed
 
 1. Sign in from the [IUDX catalogue](https://catalogue.iudx.org.in/), register, verify the account email, and select the Consumer role. Obtain client credentials from the IUDX profile. [Registration](https://docs.iudx.org.in/docs/registration/) · [Client credentials](https://docs.iudx.org.in/docs/client-credentials/)
-2. Set `HYDROGRID_IUDX_CLIENT_ID` and `HYDROGRID_IUDX_CLIENT_SECRET` in the server environment and redeploy. Add them to the shell environment for a local Compose test. Keep them in the provider's secret store.
+2. Set `FLOODVEYA_IUDX_CLIENT_ID` and `FLOODVEYA_IUDX_CLIENT_SECRET` in the server environment and redeploy. Add them to the shell environment for a local Compose test. Keep them in the provider's secret store.
 3. Enroll a `TRAFFIC_VIEWER` to review road events only, or a `TRAFFIC` operator to review events and record authorized road observations. A `COORDINATOR` also has access. Confirm the data checked time and the time on the actual provider event. The board retrieves up to 25 recent rows from a two-hour window and keeps the newest revision for a report ID. Unavailable and empty results give no assurance about an individual road.
 
 During the authenticated source check on 27 November 2026 (IST), the current two-hour query returned no events. The newest observation in the resource’s latest payload was on 2 February 2026 (IST). Confirm reporting cadence with the provider before relying on current event coverage.
@@ -21,7 +21,7 @@ The server uses the IUDX token API and fixed Bengaluru traffic resource. Provide
 
 ## Enroll and revoke workspace access
 
-A deployment starts with operator access disabled. For a controlled deployment, use `HYDROGRID_OPERATOR_ACCOUNTS` to list authorized accounts in the following format.
+A deployment starts with operator access disabled. For a controlled deployment, use `FLOODVEYA_OPERATOR_ACCOUNTS` to list authorized accounts in the following format.
 
 ```text
 operator-id:SCOPE:SHA256_OF_ACCESS_CODE,second-operator:SCOPE:SHA256_OF_ACCESS_CODE

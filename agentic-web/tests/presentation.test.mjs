@@ -33,7 +33,7 @@ test("command center shows grounded historical metrics and responsive navigation
   assert.match(html,/Simulation only\. By design\./);
 });
 test("chat uses compact supported markup and readable contained tables",()=>{
-  const css=read("desk.css"),net=JSON.parse(read("hydrogrid.hocon"));
+  const css=read("desk.css"),net=JSON.parse(read("floodveya.hocon"));
   assert.match(net.tools[0].instructions,/never emit LaTeX delimiters/);
   assert.match(net.tools[0].instructions,/never label a snapshot with no closures as a hypothetical closure/);
   assert.match(css,/\.ns-msg\.bot\.ns-rich/);

@@ -4,14 +4,14 @@ import { randomUUID, randomBytes } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 
 const project = 'hydrogrid-recovery';
-assert.equal(process.env.HYDROGRID_RECOVERY_CONFIRM, 'disposable-local');
+assert.equal((process.env.FLOODVEYA_RECOVERY_CONFIRM ?? process.env.HYDROGRID_RECOVERY_CONFIRM), 'disposable-local');
 const ports = [18080, 18082];
 const bases = ports.map(p => 'http://127.0.0.1:' + p);
-const env = { ...process.env, HYDROGRID_PORT: String(ports[0]),
-  HYDROGRID_REPLICA_PORT: String(ports[1]), HYDROGRID_JWT_SECRET: randomBytes(48).toString('hex'),
-  HYDROGRID_DB_PASSWORD: randomBytes(24).toString('hex'),
-  HYDROGRID_IUDX_CLIENT_ID: '', HYDROGRID_IUDX_CLIENT_SECRET: '',
-  HYDROGRID_OPERATOR_ACCOUNTS: '', HYDROGRID_FIELD_ACCESS_CODE: '' };
+const env = { ...process.env, FLOODVEYA_PORT: String(ports[0]),
+  FLOODVEYA_REPLICA_PORT: String(ports[1]), FLOODVEYA_JWT_SECRET: randomBytes(48).toString('hex'),
+  FLOODVEYA_DB_PASSWORD: randomBytes(24).toString('hex'),
+  FLOODVEYA_IUDX_CLIENT_ID: '', FLOODVEYA_IUDX_CLIENT_SECRET: '',
+  FLOODVEYA_OPERATOR_ACCOUNTS: '', FLOODVEYA_FIELD_ACCESS_CODE: '' };
 const compose = (...args) => execFileSync('docker', ['compose', '-p', project, '-f', 'compose.yaml',
   '-f', 'compose.scaling.yaml', ...args], { env, stdio: 'inherit', timeout: 600000 });
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));

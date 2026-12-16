@@ -60,3 +60,8 @@ In isolated Compose, the earlier image used in the previous release verification
 ## FloodVeya domain migration
 
 The canonical frontend is `https://floodveya-response.vercel.app`. During the transition, an optional `HYDROGRID_ADDITIONAL_FRONTEND_ORIGIN` admits only a second exact HTTPS origin for account rewrites and STOMP. The original origin may remain assigned temporarily to let existing users synchronize pending browser-local reports. Browser sessions and IndexedDB do not migrate between origins; sign in again on the new address after syncing pending reports on the original address. Do not use wildcard CORS or change database, JWT, or service credentials for a public rebrand. The existing Render API hostname and internal environment keys intentionally remain stable.
+
+
+## Rebrand compatibility
+
+New backend configuration uses the `FLOODVEYA_` prefix (or the `floodveya.*` Spring property namespace). The existing Render variables and exact host remain valid through explicit fallback aliases; no secrets, database URLs, account cookies, or live integration identities were rotated. `VITE_FLOODVEYA_WS_URL` is preferred for new frontend configuration, with the existing Vite variable remaining valid. The canonical agent network is `/floodveya.network.json`; the predecessor path remains callable for existing peer links. Released migrations, existing Kafka topics, metrics, Redis keys, browser storage and simulation JSON fields retain backward-compatible identities.
