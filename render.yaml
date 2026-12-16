@@ -1,5 +1,5 @@
 services:
-  - name: hydrogrid-demo
+  - name: floodveya-api
     type: web
     runtime: docker
     region: singapore
@@ -10,14 +10,14 @@ services:
     envVars:
       - key: PORT
         value: "8080"
-      - key: HYDROGRID_DEMO_ENABLED
+      - key: FLOODVEYA_DEMO_ENABLED
         value: "true"
-      - key: HYDROGRID_FRONTEND_ORIGIN
+      - key: FLOODVEYA_FRONTEND_ORIGIN
         value: https://floodveya-response.vercel.app
-      - key: HYDROGRID_ADDITIONAL_FRONTEND_ORIGIN
-        value: https://hydrogrid-response.vercel.app
-      - key: HYDROGRID_JWT_SECRET
-        generateValue: true
+      - key: FLOODVEYA_ADDITIONAL_FRONTEND_ORIGIN
+        sync: false
+      - key: FLOODVEYA_JWT_SECRET
+        sync: false
       - key: SPRING_DATASOURCE_URL
         sync: false
       - key: SPRING_DATASOURCE_USERNAME
