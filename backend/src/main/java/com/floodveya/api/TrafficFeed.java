@@ -68,8 +68,8 @@ class TrafficFeed {
 
     @Autowired
     TrafficFeed(ObjectMapper mapper,
-                @Value("${FLOODVEYA_IUDX_CLIENT_ID:${HYDROGRID_IUDX_CLIENT_ID:}}") String clientId,
-                @Value("${FLOODVEYA_IUDX_CLIENT_SECRET:${HYDROGRID_IUDX_CLIENT_SECRET:}}") String clientSecret) {
+                @Value("${FLOODVEYA_IUDX_CLIENT_ID:}") String clientId,
+                @Value("${FLOODVEYA_IUDX_CLIENT_SECRET:}") String clientSecret) {
         this(Clock.systemUTC(), clientId.isBlank() || clientSecret.isBlank()
                 ? null : new IudxReader(mapper, clientId, clientSecret));
     }

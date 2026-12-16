@@ -4,7 +4,7 @@ export const UPSTREAM = "https://api.otari.ai/api/v1/chat/completions";
 export const LIMITS = Object.freeze({ bytes: 65536, maxTokens: 1200, perIpDay: 24, globalDay: 100, lifetime: 500 });
 export function demoConfig(env = process.env) {
   // Canonical variables take precedence; an explicitly empty value disables the feature.
-  const configured = key => env[`FLOODVEYA_${key}`] ?? env[`HYDROGRID_${key}`];
+  const configured = key => env[`FLOODVEYA_${key}`];
   if (configured("DEMO_ENABLED") !== "1" || configured("DEMO_BUDGET_CONFIRMED") !== "1") return null;
   if (!configured("DEMO_API_KEY") || !configured("DEMO_REDIS_URL") || !configured("DEMO_REDIS_TOKEN")) return null;
   let redis, origin;

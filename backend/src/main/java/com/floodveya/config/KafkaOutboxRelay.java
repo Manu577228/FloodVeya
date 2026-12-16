@@ -22,7 +22,7 @@ public class KafkaOutboxRelay {
         this.kafka = kafka;
         this.mapper = mapper;
     }
-    @Scheduled(fixedDelayString = "${FLOODVEYA_KAFKA_POLL_DELAY:${HYDROGRID_KAFKA_POLL_DELAY:PT0.25S}}")
+    @Scheduled(fixedDelayString = "${FLOODVEYA_KAFKA_POLL_DELAY:PT0.25S}")
     @Transactional
     public void relay() {
         var pending = db.sql("""

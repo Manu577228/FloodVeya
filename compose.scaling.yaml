@@ -1,7 +1,7 @@
 services:
   app:
     environment:
-      FLOODVEYA_JWT_SECRET: ${FLOODVEYA_JWT_SECRET:-${HYDROGRID_JWT_SECRET:?Set a local JWT signing key}}
+      FLOODVEYA_JWT_SECRET: ${FLOODVEYA_JWT_SECRET:?Set a local JWT signing key}
       FLOODVEYA_EVENT_INSTANCE_ID: app-a
 
   replica:
@@ -9,7 +9,7 @@ services:
       file: compose.yaml
       service: app
     environment:
-      FLOODVEYA_JWT_SECRET: ${FLOODVEYA_JWT_SECRET:-${HYDROGRID_JWT_SECRET:?Set a local JWT signing key}}
+      FLOODVEYA_JWT_SECRET: ${FLOODVEYA_JWT_SECRET:?Set a local JWT signing key}
       FLOODVEYA_EVENT_INSTANCE_ID: app-b
     ports: !override
-      - "127.0.0.1:${FLOODVEYA_REPLICA_PORT:-${HYDROGRID_REPLICA_PORT:-8082}}:8080"
+      - "127.0.0.1:${FLOODVEYA_REPLICA_PORT:-8082}:8080"

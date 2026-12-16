@@ -26,11 +26,11 @@
 
 set -eu
 
-database_url="${FLOODVEYA_DATABASE_URL:-${HYDROGRID_DATABASE_URL:-}}"
+database_url="${FLOODVEYA_DATABASE_URL:-}"
 if [ -n "$database_url" ]; then
   # Render provides credentials in this URI. Hikari receives them through separate variables.
   export SPRING_DATASOURCE_URL="jdbc:postgresql://${database_url##*@}"
-  unset FLOODVEYA_DATABASE_URL HYDROGRID_DATABASE_URL database_url
+  unset FLOODVEYA_DATABASE_URL database_url
 fi
 
 exec java -jar /app/floodveya.jar

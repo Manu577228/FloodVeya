@@ -33,8 +33,6 @@ test("atomic quota request includes per-IP, global-day and lifetime counters; no
   await assert.rejects(reserve(demoConfig(env),"192.0.2.1",async()=>({ok:false})));
 });
 
-test("legacy deployment variables remain accepted; canonical opt-out remains fail-closed", () => {
-  const legacy = Object.fromEntries(Object.entries(env).map(([key,value]) => [key.replace(/^FLOODVEYA_/, "HYDROGRID_"),value]));
-  assert.deepEqual(demoConfig(legacy), demoConfig(env));
-  assert.equal(demoConfig({...legacy, FLOODVEYA_DEMO_ENABLED: ""}), null);
+test("canonical deployment opt-out remains fail-closed", () => {
+  assert.equal(demoConfig({...env, FLOODVEYA_DEMO_ENABLED: ""}), null);
 });

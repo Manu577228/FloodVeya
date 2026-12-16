@@ -47,7 +47,7 @@ public class LiveUpdates {
     private boolean kafkaEnabled;
 
     public LiveUpdates(JdbcClient db, SimpMessagingTemplate messaging, SimpUserRegistry subscribers,
-                       @Value("${FLOODVEYA_EVENT_INSTANCE_ID:${HYDROGRID_EVENT_INSTANCE_ID:}}") String instance) {
+                       @Value("${FLOODVEYA_EVENT_INSTANCE_ID:}") String instance) {
         this.db = db;
         this.messaging = messaging;
         this.subscribers = subscribers;
@@ -66,7 +66,7 @@ public class LiveUpdates {
                 .param("type", type).param("entity", entityId).update();
     }
 
-    @Scheduled(fixedDelayString = "${FLOODVEYA_EVENT_POLL_DELAY:${HYDROGRID_EVENT_POLL_DELAY:PT0.5S}}")
+    @Scheduled(fixedDelayString = "${FLOODVEYA_EVENT_POLL_DELAY:PT0.5S}")
     public void relay() {
         if (subscribers.getUserCount() == 0) return;
         // Read committed events that this node has yet to deliver. A higher insert

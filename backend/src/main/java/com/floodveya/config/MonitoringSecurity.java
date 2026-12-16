@@ -20,7 +20,7 @@ class MonitoringSecurity {
     @Bean
     @Order(1)
     SecurityFilterChain monitoringFilterChain(HttpSecurity http,
-                                               @Value("${FLOODVEYA_MONITORING_TOKEN:${HYDROGRID_MONITORING_TOKEN:}}") String token) throws Exception {
+                                               @Value("${FLOODVEYA_MONITORING_TOKEN:}") String token) throws Exception {
         byte[] expected = ("Bearer " + token).getBytes(StandardCharsets.UTF_8);
         return http.securityMatcher("/actuator/**")
                 .csrf(AbstractHttpConfigurer::disable)
