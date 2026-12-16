@@ -1,12 +1,12 @@
 # Dispatch policy benchmark
 
-HydroGrid reached **135 of 141 critical reports** across nine synthetic runs. FIFO reached **92 of 141**. HydroGrid reached **659 of 930 reports overall**, while FIFO reached **670 of 930**. The HydroGrid policy lowered the pooled median from 24 to 18 simulated minutes and raised the pooled p95 from 80 to 86 minutes. These trade-offs show why a judge should read coverage and response time together.
+FloodVeya reached **135 of 141 critical reports** across nine synthetic runs. FIFO reached **92 of 141**. FloodVeya reached **659 of 930 reports overall**, while FIFO reached **670 of 930**. The FloodVeya policy lowered the pooled median from 24 to 18 simulated minutes and raised the pooled p95 from 80 to 86 minutes. These trade-offs show why a judge should read coverage and response time together.
 
 ![Bar charts comparing critical coverage, overall coverage, and p95 simulated response for the three workloads](assets/dispatch-study.png)
 
 ## Design
 
-Each run generates one incident stream and fleet from its seed and replays both policies against the same release graph, flood closures, arrivals, offline delays, and feasibility constraints. FIFO prioritizes availability time, then reported time and ID, and prefers shorter open travel. HydroGrid recalculates triage score as incidents wait and ranks feasible units by travel time, spare capacity and equipment fit. Both use a 120-minute horizon, the same capacity and equipment requirements, and the same modeled service times. Results cover seeds **42, 1337 and 7** in each workload.
+Each run generates one incident stream and fleet from its seed and replays both policies against the same release graph, flood closures, arrivals, offline delays, and feasibility constraints. FIFO prioritizes availability time, then reported time and ID, and prefers shorter open travel. FloodVeya recalculates triage score as incidents wait and ranks feasible units by travel time, spare capacity and equipment fit. Both use a 120-minute horizon, the same capacity and equipment requirements, and the same modeled service times. Results cover seeds **42, 1337 and 7** in each workload.
 
 | Workload | Incidents | Units | Flood intensity | Network disruption |
 | --- | ---: | ---: | ---: | ---: |
@@ -18,7 +18,7 @@ The simulation generates severity from the report factors. The distribution is a
 
 ## All results
 
-Each paired cell lists **FIFO → HydroGrid**. Time values are simulated minutes. This table includes every seed and workload evaluated.
+Each paired cell lists **FIFO → FloodVeya**. Time values are simulated minutes. This table includes every seed and workload evaluated.
 
 | Workload | Seed | Critical reached | Reached | Unserved | Mean | Median | p95 | Fleet utilization |
 | --- | ---: | --- | --- | --- | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Each paired cell lists **FIFO → HydroGrid**. Time values are simulated minutes
 | Lighter demand | 1337 | 9/9 → 9/9 | 56 → 56 | 4 → 4 | 11.54 → 8.61 | 9 → 6 | 31 → 23 | 46.62% → 44.58% |
 | Lighter demand | 7 | 8/8 → 8/8 | 57 → 57 | 3 → 3 | 6.63 → 6.04 | 5 → 5 | 19 → 18 | 43.80% → 43.29% |
 
-| Pooled metric | FIFO | HydroGrid |
+| Pooled metric | FIFO | FloodVeya |
 | --- | ---: | ---: |
 | Critical reached | 92/141 (65.25%) | 135/141 (95.74%) |
 | Reached and unserved | 670 and 260 | 659 and 271 |
@@ -42,7 +42,7 @@ Each paired cell lists **FIFO → HydroGrid**. Time values are simulated minutes
 | Fleet utilization weighted by unit-minutes | 73.15% | 72.08% |
 | Invalid assignments found by trace checks | 0 | 0 |
 
-The most pronounced critical-coverage gains occur under flood surge. In those three runs HydroGrid reaches fewer reports overall. At reference seed 1337, it reaches one more critical report while mean response increases. At reference seed 7, it leaves four additional reports unserved. Its p95 is higher in six runs. Workload construction, small sample size, and censoring at the horizon prevent a general performance claim.
+The most pronounced critical-coverage gains occur under flood surge. In those three runs FloodVeya reaches fewer reports overall. At reference seed 1337, it reaches one more critical report while mean response increases. At reference seed 7, it leaves four additional reports unserved. Its p95 is higher in six runs. Workload construction, small sample size, and censoring at the horizon prevent a general performance claim.
 
 ## Definitions and measurement
 

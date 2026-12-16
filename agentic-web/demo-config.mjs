@@ -9,7 +9,7 @@ export function demoConfig(env = process.env) {
   try {
     redis = new URL(env.HYDROGRID_DEMO_REDIS_URL);
     if (redis.protocol !== "https:" || redis.username || redis.password || redis.search || redis.hash) return null;
-    if (env.VERCEL_ENV === "production") origin = "https://hydrogrid-agentic-desk.vercel.app";
+    if (env.VERCEL_ENV === "production") origin = "https://floodveya-agentic-desk.vercel.app";
     else if (env.VERCEL_ENV === "preview" && /^[a-z0-9-]+\.vercel\.app$/.test(env.VERCEL_URL || "")) origin = "https://" + env.VERCEL_URL;
     else return null;
   } catch { return null; }

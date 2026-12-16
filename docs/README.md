@@ -1,6 +1,6 @@
-# HydroGrid documentation
+# FloodVeya documentation
 
-Start with the public exercise and follow one fictional incident to its audit record. Use the architecture and workflow views to understand why a page behaves as it does, then use the Evidence Pack to inspect the decisions and verification behind it. [Live exercise](https://hydrogrid-response.vercel.app/) · [Project README](../README.md) · [90-second walkthrough](demo.md)
+Start with the public exercise and follow one fictional incident to its audit record. Use the architecture and workflow views to understand why a page behaves as it does, then use the Evidence Pack to inspect the decisions and verification behind it. [Live exercise](https://floodveya-response.vercel.app/) · [Project README](../README.md) · [90-second walkthrough](demo.md)
 
 ## Read by task
 
@@ -43,4 +43,4 @@ Start with the public exercise and follow one fictional incident to its audit re
 - **Private field input.** Location sharing requires consent and an authenticated board. Verification uses controlled fixtures, and public screenshots show the exercise or public map. [Security and privacy](security.md)
 - **Release evidence.** The production branch and two provider builds can have different commit identifiers when a later commit changes documentation. Read the verified application revision and hosted smoke results together. [Deployment record](deployment.md)
 
-[Source and commit history](https://github.com/Manu577228/HydroGrid/tree/submission-final-audit) · [CI](https://github.com/Manu577228/HydroGrid/actions/workflows/ci.yml?query=branch%3Asubmission-final-audit) · [Backend health](https://hydrogrid-demo-7v9f.onrender.com/api/health)
+[Source and commit history](https://github.com/Manu577228/FloodVeya/tree/submission-final-audit) · [CI](https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml?query=branch%3Asubmission-final-audit) · [Backend health](https://hydrogrid-demo-7v9f.onrender.com/api/health)

@@ -8,7 +8,7 @@ test("manifest fails closed without all secrets and explicit budget confirmation
   const manifest = {llm_router:{base_url:"https://api.otari.ai/api/v1",mock:false}};
   const output = configureManifest(manifest, env);
   assert.equal(output.llm_router.publisher_funded, true);
-  assert.equal(output.llm_router.base_url, "https://hydrogrid-agentic-desk.vercel.app/api/demo");
+  assert.equal(output.llm_router.base_url, "https://floodveya-agentic-desk.vercel.app/api/demo");
   assert.notEqual(output.llm_router.base_url, output.llm_router.byok_router);
   assert.doesNotMatch(JSON.stringify(output), /test-secret|test-quota-token|quota.example/);
 });

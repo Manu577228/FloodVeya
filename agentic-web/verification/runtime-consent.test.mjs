@@ -7,7 +7,7 @@ import { buildToolTable, dispatchToolCall, safeName } from "../dist/runtime/runn
 // Exercise the exact upstream runner shipped by the build, with controlled
 // consent and a fake peer transport. No LLM key, real peer call or browser UI.
 const config = JSON.parse(readFileSync(new URL("../dist/hydrogrid.network.json", import.meta.url), "utf8"));
-const origin = "https://hydrogrid-agentic-desk.vercel.app";
+const origin = "https://floodveya-agentic-desk.vercel.app";
 const peer = config.tools[0].tools[0];
 const summary = "Public paired simulation: 930 total, 141 critical; four alternative policies.";
 function setup(decision) {

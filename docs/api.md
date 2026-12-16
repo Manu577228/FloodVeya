@@ -1,4 +1,4 @@
-# HydroGrid API reference
+# FloodVeya API reference
 
 The base URL for these examples is `http://127.0.0.1:8080` on an isolated local instance. Requests with a JSON body use `Content-Type: application/json`. IDs are UUIDs unless stated otherwise. Use the IDs returned by your current exercise. JSON examples below omit unrelated fields and use <code>&lt;token&gt;</code> and <code>&lt;id&gt;</code> as placeholders.
 

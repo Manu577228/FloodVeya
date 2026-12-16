@@ -21,8 +21,8 @@ The README contains five overview diagrams. The supporting views show the system
 | [Deployment and operations architecture](architecture/deployment.md) | Production infrastructure (Flowchart) · CI and release workflow (Flowchart) · Environment topology (Flowchart) · Migration and readiness workflow (Sequence) · Recovery and rollback workflow (Flowchart) |
 | [Frontend components](architecture/frontend.md) | Level 3 · Browser application (Flowchart) |
 | [System context and containers](architecture/system.md) | Level 1 · System context (Flowchart) · Level 2 · Master system architecture (Flowchart) |
-| [HydroGrid architecture and engineering](engineering.md) | HydroGrid architecture and engineering (Flowchart) · Matching and routing (Sequence) · Offline and real-time reconciliation (Sequence) |
-| [HydroGrid 2.0 Codex evidence pack](evidence/CODEX_EVIDENCE_PACK.md) | Lifecycle records (Flowchart) |
+| [FloodVeya architecture and engineering](engineering.md) | FloodVeya architecture and engineering (Flowchart) · Matching and routing (Sequence) · Offline and real-time reconciliation (Sequence) |
+| [FloodVeya 2.0 Codex evidence pack](evidence/CODEX_EVIDENCE_PACK.md) | Lifecycle records (Flowchart) |
 | [Lifecycle · Understand](evidence/lifecycle/01-understand.md) | Problem decomposition (Flowchart) · Stakeholder interaction and system context (Flowchart) · Requirements and success criteria (Flowchart) |
 | [Lifecycle · Plan](evidence/lifecycle/02-plan.md) | Dependency decisions (Flowchart) |
 | [Lifecycle · Build](evidence/lifecycle/03-build.md) | Components and data ownership (Flowchart) |

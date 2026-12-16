@@ -8,7 +8,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                             ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -16,7 +16,7 @@
  *  ║  GITHUB     : https://github.com/Manu577228                      ║
  *  ║  YOUTUBE    : https://www.youtube.com/@code-with-Bharadwaj       ║
  *  ║  PORTFOLIO  : https://manu-bharadwaj-portfolio.vercel.app/       ║
- *  ║  DEPLOYMENT : https://hydrogrid-response.vercel.app/             ║
+ *  ║  DEPLOYMENT : https://floodveya-response.vercel.app/             ║
  *  ║                                                                  ║
  *  ║  © 2026 Manu Bharadwaj. All rights reserved.                     ║
  *  ║                                                                  ║
@@ -33,26 +33,35 @@ import java.util.Locale;
 
 @Component
 public final class FrontendOrigin {
-    private final String origin;
+    private final String[] origins;
 
-    FrontendOrigin(@Value("${hydrogrid.frontend-origin}") String configured) {
-        if (configured.isEmpty()) {
-            origin = configured;
-            return;
-        }
+    FrontendOrigin(@Value("${hydrogrid.frontend-origin}") String configured,
+                   @Value("${hydrogrid.additional-frontend-origin:}") String additional) {
+        String primary = validate(configured);
+        String secondary = validate(additional);
+        if (primary.isEmpty()) origins = secondary.isEmpty() ? new String[0] : new String[]{secondary};
+        else if (secondary.isEmpty() || primary.equals(secondary)) origins = new String[]{primary};
+        else origins = new String[]{primary, secondary};
+    }
+
+    private static String validate(String configured) {
+        if (configured.isEmpty()) return configured;
         URI candidate = URI.create(configured);
         String host = candidate.getHost();
         if (host == null || !configured.equals("https://" + host.toLowerCase(Locale.ROOT))) {
-            throw new IllegalArgumentException("HYDROGRID_FRONTEND_ORIGIN must be an HTTPS origin with no port or path");
+            throw new IllegalArgumentException("Frontend origins must be exact HTTPS origins with no port or path");
         }
-        origin = configured;
+        return configured;
     }
 
     String[] allowedOrigins() {
-        return origin.isEmpty() ? new String[0] : new String[]{origin};
+        return origins.clone();
     }
 
     public boolean matches(String requestOrigin) {
-        return !origin.isEmpty() && origin.equals(requestOrigin);
+        for (String origin : origins) {
+            if (origin.equals(requestOrigin)) return true;
+        }
+        return false;
     }
 }

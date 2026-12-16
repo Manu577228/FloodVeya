@@ -48,7 +48,8 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 @Testcontainers(disabledWithoutDocker = true)
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT,
-        properties = "hydrogrid.frontend-origin=https://hydrogrid-response.vercel.app")
+        properties = {"hydrogrid.frontend-origin=https://hydrogrid-response.vercel.app",
+                "hydrogrid.additional-frontend-origin=https://floodveya-response.vercel.app"})
 class CitizenAccountIntegrationTest {
     private static final String EMAIL = "qa-citizen@example.test";
     private static final String PASSWORD = "local-citizen-QA-password";
@@ -77,6 +78,10 @@ class CitizenAccountIntegrationTest {
         try (var client = HttpClient.newHttpClient()) {
             assertThat(proxiedRefresh(client, "https://hydrogrid-response.vercel.app", "same-origin", "https"))
                     .isEqualTo(204);
+            assertThat(proxiedRefresh(client, "https://floodveya-response.vercel.app", "same-origin", "https"))
+                    .isEqualTo(204);
+            assertThat(proxiedRefresh(client, "https://floodveya-response.vercel.app", "cross-site", "https"))
+                    .isEqualTo(403);
             assertThat(proxiedRefresh(client, "https://hydrogrid-response.vercel.app", "cross-site", "https"))
                     .isEqualTo(403);
             assertThat(proxiedRefresh(client, "https://hydrogrid-response.vercel.app", null, "https"))

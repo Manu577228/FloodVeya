@@ -1,6 +1,6 @@
 # Judge's evidence guide
 
-Start with the [live Vercel exercise](https://hydrogrid-response.vercel.app/) or the [walkthrough](demo.md). The [Codex Evidence Pack](evidence/CODEX_EVIDENCE_PACK.md) preserves the development timeline, actual prompt excerpts and individual records for the eight stages in the supplied competition brief. The [comprehensive judging matrix](evidence/TRACEABILITY_MATRIX.md#judging-criteria) links the scope, source, architecture and verification for all five criteria.
+Start with the [live Vercel exercise](https://floodveya-response.vercel.app/) or the [walkthrough](demo.md). The [Codex Evidence Pack](evidence/CODEX_EVIDENCE_PACK.md) preserves the development timeline, actual prompt excerpts and individual records for the eight stages in the supplied competition brief. The [comprehensive judging matrix](evidence/TRACEABILITY_MATRIX.md#judging-criteria) links the scope, source, architecture and verification for all five criteria.
 
 ## Lifecycle coverage and depth · 30
 
@@ -25,10 +25,10 @@ Historical root and subagent metadata records `gpt-6.2-sol` at `ultra`. Subagent
 
 ## Working result and engineering craft · 15
 
-The exercise demonstrates offline report and responder action replay, scoped STOMP, transactional dispatch/admission, hazard-avoiding routes and dashboard drill-down. Use the [testing report](testing.md), [review findings](evidence/REVIEW_FINDINGS.md), [split release CI](https://github.com/Manu577228/HydroGrid/actions/runs/45970866151), and [deployment record](deployment.md) to inspect the exact verification scope.
+The exercise demonstrates offline report and responder action replay, scoped STOMP, transactional dispatch/admission, hazard-avoiding routes and dashboard drill-down. Use the [testing report](testing.md), [review findings](evidence/REVIEW_FINDINGS.md), [split release CI](https://github.com/Manu577228/FloodVeya/actions/runs/45970866151), and [deployment record](deployment.md) to inspect the exact verification scope.
 
 ## Problem worth solving and originality · 10
 
-Flood response combines late reports, roads that can become inaccessible, and units with different equipment and capacity. HydroGrid makes those decisions observable in one replayable exercise, with separate sourced public context. In seed `1337`, HydroGrid serves 14 of 14 critical incidents versus FIFO's 13 of 14 while average response time for served incidents rises from 33.72 to 34.16 simulated minutes. In seed `7`, the HydroGrid mean drops and four more incidents go unserved. Check all seeds, denominators and methods in the [benchmark report](benchmarks.md).
+Flood response combines late reports, roads that can become inaccessible, and units with different equipment and capacity. FloodVeya makes those decisions observable in one replayable exercise, with separate sourced public context. In seed `1337`, FloodVeya serves 14 of 14 critical incidents versus FIFO's 13 of 14 while average response time for served incidents rises from 33.72 to 34.16 simulated minutes. In seed `7`, the FloodVeya mean drops and four more incidents go unserved. Check all seeds, denominators and methods in the [benchmark report](benchmarks.md).
 
 [Full requirement-to-evidence traceability](evidence/TRACEABILITY_MATRIX.md)

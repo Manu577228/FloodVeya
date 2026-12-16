@@ -39,7 +39,7 @@ Other website implementers can reuse the pattern in [site-actions.js](site-actio
 
 ### Directory candidate (not submitted)
 
-FloodVeya Open Agentic Desk — https://hydrogrid-agentic-desk.vercel.app/ — read-only synthetic disaster-exercise evidence, deterministic route comparisons and consent-gated declarative evidence review. Public manifest: https://hydrogrid-agentic-desk.vercel.app/agent-manifest.json . Source: https://github.com/Manu577228/FloodVeya/tree/main/agentic-web . Official directory inclusion is subject to the organizer's contribution process and approval.
+FloodVeya Open Agentic Desk — https://floodveya-agentic-desk.vercel.app/ — read-only synthetic disaster-exercise evidence, deterministic route comparisons and consent-gated declarative evidence review. Public manifest: https://floodveya-agentic-desk.vercel.app/agent-manifest.json . Source: https://github.com/Manu577228/FloodVeya/tree/main/agentic-web . Official directory inclusion is subject to the organizer's contribution process and approval.
 
 ### Public bridge access and grounding limits — 14 December 2026
 

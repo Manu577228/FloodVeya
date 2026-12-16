@@ -1,8 +1,8 @@
-# HydroGrid judge walkthrough
+# FloodVeya judge walkthrough
 
-Open the guest exercise in a fresh browser profile or private window while connected. Keep the same tab through dispatch, response and shelter admission so every page uses the same workspace. All incidents, units, exercise roads and shelter figures are fictional. A cold Render start can add about a minute before the walkthrough begins. [Hosted demo](https://hydrogrid-response.vercel.app/) · [Local setup](setup.md) · [Product gallery](showcase.md)
+Open the guest exercise in a fresh browser profile or private window while connected. Keep the same tab through dispatch, response and shelter admission so every page uses the same workspace. All incidents, units, exercise roads and shelter figures are fictional. A cold Render start can add about a minute before the walkthrough begins. [Hosted demo](https://floodveya-response.vercel.app/) · [Local setup](setup.md) · [Product gallery](showcase.md)
 
-## Experience HydroGrid in 90 Seconds
+## Experience FloodVeya in 90 Seconds
 
 | From app ready | Do this | What to look for |
 | --- | --- | --- |
@@ -19,10 +19,10 @@ The 90-second path assumes a warm app and a connected browser with JavaScript an
 2. **Prove the flood detour.** In **Simulation lab**, select **Flood route demonstration**. Choose **Market Cross** and **Canal Bridge**, then **Clear flood**. Apply **40%** shared map flood intensity. Road R05 closes and the route moves to two alternate segments through N11. Clear the flood before dispatching. [Routing and concurrency API tests](../e2e/tests/api.spec.mjs)
 3. **Confirm dispatch and track the response.** In **Command center**, inspect the new report’s priority reasons, equipment, spare places and route. Confirm the assignment and use **Open this mission**. Mark the unit en route and on scene. Keep the mission open while reserving space.
 4. **Reserve and admit.** In **Shelters**, choose a shelter with available places and select **Reserve spaces**. Link **Flood rescue request · N06** and reserve its three places. Choose **Check in**. The reservation becomes an admission while available space is unchanged from the post-reservation count. Return to that mission and select **Complete mission**. The audit records dispatch, mission and shelter events together. [Shelter transaction tests](../backend/src/test/java/com/hydrogrid/HydroGridIntegrationTest.java)
-5. **Compare policies.** Run **Simulation lab** with seed 1337, 100 reports, 15 units, 40% flood intensity and 30% chance of delayed reporting. Switch **Playback strategy** between FIFO and HydroGrid. Critical service changes from 13/14 to 14/14, while mean response rises from 33.72 to 34.16 simulated minutes. Export JSON or rerun all three published seeds. [Benchmark results](benchmarks.md)
+5. **Compare policies.** Run **Simulation lab** with seed 1337, 100 reports, 15 units, 40% flood intensity and 30% chance of delayed reporting. Switch **Playback strategy** between FIFO and FloodVeya. Critical service changes from 13/14 to 14/14, while mean response rises from 33.72 to 34.16 simulated minutes. Export JSON or rerun all three published seeds. [Benchmark results](benchmarks.md)
 
 ## Inspect the sourced Bengaluru view
 
-Choose two landmarks in **Live Bengaluru**. Inspect the OpenStreetMap snapshot date, Open-Meteo model timestamp and original Karnataka bulletin issue dates before interpreting them. The bounded street preview excludes closure and flood status. The public competition exercise requires no private field code, real GPS, or agency operator login. HydroGrid is a prototype. In India, use the official 112 service for emergencies. [Live Bengaluru](https://hydrogrid-response.vercel.app/#/live) · [Data sources and terms](attribution.md) · [Official 112 service](https://www.mha.gov.in/emergency-response-support-system-erss)
+Choose two landmarks in **Live Bengaluru**. Inspect the OpenStreetMap snapshot date, Open-Meteo model timestamp and original Karnataka bulletin issue dates before interpreting them. The bounded street preview excludes closure and flood status. The public competition exercise requires no private field code, real GPS, or agency operator login. FloodVeya is a prototype. In India, use the official 112 service for emergencies. [Live Bengaluru](https://floodveya-response.vercel.app/#/live) · [Data sources and terms](attribution.md) · [Official 112 service](https://www.mha.gov.in/emergency-response-support-system-erss)
 
 [Two-minute narration and recording storyboard](demo-script.md) · [Competition evidence](judging.md)

@@ -12,7 +12,7 @@ flowchart TB
     ExerciseTeam["Exercise coordinator,<br/>responder and shelter operator"]
     FieldOperator["Authorized field<br/>or city operator"]
   end
-  subgraph HydroGrid["HydroGrid browser and service boundary"]
+  subgraph FloodVeya["FloodVeya browser and service boundary"]
     Public["Public Bengaluru<br/>and citizen account"]
     Exercise["Browser-owned<br/>synthetic exercise"]
     Private["Private GPS board<br/>and city operations"]

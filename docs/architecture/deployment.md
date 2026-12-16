@@ -41,12 +41,12 @@ The browser fetches the dated OSM extract from the deployed frontend assets. It 
 
 | Endpoint | Verification |
 | --- | --- |
-| [Vercel production frontend](https://hydrogrid-response.vercel.app/) | Deployment `dpl_r7TKbbHxwzL4M2YNC1sDPQHyXAW8` built integration revision `5d08129b5e08847322d509318c9fd637c7f0c883`. Hosted workflow and PWA tests verified this build. |
-| [Vercel proxied health](https://hydrogrid-response.vercel.app/api/health) | API rewrite returned `UP` through Render and Neon. |
+| [Vercel production frontend](https://floodveya-response.vercel.app/) | Deployment `dpl_r7TKbbHxwzL4M2YNC1sDPQHyXAW8` built integration revision `5d08129b5e08847322d509318c9fd637c7f0c883`. Hosted workflow and PWA tests verified this build. |
+| [Vercel proxied health](https://floodveya-response.vercel.app/api/health) | API rewrite returned `UP` through Render and Neon. |
 | [Render combined fallback](https://hydrogrid-demo-7v9f.onrender.com/) and [direct health](https://hydrogrid-demo-7v9f.onrender.com/api/health) | Integration deploy `dep-dc4kgl17lnhs738r3p1g` ran `5d08129`. Later docs-only revision `de1f0447718be73a71650f233a6430ff865339cb` was observed live as `dep-dc4kjarrjlhs73fuo0ng`; both health paths were still `UP`. The current main deploy `dep-dc4km5s9v7es73fbnuqg` serves merge `388edee` with the same tested application files. |
 | Direct production socket | Hosted tests negotiated STOMP through `wss://hydrogrid-demo-7v9f.onrender.com/ws` and observed the scoped incident update. |
 
-The deployment IDs and provider observations are dated November 27, 2026 IST. Provider branches can differ while both hosted surfaces use the same application files. Documentation updates advance the submission branch without changing the app tree. CI passed on the docs-only revision in both the push and pull-request paths. [Split rollout evidence](../deployment.md#verified-split-release) · [Application integration revision](https://github.com/Manu577228/HydroGrid/commit/5d08129b5e08847322d509318c9fd637c7f0c883) · [Docs-only revision](https://github.com/Manu577228/HydroGrid/commit/de1f0447718be73a71650f233a6430ff865339cb) · [Push CI](https://github.com/Manu577228/HydroGrid/actions/runs/45971879455) · [Pull-request CI](https://github.com/Manu577228/HydroGrid/actions/runs/45972012099)
+The deployment IDs and provider observations are dated November 27, 2026 IST. Provider branches can differ while both hosted surfaces use the same application files. Documentation updates advance the submission branch without changing the app tree. CI passed on the docs-only revision in both the push and pull-request paths. [Split rollout evidence](../deployment.md#verified-split-release) · [Application integration revision](https://github.com/Manu577228/FloodVeya/commit/5d08129b5e08847322d509318c9fd637c7f0c883) · [Docs-only revision](https://github.com/Manu577228/FloodVeya/commit/de1f0447718be73a71650f233a6430ff865339cb) · [Push CI](https://github.com/Manu577228/FloodVeya/actions/runs/45971879455) · [Pull-request CI](https://github.com/Manu577228/FloodVeya/actions/runs/45972012099)
 
 ## CI and release workflow
 
@@ -76,7 +76,7 @@ flowchart TB
   Recover --> Develop
 ```
 
-The Docker release job builds the frontend and Spring Boot JAR through the same root Dockerfile that Render uses, then tests the combined image with local test fields and operator fixtures. A failure prints Compose service logs or retains Playwright traces as available, and teardown runs even on failure. Hosted split checks were separately executed during deployment verification. They are not a scheduled production checker. [Workflow](../../.github/workflows/ci.yml) · [Split-release successful run](https://github.com/Manu577228/HydroGrid/actions/runs/45970866151) · [Verification commands](../testing.md)
+The Docker release job builds the frontend and Spring Boot JAR through the same root Dockerfile that Render uses, then tests the combined image with local test fields and operator fixtures. A failure prints Compose service logs or retains Playwright traces as available, and teardown runs even on failure. Hosted split checks were separately executed during deployment verification. They are not a scheduled production checker. [Workflow](../../.github/workflows/ci.yml) · [Split-release successful run](https://github.com/Manu577228/FloodVeya/actions/runs/45970866151) · [Verification commands](../testing.md)
 
 ## Operational health and maintenance
 

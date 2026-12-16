@@ -6,11 +6,11 @@
   "rewrites": [
     {
       "source": "/api/health",
-      "destination": "https://hydrogrid-response.vercel.app/api/health"
+      "destination": "https://floodveya-response.vercel.app/api/health"
     },
     {
       "source": "/api/graph",
-      "destination": "https://hydrogrid-response.vercel.app/api/graph"
+      "destination": "https://floodveya-response.vercel.app/api/graph"
     }
   ],
   "headers": [
@@ -26,6 +26,19 @@
           "value": "nosniff"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "hydrogrid-agentic-desk.vercel.app"
+        }
+      ],
+      "destination": "https://floodveya-agentic-desk.vercel.app/:path*",
+      "permanent": false
     }
   ]
 }

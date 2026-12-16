@@ -20,4 +20,4 @@ node "$skill/scripts/build_network.mjs" dist/hydrogrid.hocon --manifest dist/age
 node "$skill/scripts/build_network.mjs" dist/hydrogrid.hocon --manifest dist/agent-manifest.json --check
 # Verify cross-origin public artifacts and CORS with the pinned official checker.
 peer=$(node -p 'JSON.parse(require("node:fs").readFileSync("hydrogrid.hocon","utf8")).tools[0].tools[0]')
-node "$skill/scripts/check_partner.mjs" "$peer" --origin https://hydrogrid-agentic-desk.vercel.app
+node "$skill/scripts/check_partner.mjs" "$peer" --origin https://floodveya-agentic-desk.vercel.app

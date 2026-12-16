@@ -1,4 +1,4 @@
-# HydroGrid security and privacy review
+# FloodVeya security and privacy review
 
 The review covered the public prototype, browser-owned exercises, citizen accounts, the test GPS workspace and private operator access. Source inspection, bounded automated checks and dependency metadata support the conclusions below. A production emergency service would require an independent security assessment, authoritative data agreements, incident response ownership and a privacy retention policy.
 
@@ -36,7 +36,7 @@ The historical pattern scan inspected 19 reachable commits and 255 unique blobs 
 
 ## Dependency audit
 
-Public package-advisory data was queried on 27 November 2026 IST. The Java OSV check covered 80 package coordinates. After the two Maven pins, matches fell from 22 across six packages to 10 across three. The repeat query returned no Jackson or PostgreSQL JDBC matches. Its remaining items have seven critical, one high and two moderate package ratings. Scanner severity describes a dependency. The applicability column records the source and configuration review of HydroGrid.
+Public package-advisory data was queried on 27 November 2026 IST. The Java OSV check covered 80 package coordinates. After the two Maven pins, matches fell from 22 across six packages to 10 across three. The repeat query returned no Jackson or PostgreSQL JDBC matches. Its remaining items have seven critical, one high and two moderate package ratings. Scanner severity describes a dependency. The applicability column records the source and configuration review of FloodVeya.
 
 | Finding | Applicability and resolution |
 | --- | --- |
