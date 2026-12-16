@@ -12,7 +12,7 @@ test("intelligence desk preserves unique runtime mount slots and public read con
 test("presentation retains runtime boot, both themes and text-only evidence rendering",()=>{
   const js=read("site.js"),css=read("desk.css");
   assert.match(js,/boot\("#agent-app"/);
-  assert.match(js,/hydrogrid-desk-theme/);
+  assert.match(js,/floodveya-desk-theme/);
   assert.match(js,/exerciseGraph,evidence/);
   assert.match(js,/JSON\.stringify\(data,null,2\)/);
   assert.doesNotMatch(js,/\.innerHTML\s*=/);

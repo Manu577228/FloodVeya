@@ -155,11 +155,11 @@ export function useQueueSync() {
     sync()
     const interval = window.setInterval(sync, 5000)
     window.addEventListener('online', sync)
-    window.addEventListener('hydrogrid-network', sync)
+    window.addEventListener('floodveya-network', sync)
     return () => {
       window.clearInterval(interval)
       window.removeEventListener('online', sync)
-      window.removeEventListener('hydrogrid-network', sync)
+      window.removeEventListener('floodveya-network', sync)
     }
   }, [])
 }

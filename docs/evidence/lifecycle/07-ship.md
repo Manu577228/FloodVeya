@@ -5,7 +5,7 @@
 - Historical 2.0 split deployment records below are retained. Do not treat a public URL or successful GitHub merge as proof of 3.0 production deployment.
 - Integrated release evidence: [PR #56](https://github.com/Manu577228/FloodVeya/pull/56), [PR #58](https://github.com/Manu577228/FloodVeya/pull/58), [PR #59](https://github.com/Manu577228/FloodVeya/pull/59), [PR #60](https://github.com/Manu577228/FloodVeya/pull/60); main CI [CI 47228526230](https://github.com/Manu577228/FloodVeya/actions/runs/47228526230) passed at `f25b1a4`.
 - Before publication, obtain provider-side deployment IDs and exact SHA for Vercel and Render; verify Neon connectivity without revealing secrets. Check signed-out UI, REST health, secure WebSocket delivery, offline replay and rollback route.
-- Participant reported the custom domain `hydrogrid.is-pro.dev`; this pass did not independently verify it or exact served revision. Record a timestamped health result separately from deployment provenance.
+- Participant reported the custom domain `the previously reported custom domain`; this pass did not independently verify it or exact served revision. Record a timestamped health result separately from deployment provenance.
 - Do not merge or deploy from this documentation branch without participant approval. [Deployment guide](../../deployment.md).
 
 ---
@@ -51,11 +51,11 @@ sequenceDiagram
 
 ## Verification gates and recovery
 
-1. Match the source revision and exact provider build, then inspect the separate [CI result](https://github.com/Manu577228/FloodVeya/actions/runs/45970866151). The engineering acceptance gate checks both provider health URLs and an actual browser, since Render’s landing-page probe does not prove Neon readiness. [Vercel health](https://floodveya-response.vercel.app/api/health) · [Render health](https://hydrogrid-demo-7v9f.onrender.com/api/health)
+1. Match the source revision and exact provider build, then inspect the separate [CI result](https://github.com/Manu577228/FloodVeya/actions/runs/45970866151). The engineering acceptance gate checks both provider health URLs and an actual browser, since Render’s landing-page probe does not prove Neon readiness. [Vercel health](https://floodveya-response.vercel.app/api/health) · Render health (provider endpoint configured separately)
 2. Exercise mobile navigation, scoped REST and direct STOMP. Check the host-only Secure/HttpOnly/Strict cookie attributes and confirm direct cross-site request rejection. Private GPS and agency write fixtures remain local. [Production smoke and CI](../../testing.md) · [Security](../../security.md)
 3. The startup build applies versioned Flyway migrations and checks the seeded graph on the health endpoint. A cold free-host wake can interrupt an initial browser run. Retry through readiness and re-run the functional checks. [Migrations](../../../backend/src/main/resources/db/migration) · [Deployment troubleshooting](../../deployment.md)
 4. If a corrective release must roll back, choose a prior artifact with compatible schema and access rules. Image rollback keeps the existing database and migration history. The earlier V3 artifact started against V5 in isolated Compose, but lacked the newer owner-proof protection. That narrow test does not approve a production rollback. [Tested recovery limit](../../deployment.md#recover-or-roll-back)
 
-[Live Vercel frontend](https://floodveya-response.vercel.app/) · [Combined Render fallback](https://hydrogrid-demo-7v9f.onrender.com/) · [Production topology and verification diagrams](../../architecture/README.md)
+[Live Vercel frontend](https://floodveya-response.vercel.app/) · Combined Render fallback (provider endpoint configured separately) · [Production topology and verification diagrams](../../architecture/README.md)
 
 **Recorded Codex configuration** · `gpt-6.2-sol` / `ultra`. Provider-specific commands and scoped browser checks gave direct evidence for rollout behavior and preserved participant approval. [D3, D5 and D7](../MODEL_DECISION_LOG.md) · [Automate](08-automate.md)

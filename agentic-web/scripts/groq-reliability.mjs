@@ -1,6 +1,6 @@
 // FloodVeya-only policy for the direct Groq GPT-OSS transport.
 // Does not touch publisher-funded routes, other providers or API key storage.
-export const FALLBACK_KEY = "hydrogrid-groq-fallback";
+export const FALLBACK_KEY = "floodveya-groq-fallback";
 export const HISTORY_CHARS = 6000;
 const PRIMARY = "openai/gpt-oss-120b", FALLBACK = "openai/gpt-oss-20b";
 export function isGroq(baseUrl, model) {

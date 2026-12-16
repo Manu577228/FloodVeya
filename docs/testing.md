@@ -28,13 +28,13 @@ Release verification covers the deployed main revision `940edb064d90053414370add
 | Deployment security and PWA | Both health URLs returned UP, the manifest and worker loaded, no credential markers appeared in 40 served JS chunks, and direct browser cross-site refresh returned 403. |
 | GitHub Actions | Both backend and release jobs passed. The backend job retried after a Maven Central HTTP 429 on the first attempt. |
 
-[Production frontend](https://floodveya-response.vercel.app/) · [Render API and fallback](https://hydrogrid-demo-7v9f.onrender.com/) · [Successful Actions run](https://github.com/Manu577228/FloodVeya/actions/runs/45970866151) · [Release details](deployment.md)
+[Production frontend](https://floodveya-response.vercel.app/) · Render API and fallback (provider endpoint configured separately) · [Successful Actions run](https://github.com/Manu577228/FloodVeya/actions/runs/45970866151) · [Release details](deployment.md)
 
 Run the public browser suite from `e2e`. Set the hosted-account opt-in only for an authorized synthetic account smoke test. The private GPS and operator write tests use isolated local fixtures.
 
 ```sh
 FLOODVEYA_BASE_URL=https://floodveya-response.vercel.app \
-FLOODVEYA_TEST_WS_URL=wss://hydrogrid-demo-7v9f.onrender.com/ws \
+FLOODVEYA_TEST_WS_URL="$BACKEND_WS_URL" \
 FLOODVEYA_TEST_HOSTED_ACCOUNT=1 npm test
 FLOODVEYA_BASE_URL=https://floodveya-response.vercel.app npm run check:accessibility
 ```

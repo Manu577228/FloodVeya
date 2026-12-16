@@ -94,7 +94,7 @@ jobs:
       - name: Responsive WCAG scan
         working-directory: e2e
         env:
-          HYDROGRID_SCREENSHOTS_DIR: audit-screenshots
+          FLOODVEYA_SCREENSHOTS_DIR: audit-screenshots
         run: |
           set -o pipefail
           npm run check:accessibility | tee audit-results.log

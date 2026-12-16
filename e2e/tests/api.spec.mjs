@@ -132,11 +132,11 @@ test('STOMP delivers new incident events to the correct workspace', async ({ pag
   if (url.protocol === 'http:') url.protocol = 'ws:';
 
   await page.evaluate(({ url, token, session }) => {
-    window.hydroGridStompTest = { subscribed: false, events: [], error: '' };
-    const trace = window.hydroGridStompTest;
+    window.floodVeyaStompTest = { subscribed: false, events: [], error: '' };
+    const trace = window.floodVeyaStompTest;
     const socket = new WebSocket(url, 'v12.stomp');
     socket.addEventListener('open', () => socket.send(
-      `CONNECT\naccept-version:1.2\nhost:hydrogrid\nAuthorization:Bearer ${token}\nheart-beat:0,0\n\n\0`,
+      `CONNECT\naccept-version:1.2\nhost:floodveya\nAuthorization:Bearer ${token}\nheart-beat:0,0\n\n\0`,
     ));
     socket.addEventListener('error', () => { trace.error = 'Socket error'; });
     socket.addEventListener('message', ({ data }) => {
@@ -152,12 +152,12 @@ test('STOMP delivers new incident events to the correct workspace', async ({ pag
   }, { url: url.href, token: coordinator.token, session });
 
   await expect.poll(() => page.evaluate(() => {
-    const { subscribed, error } = window.hydroGridStompTest;
+    const { subscribed, error } = window.floodVeyaStompTest;
     return error || subscribed;
   })).toBe(true);
   const created = new Set();
   await expect.poll(async () => {
-    const events = await page.evaluate(() => window.hydroGridStompTest.events.map((item) => item.entityId));
+    const events = await page.evaluate(() => window.floodVeyaStompTest.events.map((item) => item.entityId));
     if (events.some((id) => created.has(id))) return true;
     const response = await citizen.post('/api/incidents', sampleIncident());
     expect(response.ok()).toBeTruthy();

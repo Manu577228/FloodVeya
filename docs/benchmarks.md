@@ -2,7 +2,7 @@
 
 FloodVeya reached **135 of 141 critical reports** across nine synthetic runs. FIFO reached **92 of 141**. FloodVeya reached **659 of 930 reports overall**, while FIFO reached **670 of 930**. The FloodVeya policy lowered the pooled median from 24 to 18 simulated minutes and raised the pooled p95 from 80 to 86 minutes. These trade-offs show why a judge should read coverage and response time together.
 
-![Bar charts comparing critical coverage, overall coverage, and p95 simulated response for the three workloads](assets/dispatch-study.png)
+Bar charts comparing critical coverage, overall coverage, and p95 simulated response for the three workloads
 
 ## Design
 
@@ -56,7 +56,7 @@ Measured Nov 27, 2026 IST on the fresh isolated Compose build based on deployed 
 
 ## Reproduce
 
-Start the [local app](setup.md) on port 8080, then run these commands from the repository root. Use `HYDROGRID_BASE_URL` to point to a different local port.
+Start the [local app](setup.md) on port 8080, then run these commands from the repository root. Use `FLOODVEYA_BASE_URL` to point to a different local port.
 
 ```sh
 node deploy/benchmark.mjs

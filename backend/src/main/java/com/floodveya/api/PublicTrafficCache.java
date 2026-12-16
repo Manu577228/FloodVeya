@@ -41,6 +41,6 @@ class PublicTrafficCache {
         }
     }
     private void count(String outcome) {
-        metrics.counter("hydrogrid.redis.traffic.cache", "outcome", outcome).increment();
+        metrics.counter("floodveya.redis.traffic.cache", "outcome", outcome).increment();
     }
 }

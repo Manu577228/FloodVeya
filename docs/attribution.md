@@ -8,7 +8,7 @@
 | Bengaluru Traffic Police via India Urban Data Exchange | Enrolled access to the traffic connector. Credentialed resource queries display source time and staleness. The OpenStreetMap route calculation runs independently. | Query access under IUDX terms. Review provider conditions before any redistribution. [IUDX Resource APIs](https://docs.iudx.org.in/docs/consumer/consumer_data_access_apis/) · [FloodVeya access and recency scope](operations.md) |
 | Libraries | React, Leaflet, Recharts, Lucide, Spring and other dependencies run the application. | Dependencies retain their respective licenses. Inspect resolved versions in [frontend lockfile](../frontend/package-lock.json), [browser test lockfile](../e2e/package-lock.json), and [Maven build](../backend/pom.xml). |
 | Neon agent skills | Bundled development guides in [`.agents/skills`](../.agents/skills). | Apache-2.0. [Bundled license](licenses/Neon-Apache-2.0.txt) · [Upstream source](https://github.com/neondatabase/agent-skills) |
-| FloodVeya visuals | The landing image is an original generated illustration. Gallery images are actual captures of the application and exercise. | [Landing illustration](../frontend/public/floodveya-aerial.webp) · [Application captures](showcase.md) |
+| FloodVeya visuals | The landing image is an original generated illustration. Historical gallery images have been withdrawn pending fresh captures. | [Landing illustration](../frontend/public/floodveya-aerial.webp) · [Application captures](showcase.md) |
 
 ## Creator and repository copyright
 

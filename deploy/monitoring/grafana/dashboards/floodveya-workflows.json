@@ -1,5 +1,5 @@
 {
-  "uid": "hydrogrid-workflows",
+  "uid": "floodveya-workflows",
   "title": "FloodVeya Copilot and Workflows",
   "description": "Provider attempts, deterministic fallbacks, committed dispatches and idempotent synchronization.",
   "tags": [
@@ -23,7 +23,7 @@
       "type": "timeseries",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "h": 8,
@@ -60,7 +60,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum by (outcome) (rate(hydrogrid_copilot_inference_seconds_count{job=\"hydrogrid\"}[5m]))",
+          "expr": "sum by (outcome) (rate(floodveya_copilot_inference_seconds_count{job=\"floodveya\"}[5m]))",
           "legendFormat": "{{outcome}}",
           "instant": false,
           "range": true
@@ -74,7 +74,7 @@
       "type": "timeseries",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "h": 8,
@@ -111,7 +111,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum by (outcome) (rate(hydrogrid_copilot_inference_seconds_sum{job=\"hydrogrid\"}[5m])) / (sum by (outcome) (rate(hydrogrid_copilot_inference_seconds_count{job=\"hydrogrid\"}[5m])) > 0)",
+          "expr": "sum by (outcome) (rate(floodveya_copilot_inference_seconds_sum{job=\"floodveya\"}[5m])) / (sum by (outcome) (rate(floodveya_copilot_inference_seconds_count{job=\"floodveya\"}[5m])) > 0)",
           "legendFormat": "{{outcome}}",
           "instant": false,
           "range": true
@@ -125,7 +125,7 @@
       "type": "timeseries",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "h": 7,
@@ -162,7 +162,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum by (reason) (increase(hydrogrid_copilot_fallback_total{job=\"hydrogrid\"}[5m]))",
+          "expr": "sum by (reason) (increase(floodveya_copilot_fallback_total{job=\"floodveya\"}[5m]))",
           "legendFormat": "{{reason}}",
           "instant": false,
           "range": true
@@ -176,7 +176,7 @@
       "type": "timeseries",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "h": 8,
@@ -213,7 +213,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum by (strategy) (increase(hydrogrid_dispatch_confirmations_total{job=\"hydrogrid\"}[5m]))",
+          "expr": "sum by (strategy) (increase(floodveya_dispatch_confirmations_total{job=\"floodveya\"}[5m]))",
           "legendFormat": "{{strategy}}",
           "instant": false,
           "range": true
@@ -227,7 +227,7 @@
       "type": "timeseries",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "h": 8,
@@ -264,7 +264,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum by (operation, outcome) (increase(hydrogrid_sync_receipts_total{job=\"hydrogrid\"}[5m]))",
+          "expr": "sum by (operation, outcome) (increase(floodveya_sync_receipts_total{job=\"floodveya\"}[5m]))",
           "legendFormat": "{{operation}} \u00b7 {{outcome}}",
           "instant": false,
           "range": true

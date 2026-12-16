@@ -43,4 +43,4 @@ Start with the public exercise and follow one fictional incident to its audit re
 - **Private field input.** Location sharing requires consent and an authenticated board. Verification uses controlled fixtures, and public screenshots show the exercise or public map. [Security and privacy](security.md)
 - **Release evidence.** The production branch and two provider builds can have different commit identifiers when a later commit changes documentation. Read the verified application revision and hosted smoke results together. [Deployment record](deployment.md)
 
-[Source and commit history](https://github.com/Manu577228/FloodVeya/tree/submission-final-audit) · [CI](https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml?query=branch%3Asubmission-final-audit) · [Backend health](https://hydrogrid-demo-7v9f.onrender.com/api/health)
+[Source and commit history](https://github.com/Manu577228/FloodVeya/tree/submission-final-audit) · [CI](https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml?query=branch%3Asubmission-final-audit) · Backend health (provider endpoint configured separately)

@@ -128,8 +128,8 @@ class GroqCopilotTest {
                 observations, meters);
         assertTrue(copilot.selectReview("shelter capacity", OPTIONS).isEmpty());
         assertTrue(pending.isCancelled());
-        assertEquals(1, meters.get("hydrogrid.copilot.inference").tag("outcome", "timeout").timer().count());
-        assertEquals(1, meters.get("hydrogrid.copilot.fallback").tag("reason", "timeout").counter().count());
+        assertEquals(1, meters.get("floodveya.copilot.inference").tag("outcome", "timeout").timer().count());
+        assertEquals(1, meters.get("floodveya.copilot.fallback").tag("reason", "timeout").counter().count());
     }
 
     @Test
@@ -139,8 +139,8 @@ class GroqCopilotTest {
             return null;
         }, Duration.ofSeconds(2), observations, meters);
         assertTrue(copilot.selectReview("shelter capacity", OPTIONS).isEmpty());
-        assertTrue(meters.find("hydrogrid.copilot.inference").timers().isEmpty());
-        assertEquals(1, meters.get("hydrogrid.copilot.fallback").tag("reason", "missing_key").counter().count());
+        assertTrue(meters.find("floodveya.copilot.inference").timers().isEmpty());
+        assertEquals(1, meters.get("floodveya.copilot.fallback").tag("reason", "missing_key").counter().count());
     }
 
     @Test
@@ -150,7 +150,7 @@ class GroqCopilotTest {
             var current = observations.getCurrentObservation();
             assertNotNull(current);
             assertNotSame(requestObservation, current);
-            assertEquals("hydrogrid.copilot.inference", current.getContextView().getName());
+            assertEquals("floodveya.copilot.inference", current.getContextView().getName());
             assertEquals(requestObservation, current.getContextView().getParentObservation());
             return response(200, validAnswer("B"));
         });
@@ -159,12 +159,12 @@ class GroqCopilotTest {
         } finally {
             requestObservation.stop();
         }
-        assertTrue(meters.find("hydrogrid.copilot.fallback").counters().isEmpty());
-        assertEquals(1, meters.get("hydrogrid.copilot.inference").tag("outcome", "success").timer().count());
+        assertTrue(meters.find("floodveya.copilot.fallback").counters().isEmpty());
+        assertEquals(1, meters.get("floodveya.copilot.inference").tag("outcome", "success").timer().count());
         var retry = copilot("", "", request -> response(503, ""));
         assertTrue(retry.selectReview("shelter capacity", OPTIONS).isEmpty());
-        assertEquals(2, meters.get("hydrogrid.copilot.inference").tag("outcome", "provider_error").timer().count());
-        assertEquals(1, meters.get("hydrogrid.copilot.fallback").tag("reason", "provider_error").counter().count());
+        assertEquals(2, meters.get("floodveya.copilot.inference").tag("outcome", "provider_error").timer().count());
+        assertEquals(1, meters.get("floodveya.copilot.fallback").tag("reason", "provider_error").counter().count());
         var labelValues = meters.getMeters().stream().flatMap(meter -> meter.getId().getTags().stream())
                 .map(tag -> tag.getValue()).toList();
         assertFalse(labelValues.contains("shelter capacity"));

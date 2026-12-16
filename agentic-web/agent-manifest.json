@@ -49,9 +49,7 @@
         "front_man": "floodveya_assistant",
         "aliases": [
           "floodveya",
-          "floodveya_assistant",
-          "hydrogrid",
-          "hydrogrid_assistant"
+          "floodveya_assistant"
         ],
         "url": "floodveya"
       }

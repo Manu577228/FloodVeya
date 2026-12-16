@@ -706,11 +706,11 @@ class FloodVeyaIntegrationTest {
     }
 
     private double dispatchConfirmations(String strategy) {
-        return metrics.get("hydrogrid.dispatch.confirmations").tag("strategy", strategy).counter().count();
+        return metrics.get("floodveya.dispatch.confirmations").tag("strategy", strategy).counter().count();
     }
 
     private double receipts(String operation, String outcome) {
-        return metrics.get("hydrogrid.sync.receipts").tags("operation", operation, "outcome", outcome).counter().count();
+        return metrics.get("floodveya.sync.receipts").tags("operation", operation, "outcome", outcome).counter().count();
     }
 
     private String createIncident(String token) {

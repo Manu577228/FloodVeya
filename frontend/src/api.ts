@@ -96,7 +96,7 @@ let simulatedOffline = localStorage.getItem('hydrogrid-no-network') === 'true'
 export function setSimulatedOffline(next: boolean) {
   simulatedOffline = next
   localStorage.setItem('hydrogrid-no-network', String(next))
-  window.dispatchEvent(new Event('hydrogrid-network'))
+  window.dispatchEvent(new Event('floodveya-network'))
 }
 
 export function isSimulatedOffline() { return simulatedOffline }

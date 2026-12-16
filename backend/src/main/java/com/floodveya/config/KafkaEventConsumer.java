@@ -31,6 +31,6 @@ public class KafkaEventConsumer {
                 INSERT INTO kafka_event_receipts (event_id) VALUES (:id)
                 ON CONFLICT DO NOTHING
                 """).param("id", event.id()).update();
-        metrics.counter("hydrogrid.kafka.events", "outcome", inserted == 1 ? "accepted" : "duplicate").increment();
+        metrics.counter("floodveya.kafka.events", "outcome", inserted == 1 ? "accepted" : "duplicate").increment();
     }
 }

@@ -39,8 +39,8 @@ class GroqCopilot {
     private static final Duration ATTEMPT_TIMEOUT = Duration.ofSeconds(3);
     private static final Duration COOLDOWN = Duration.ofSeconds(30);
     private static final Pattern VALID_MODEL = Pattern.compile("[a-zA-Z0-9][a-zA-Z0-9_./-]{0,99}");
-    private static final String INFERENCE = "hydrogrid.copilot.inference";
-    private static final String FALLBACK = "hydrogrid.copilot.fallback";
+    private static final String INFERENCE = "floodveya.copilot.inference";
+    private static final String FALLBACK = "floodveya.copilot.fallback";
     private final ObjectMapper json;
     private final String key;
     private final List<String> models;

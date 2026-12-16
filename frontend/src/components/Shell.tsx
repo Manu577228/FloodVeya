@@ -228,7 +228,7 @@ export function Shell({ children }: PropsWithChildren) {
   const [paletteOpen, setPaletteOpen] = useState(false)
   const [logoutPending, setLogoutPending] = useState(false)
   const [logoutFailed, setLogoutFailed] = useState(false)
-  const [compact, setCompact] = useState(() => { try { return localStorage.getItem('hydrogrid-sidebar') === 'compact' } catch { return false } })
+  const [compact, setCompact] = useState(() => { try { return localStorage.getItem('floodveya-sidebar') === 'compact' } catch { return false } })
   const [focus, setFocus] = useState(false)
   const focusTrigger = useRef<HTMLButtonElement>(null)
   const theme = useTheme()
@@ -314,7 +314,7 @@ export function Shell({ children }: PropsWithChildren) {
         <Button variant="ghost" size="icon" className="platform-collapse" aria-label={compact ? 'Expand sidebar' : 'Collapse sidebar'}
           title={compact ? 'Expand sidebar' : 'Collapse sidebar'} onClick={() => {
             setCompact(!compact)
-            try { localStorage.setItem('hydrogrid-sidebar', compact ? 'expanded' : 'compact') } catch { /* current state still applies */ }
+            try { localStorage.setItem('floodveya-sidebar', compact ? 'expanded' : 'compact') } catch { /* current state still applies */ }
           }}>{compact ? <PanelLeftOpen size={16} /> : <PanelLeftClose size={16} />}</Button>
       </div>
       <WorkspaceSwitch />

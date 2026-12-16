@@ -1,6 +1,6 @@
 # FloodVeya 2.0 release notes and evidence
 
-FloodVeya pairs an authentic, isolated disaster response exercise with sourced public conditions and private test workspaces. Open the [live landing page](https://hydrogrid-demo-7v9f.onrender.com/), choose **Start interactive demo**, and follow the [four-minute walkthrough](demo.md). No signup is needed for a practice SOS.
+FloodVeya pairs an authentic, isolated disaster response exercise with sourced public conditions and private test workspaces. Open the [live landing page](https://floodveya-response.vercel.app/), choose **Start interactive demo**, and follow the [four-minute walkthrough](demo.md). No signup is needed for a practice SOS.
 
 ## Lifecycle
 
@@ -12,7 +12,7 @@ FloodVeya pairs an authentic, isolated disaster response exercise with sourced p
 | Test | Compare the untouched baseline with the new Compose build. Exercise atomic state changes in PostGIS, browser workflows in Playwright, and deterministic comparisons under the same seed. [Benchmark methodology](benchmarks.md) |
 | Review | Check session identifier ownership, token boundaries, role scopes, stale views, visual overflow, and accessibility in both themes. Review the keyboard path and source labels. |
 | Document | Capture browser and timing measurements, previous workspace behavior, API changes and remaining operational constraints in these release notes and the repository documentation. |
-| Ship | Commit on `hydrogrid-2-final` and deploy the reviewed merge through the existing Render and Neon setup after authorization. |
+| Ship | Commit on the historical 2.0 release branch and deploy the reviewed merge through the existing Render and Neon setup after authorization. |
 | Automate | Verify the pull request and released commit through GitHub Actions. Reuse Compose, bounded readiness checks and the deterministic benchmark runner. |
 
 The release brief asked for a map-first command center, metrics sourced from application records, and complete core flows before extensions. Delegated work was split by component and API ownership. The [model decision log](evidence/MODEL_DECISION_LOG.md) records root and inherited settings. The app uses deterministic code for triage, routing, and dispatch.
@@ -41,10 +41,10 @@ Older browser workspaces had no proof of ownership. On first visit to 2.0, that 
 Run the release in an isolated Docker project when the existing development ports are in use.
 
 ```sh
-HYDROGRID_PORT=8088 docker compose -p hydrogrid-2-qa -f compose.yaml up -d --build --wait
+FLOODVEYA_PORT=8088 docker compose -p floodveya-2-qa -f compose.yaml up -d --build --wait
 (cd backend && mvn -B -ntp verify)
 (cd frontend && npm ci && npm run build)
-(cd e2e && npm ci && HYDROGRID_BASE_URL=http://127.0.0.1:8088 npm test)
+(cd e2e && npm ci && FLOODVEYA_BASE_URL=http://127.0.0.1:8088 npm test)
 ```
 
 For Java and Vite development the API target defaults to port 8081 and the host database to 5433. When port 5433 is free, `compose.development.yaml` adds the loopback database port to a separately named Compose project. The existing port 8080 deployment and tunnel use their original configuration.

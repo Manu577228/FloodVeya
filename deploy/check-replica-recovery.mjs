@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { randomUUID, randomBytes } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 
-const project = 'hydrogrid-recovery';
+const project = 'floodveya-recovery';
 assert.equal((process.env.FLOODVEYA_RECOVERY_CONFIRM ?? process.env.HYDROGRID_RECOVERY_CONFIRM), 'disposable-local');
 const ports = [18080, 18082];
 const bases = ports.map(p => 'http://127.0.0.1:' + p);

@@ -55,6 +55,6 @@ flowchart TB
 
 The Vercel and Render frontend URLs share the same API and Neon database. The browser isolates their refresh cookies, service workers, local storage and IndexedDB. Switching URLs can require a new sign-in and starts a separate local exercise unless the existing browser origin is used again. An offline queue on one origin remains on that origin. Keep the originating tab or URL available to finish synchronization.
 
-The Vercel build points STOMP at Render through `VITE_HYDROGRID_WS_URL`. The Render build and Vite development use the page origin by default. HTTP requests remain relative `/api` on both hosted URLs. [Application configuration](../../frontend/src/api.ts) · [First-party rewrite](../../frontend/vercel.json) · [Production topology](deployment.md)
+The Vercel build points STOMP at Render through `VITE_FLOODVEYA_WS_URL`. The Render build and Vite development use the page origin by default. HTTP requests remain relative `/api` on both hosted URLs. [Application configuration](../../frontend/src/api.ts) · [First-party rewrite](../../frontend/vercel.json) · [Production topology](deployment.md)
 
 The Vercel release verification recorded 15 passing Playwright cases, two skipped private write fixtures and 120 sampled layout, axe and browser-error checks with no findings. The isolated combined release ran all 17 browser cases. [Verification record](../testing.md#dedicated-vercel-release-verification) · [Playwright suites](../../e2e/tests)

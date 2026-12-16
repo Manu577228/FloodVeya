@@ -9,14 +9,14 @@ server {
   index index.html;
 
   location /api/ {
-    proxy_pass ${HYDROGRID_API_UPSTREAM};
+    proxy_pass ${FLOODVEYA_API_UPSTREAM};
     proxy_http_version 1.1;
     proxy_set_header Host $host;
     proxy_set_header X-Forwarded-Proto $scheme;
   }
 
   location /ws {
-    proxy_pass ${HYDROGRID_API_UPSTREAM};
+    proxy_pass ${FLOODVEYA_API_UPSTREAM};
     proxy_http_version 1.1;
     proxy_set_header Host $host;
     proxy_set_header Upgrade $http_upgrade;

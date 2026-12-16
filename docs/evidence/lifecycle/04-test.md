@@ -14,7 +14,7 @@
 
 - Nine paired simulations: FIFO 92/141 critical, 670/930 total; 2.0 135/141, 659/930; initial 3.0 138/141, 648/930; beam 138/141, 654/930. Beam improves initial 3.0 total by six but trails FIFO by 16 overall.
 - Local 100 VU read-only workload reached 219.64 requests/s and 28.17 ms p95. Running SHA and resource utilization were not independently captured.
-- Reproduce only in a disposable environment: follow [setup](../../setup.md), [tests](../../testing.md), and run `HYDROGRID_RECOVERY_CONFIRM=disposable-local node deploy/check-replica-recovery.mjs`. No database failover, exactly-once delivery or production capacity claim.
+- Reproduce only in a disposable environment: follow [setup](../../setup.md), [tests](../../testing.md), and run `FLOODVEYA_RECOVERY_CONFIRM=disposable-local node deploy/check-replica-recovery.mjs`. No database failover, exactly-once delivery or production capacity claim.
 - No new local test execution was performed during this documentation pass.
 
 ---

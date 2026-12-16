@@ -24,8 +24,8 @@ class KafkaEventConsumerTest {
         String payload = mapper.writeValueAsString(event);
         consumer.consume(payload);
         consumer.consume(payload);
-        assertEquals(1.0, metrics.counter("hydrogrid.kafka.events", "outcome", "accepted").count());
-        assertEquals(1.0, metrics.counter("hydrogrid.kafka.events", "outcome", "duplicate").count());
+        assertEquals(1.0, metrics.counter("floodveya.kafka.events", "outcome", "accepted").count());
+        assertEquals(1.0, metrics.counter("floodveya.kafka.events", "outcome", "duplicate").count());
     }
     @Test
     void invalidEventNeverTouchesDatabase() {

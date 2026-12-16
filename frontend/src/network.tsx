@@ -66,11 +66,11 @@ export function NetworkProvider({ children }: PropsWithChildren) {
     }
     window.addEventListener('online', update)
     window.addEventListener('offline', update)
-    window.addEventListener('hydrogrid-network', update)
+    window.addEventListener('floodveya-network', update)
     return () => {
       window.removeEventListener('online', update)
       window.removeEventListener('offline', update)
-      window.removeEventListener('hydrogrid-network', update)
+      window.removeEventListener('floodveya-network', update)
     }
   }, [])
   useEffect(() => {

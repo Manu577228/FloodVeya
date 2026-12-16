@@ -25,5 +25,5 @@ jobs:
         run: node --test verification/*.test.mjs
       - uses: actions/upload-artifact@v4
         with:
-          name: hydrogrid-agentic-web
+          name: floodveya-agentic-web
           path: agentic-web/dist

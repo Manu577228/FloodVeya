@@ -22,7 +22,7 @@ class ExerciseMetrics {
 
     ExerciseMetrics(MeterRegistry registry) {
         for (DispatchStrategy strategy : DispatchStrategy.values()) {
-            confirmations.put(strategy, Counter.builder("hydrogrid.dispatch.confirmations")
+            confirmations.put(strategy, Counter.builder("floodveya.dispatch.confirmations")
                     .description("Committed exercise dispatch confirmations")
                     .tag("strategy", tag(strategy))
                     .register(registry));
@@ -43,7 +43,7 @@ class ExerciseMetrics {
     }
 
     private static Counter receiptCounter(MeterRegistry registry, SyncOperation operation, String outcome) {
-        return Counter.builder("hydrogrid.sync.receipts")
+        return Counter.builder("floodveya.sync.receipts")
                 .description("Committed exercise SOS and mission receipts for immediate submissions and device queue replay")
                 .tags("operation", tag(operation), "outcome", outcome)
                 .register(registry);

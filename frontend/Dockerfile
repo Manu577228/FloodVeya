@@ -6,7 +6,7 @@ COPY . .
 RUN npm run build
 
 FROM nginx:1.28-alpine
-ENV HYDROGRID_API_UPSTREAM=http://backend:8080
+ENV FLOODVEYA_API_UPSTREAM=http://backend:8080
 COPY nginx.conf.template /etc/nginx/templates/default.conf.template
 COPY --from=build /app/dist /usr/share/nginx/html
 EXPOSE 80

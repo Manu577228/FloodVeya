@@ -1,5 +1,5 @@
 {
-  "uid": "hydrogrid-operations",
+  "uid": "floodveya-operations",
   "title": "FloodVeya Operational Overview",
   "description": "Live synthetic exercise telemetry from authenticated Prometheus scrapes. Missing data is not healthy or zero. Threshold colors are local diagnostic guides, not production SLOs.",
   "tags": [
@@ -23,7 +23,7 @@
       "type": "stat",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "h": 5,
@@ -67,7 +67,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "up{job=\"hydrogrid\"}",
+          "expr": "up{job=\"floodveya\"}",
           "legendFormat": "Application",
           "instant": true,
           "range": false
@@ -81,7 +81,7 @@
       "type": "stat",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "h": 5,
@@ -92,7 +92,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum(rate(http_server_requests_seconds_count{job=\"hydrogrid\",uri=~\"/api(/.*)?\"}[5m]))",
+          "expr": "sum(rate(http_server_requests_seconds_count{job=\"floodveya\",uri=~\"/api(/.*)?\"}[5m]))",
           "instant": true,
           "range": false
         }
@@ -129,7 +129,7 @@
       "type": "stat",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "h": 5,
@@ -140,7 +140,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "100 * (sum(rate(http_server_requests_seconds_count{job=\"hydrogrid\",uri=~\"/api(/.*)?\",status=~\"5..\"}[5m])) or 0 * sum(rate(http_server_requests_seconds_count{job=\"hydrogrid\",uri=~\"/api(/.*)?\"}[5m]))) / (sum(rate(http_server_requests_seconds_count{job=\"hydrogrid\",uri=~\"/api(/.*)?\"}[5m])) > 0)",
+          "expr": "100 * (sum(rate(http_server_requests_seconds_count{job=\"floodveya\",uri=~\"/api(/.*)?\",status=~\"5..\"}[5m])) or 0 * sum(rate(http_server_requests_seconds_count{job=\"floodveya\",uri=~\"/api(/.*)?\"}[5m]))) / (sum(rate(http_server_requests_seconds_count{job=\"floodveya\",uri=~\"/api(/.*)?\"}[5m])) > 0)",
           "instant": true,
           "range": false
         }
@@ -194,7 +194,7 @@
       "type": "stat",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "h": 5,
@@ -205,7 +205,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "histogram_quantile(0.95, sum by (le) (rate(http_server_requests_seconds_bucket{job=\"hydrogrid\",uri=~\"/api(/.*)?\"}[5m])))",
+          "expr": "histogram_quantile(0.95, sum by (le) (rate(http_server_requests_seconds_bucket{job=\"floodveya\",uri=~\"/api(/.*)?\"}[5m])))",
           "instant": true,
           "range": false
         }
@@ -242,7 +242,7 @@
       "type": "stat",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "h": 5,
@@ -253,7 +253,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "100 * sum(hikaricp_connections_active{job=\"hydrogrid\"}) / (sum(hikaricp_connections_max{job=\"hydrogrid\"}) > 0)",
+          "expr": "100 * sum(hikaricp_connections_active{job=\"floodveya\"}) / (sum(hikaricp_connections_max{job=\"floodveya\"}) > 0)",
           "instant": true,
           "range": false
         }
@@ -307,7 +307,7 @@
       "type": "stat",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "h": 5,
@@ -318,7 +318,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "time() - max(timestamp(up{job=\"hydrogrid\"}))",
+          "expr": "time() - max(timestamp(up{job=\"floodveya\"}))",
           "instant": true,
           "range": false
         }
@@ -385,7 +385,7 @@
       "type": "timeseries",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "x": 0,
@@ -428,14 +428,14 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum(rate(http_server_requests_seconds_count{job=\"hydrogrid\",uri=~\"/api(/.*)?\"}[5m]))",
+          "expr": "sum(rate(http_server_requests_seconds_count{job=\"floodveya\",uri=~\"/api(/.*)?\"}[5m]))",
           "legendFormat": "Requests",
           "instant": false,
           "range": true
         },
         {
           "refId": "B",
-          "expr": "sum(rate(http_server_requests_seconds_count{job=\"hydrogrid\",uri=~\"/api(/.*)?\",status=~\"5..\"}[5m])) or 0 * sum(rate(http_server_requests_seconds_count{job=\"hydrogrid\",uri=~\"/api(/.*)?\"}[5m]))",
+          "expr": "sum(rate(http_server_requests_seconds_count{job=\"floodveya\",uri=~\"/api(/.*)?\",status=~\"5..\"}[5m])) or 0 * sum(rate(http_server_requests_seconds_count{job=\"floodveya\",uri=~\"/api(/.*)?\"}[5m]))",
           "legendFormat": "Server errors",
           "instant": false,
           "range": true
@@ -449,7 +449,7 @@
       "type": "timeseries",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "x": 12,
@@ -492,7 +492,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "100 * (sum(rate(http_server_requests_seconds_count{job=\"hydrogrid\",uri=~\"/api(/.*)?\",status=~\"5..\"}[5m])) or 0 * sum(rate(http_server_requests_seconds_count{job=\"hydrogrid\",uri=~\"/api(/.*)?\"}[5m]))) / (sum(rate(http_server_requests_seconds_count{job=\"hydrogrid\",uri=~\"/api(/.*)?\"}[5m])) > 0)",
+          "expr": "100 * (sum(rate(http_server_requests_seconds_count{job=\"floodveya\",uri=~\"/api(/.*)?\",status=~\"5..\"}[5m])) or 0 * sum(rate(http_server_requests_seconds_count{job=\"floodveya\",uri=~\"/api(/.*)?\"}[5m]))) / (sum(rate(http_server_requests_seconds_count{job=\"floodveya\",uri=~\"/api(/.*)?\"}[5m])) > 0)",
           "legendFormat": "5xx responses",
           "instant": false,
           "range": true
@@ -506,7 +506,7 @@
       "type": "timeseries",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "x": 0,
@@ -549,21 +549,21 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "histogram_quantile(0.5, sum by (le) (rate(http_server_requests_seconds_bucket{job=\"hydrogrid\",uri=~\"/api(/.*)?\"}[5m])))",
+          "expr": "histogram_quantile(0.5, sum by (le) (rate(http_server_requests_seconds_bucket{job=\"floodveya\",uri=~\"/api(/.*)?\"}[5m])))",
           "legendFormat": "p50",
           "instant": false,
           "range": true
         },
         {
           "refId": "B",
-          "expr": "histogram_quantile(0.95, sum by (le) (rate(http_server_requests_seconds_bucket{job=\"hydrogrid\",uri=~\"/api(/.*)?\"}[5m])))",
+          "expr": "histogram_quantile(0.95, sum by (le) (rate(http_server_requests_seconds_bucket{job=\"floodveya\",uri=~\"/api(/.*)?\"}[5m])))",
           "legendFormat": "p95",
           "instant": false,
           "range": true
         },
         {
           "refId": "C",
-          "expr": "histogram_quantile(0.99, sum by (le) (rate(http_server_requests_seconds_bucket{job=\"hydrogrid\",uri=~\"/api(/.*)?\"}[5m])))",
+          "expr": "histogram_quantile(0.99, sum by (le) (rate(http_server_requests_seconds_bucket{job=\"floodveya\",uri=~\"/api(/.*)?\"}[5m])))",
           "legendFormat": "p99",
           "instant": false,
           "range": true
@@ -577,7 +577,7 @@
       "type": "timeseries",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "x": 12,
@@ -620,7 +620,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum by (status) (rate(http_server_requests_seconds_count{job=\"hydrogrid\",uri=~\"/api(/.*)?\"}[5m]))",
+          "expr": "sum by (status) (rate(http_server_requests_seconds_count{job=\"floodveya\",uri=~\"/api(/.*)?\"}[5m]))",
           "legendFormat": "{{status}}",
           "instant": false,
           "range": true
@@ -647,7 +647,7 @@
       "type": "timeseries",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "x": 0,
@@ -690,14 +690,14 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum(jvm_memory_used_bytes{job=\"hydrogrid\",area=\"heap\"})",
+          "expr": "sum(jvm_memory_used_bytes{job=\"floodveya\",area=\"heap\"})",
           "legendFormat": "Used",
           "instant": false,
           "range": true
         },
         {
           "refId": "B",
-          "expr": "sum(jvm_memory_committed_bytes{job=\"hydrogrid\",area=\"heap\"})",
+          "expr": "sum(jvm_memory_committed_bytes{job=\"floodveya\",area=\"heap\"})",
           "legendFormat": "Committed",
           "instant": false,
           "range": true
@@ -711,7 +711,7 @@
       "type": "timeseries",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "x": 12,
@@ -754,28 +754,28 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum(hikaricp_connections_active{job=\"hydrogrid\"})",
+          "expr": "sum(hikaricp_connections_active{job=\"floodveya\"})",
           "legendFormat": "Active",
           "instant": false,
           "range": true
         },
         {
           "refId": "B",
-          "expr": "sum(hikaricp_connections_idle{job=\"hydrogrid\"})",
+          "expr": "sum(hikaricp_connections_idle{job=\"floodveya\"})",
           "legendFormat": "Idle",
           "instant": false,
           "range": true
         },
         {
           "refId": "C",
-          "expr": "sum(hikaricp_connections_pending{job=\"hydrogrid\"})",
+          "expr": "sum(hikaricp_connections_pending{job=\"floodveya\"})",
           "legendFormat": "Pending",
           "instant": false,
           "range": true
         },
         {
           "refId": "D",
-          "expr": "sum(hikaricp_connections_max{job=\"hydrogrid\"})",
+          "expr": "sum(hikaricp_connections_max{job=\"floodveya\"})",
           "legendFormat": "Maximum",
           "instant": false,
           "range": true
@@ -789,7 +789,7 @@
       "type": "timeseries",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "x": 0,
@@ -800,14 +800,14 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "100 * process_cpu_usage{job=\"hydrogrid\"}",
+          "expr": "100 * process_cpu_usage{job=\"floodveya\"}",
           "legendFormat": "Process · {{instance}}",
           "instant": false,
           "range": true
         },
         {
           "refId": "B",
-          "expr": "100 * system_cpu_usage{job=\"hydrogrid\"}",
+          "expr": "100 * system_cpu_usage{job=\"floodveya\"}",
           "legendFormat": "System · {{instance}}",
           "instant": false,
           "range": true
@@ -853,7 +853,7 @@
       "type": "timeseries",
       "datasource": {
         "type": "prometheus",
-        "uid": "hydrogrid-prometheus"
+        "uid": "floodveya-prometheus"
       },
       "gridPos": {
         "x": 12,
@@ -864,7 +864,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum by (instance) (rate(jvm_gc_pause_seconds_sum{job=\"hydrogrid\"}[5m]))",
+          "expr": "sum by (instance) (rate(jvm_gc_pause_seconds_sum{job=\"floodveya\"}[5m]))",
           "legendFormat": "Pause seconds / second · {{instance}}",
           "instant": false,
           "range": true

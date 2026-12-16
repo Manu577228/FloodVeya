@@ -13,7 +13,6 @@
 <a href="https://floodveya-response.vercel.app/"><img src="docs/assets/readme-icons/solid/button-play.svg" width="110" height="28" align="absmiddle" alt="Live app"></a>
 <a href="https://floodveya-agentic-desk.vercel.app/"><img src="docs/assets/readme-icons/solid/button-bot.svg" width="145" height="28" align="absmiddle" alt="Agentic Desk"></a>
 <a href="https://floodveya-voice-guide.vercel.app/"><img src="docs/assets/readme-icons/solid/button-microphone.svg" width="148" height="28" align="absmiddle" alt="ARIA voice guide"></a>
-<a href="https://drive.google.com/file/d/1FmsFFsrT8vD9kF-BMhG-OohGTDQN_t1L/view?usp=drive_link"><img src="docs/assets/readme-icons/solid/button-film.svg" width="118" height="28" align="absmiddle" alt="Full demo video"></a>
 </p>
 
 <p align="center"><a href="https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml/badge.svg?branch=main" alt="FloodVeya checks on main"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-111827" alt="MIT License"></a> <img src="https://img.shields.io/badge/Java-21-b45309" alt="Java 21"> <img src="https://img.shields.io/badge/React-19-0369a1" alt="React 19"> <img src="https://img.shields.io/badge/PostGIS-3.5-312e81" alt="PostGIS 3.5"></p>
@@ -66,7 +65,7 @@
 | Review priority | Open directly |
 | --- | --- |
 | Try the product | [Live exercise](https://floodveya-response.vercel.app/) · [90-second walkthrough](#experience-floodveya-in-90-seconds) |
-| Watch the demo | [Full product video](https://drive.google.com/file/d/1FmsFFsrT8vD9kF-BMhG-OohGTDQN_t1L/view?usp=drive_link) · [Judge guide](docs/demo.md) |
+| Product walkthrough | [Judge guide](docs/demo.md) |
 | Test the agent | [Agentic AI Desk](https://floodveya-agentic-desk.vercel.app/) · [Access instructions](#public-navigation-and-judge-access--11-december-2026-ist) (visitor's own Groq API key required) |
 | Review technical depth | [12 animated algorithms](#algorithmic-engineering-and-decision-intelligence) · [Architecture](#system-architecture) |
 | Check measured results | [Scientific benchmark](#scientific-benchmark) · [Security and tests](#security-privacy-and-test-evidence) |
@@ -110,13 +109,7 @@
 - **Verification:** [Main CI](https://github.com/Manu577228/FloodVeya/actions/runs/47293114852) passed. These are revision-specific local and CI measurements, not production guarantees.
 - **Production manual check — 14 December 2026 (IST):** The developer reports that the [live FloodVeya application](https://floodveya-response.vercel.app/) and its production functionality worked correctly during manual testing. This is a developer-reported functional check, not independent certification or a production capacity guarantee.
 
-<p align="center">
-  <a href="https://drive.google.com/file/d/1FmsFFsrT8vD9kF-BMhG-OohGTDQN_t1L/view?usp=drive_link">
-    <img src="docs/assets/readme-v3/product-full-demo.svg" width="100%" alt="FloodVeya 3.0 — Product Full Demo. Click to watch the complete video on Google Drive.">
-  </a>
-</p>
 
-<p align="center"><a href="https://drive.google.com/file/d/1FmsFFsrT8vD9kF-BMhG-OohGTDQN_t1L/view?usp=drive_link"><b>Product full demo</b></a></p>
 
 ---
 
@@ -186,7 +179,6 @@
 
 ![development lifecycle — illustrated execution trace](docs/assets/readme-v3/visual-development-lifecycle.svg)
 
-[Original animation](docs/assets/monochrome-gifs/development-lifecycle.gif)
 
 <details>
 <summary>Static development lifecycle</summary>
@@ -483,21 +475,14 @@ The project contribution is the integration of those decisions into a small, rep
 
 ## Product showcase
 
-Short walkthroughs from FloodVeya’s original practice workspace (2.0 media retained as historical examples).
+Explore the [live FloodVeya exercise](https://floodveya-response.vercel.app/) or follow the [product feature guide](docs/showcase.md).
 
-| Operations dashboard | Command center |
+| Feature | What to try |
 | --- | --- |
-| ![Practice dashboard walkthrough shows incident and fleet totals, the exercise map, and the critical incident queue.](docs/assets/monochrome-gifs/dashboard.gif) | ![Command center walkthrough selects a ranked SOS, inspects the route, and reviews the River 02 recommendation.](docs/assets/monochrome-gifs/command.gif) |
-| Time-window metrics and committed exercise activity. | Review priorities, route availability, and unit fit before dispatch. |
-
-| Offline SOS | Dispatch simulation |
-| --- | --- |
-| ![Practice SOS is saved on the device, appears as queued offline, and is ready for delivery after reconnect.](docs/assets/monochrome-gifs/sos-offline.gif) | ![Simulation lab shows the scenario seed, playback controls, and a FIFO versus FloodVeya comparison for the exercise run.](docs/assets/monochrome-gifs/simulation.gif) |
-| IndexedDB preserves the practice report until delivery. | Inspect coverage, elapsed response, utilization, and unserved reports. |
-
-<img src="docs/assets/monochrome-gifs/sos-mobile.gif" width="300" alt="Mobile practice SOS walkthrough shows selecting hazard and urgency, choosing a landmark, and adding people, depth, and conditions." />
-
-[Full screenshot gallery, including light and dark themes](docs/showcase.md)
+| Operations dashboard | Review exercise metrics, the incident queue and map. |
+| Command center | Compare priority, route availability and unit fit before dispatch. |
+| Offline SOS | Record a fictional report and reconnect to deliver it. |
+| Dispatch simulation | Compare coverage, response time and utilization on a common scenario. |
 
 <p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
@@ -559,7 +544,6 @@ Short walkthroughs from FloodVeya’s original practice workspace (2.0 media ret
 
 ![response workflow — illustrated execution trace](docs/assets/readme-v3/visual-response-workflow.svg)
 
-[Original animation](docs/assets/monochrome-gifs/response-workflow.gif)
 
 <details>
 <summary>Detailed response workflow — complete technical diagram</summary>
@@ -613,7 +597,6 @@ flowchart LR
 
 ![offline sync — illustrated execution trace](docs/assets/readme-v3/visual-offline-sync.svg)
 
-[Original animation](docs/assets/monochrome-gifs/offline-sync.gif)
 
 <details>
 <summary>Detailed synchronization sequence</summary>
@@ -683,7 +666,6 @@ sequenceDiagram
 
 ![system architecture — illustrated execution trace](docs/assets/readme-v3/visual-system-architecture.svg)
 
-[Original animation](docs/assets/monochrome-gifs/system-architecture.gif)
 
 <details>
 <summary>Detailed system architecture — complete technical diagram</summary>
@@ -784,7 +766,7 @@ The worked examples use small illustrative graphs and seeded exercise data. Each
 
 > *ಸ್ಥಿತಿ-ವರ್ಧಿತ ಡೈಕ್ಸ್ಟ್ರಾ — ಬೀದಿ ಮಾರ್ಗ ನಿರ್ಧಾರ · स्थिति-संवर्धित डाइक्स्ट्रा — सड़क मार्ग निर्धारण · స్థితి-వర్ధిత డైక్‌స్ట్రా — వీధి మార్గ నిర్ణయం · நிலை-மேம்படுத்திய டைக்ஸ்ட்ரா — தெரு வழித்தடம் · അവസ്ഥ-വർദ്ധിത ഡൈക്സ്ട്ര — തെരുവ് റൂട്ടിംഗ്*
 
-![Dijkstra compares two arrivals at D. The 700 m route completes a forbidden turn, so the legal route via C and D wins at 800 m.](docs/assets/readme-gifs-mono/street-dijkstra.gif)
+Dijkstra compares two arrivals at D. The 700 m route completes a forbidden turn, so the legal route via C and D wins at 800 m.
 
 [View static diagram](docs/assets/algorithms/street-dijkstra.svg)
 
@@ -810,7 +792,7 @@ The worked examples use small illustrative graphs and seeded exercise data. Each
 
 > *ಟ್ರೈ (ಪೂರ್ವಪದ ವೃಕ್ಷ) — ನಿಷೇಧಿತ ತಿರುವು ಅನುಕ್ರಮಗಳು · ट्राई (उपसर्ग वृक्ष) — निषिद्ध मोड़ अनुक्रम · ట్రై (ఉపసర్గ వృక్షం) — నిషేధిత మలుపు క్రమాలు · ட்ரை (முன்னொட்டு மரம்) — தடைசெய்யப்பட்ட திருப்ப வரிசைகள் · ട്രൈ (പ്രിഫിക്സ് ട്രീ) — നിരോധിത തിരിവ് ശ്രേണികൾ*
 
-![The trie follows edges 0 and 1, keeps prefixes 0–1 and 1 active, and rejects edge 4 when it completes the prohibited sequence 0–1–4.](docs/assets/readme-gifs-mono/restriction-trie.gif)
+The trie follows edges 0 and 1, keeps prefixes 0–1 and 1 active, and rejects edge 4 when it completes the prohibited sequence 0–1–4.
 
 [View static diagram](docs/assets/algorithms/restriction-trie.svg)
 
@@ -827,7 +809,7 @@ The router repeats this lookup for each candidate edge, carrying forward matchin
 
 > *ಬೈನರಿ ಮಿನ್-ಹೀಪ್ — ಮುಂದಿನ ಉತ್ತಮ ಅಭ್ಯರ್ಥಿ · बाइनरी मिन-हीप — अगला सर्वश्रेष्ठ उम्मीदवार · బైనరీ మిన్-హీప్ — తదుపరి ఉత్తమ అభ్యర్థి · பைனரி மின்-ஹீப் — அடுத்த சிறந்த வேட்பாளர் · ബൈനറി മിൻ-ഹീപ്പ് — അടുത്ത മികച്ച സ്ഥാനാർത്ഥി*
 
-![Insert a 350 m candidate, then extract the 300 m root. The 350 m candidate becomes the new root after sifting.](docs/assets/readme-gifs-mono/min-heap.gif)
+Insert a 350 m candidate, then extract the 300 m root. The 350 m candidate becomes the new root after sifting.
 
 [View static diagram](docs/assets/algorithms/min-heap.svg)
 
@@ -846,7 +828,7 @@ The example uses accumulated distances in **metres** as the heap keys. The tree 
 
 > *ತೂಕದ ಡೈಕ್ಸ್ಟ್ರಾ — ಪ್ರವಾಹ-ಅರಿವಿನ ರಕ್ಷಣಾ ಮಾರ್ಗ · भारित डाइक्स्ट्रा — बाढ़-सजग बचाव मार्ग · భారిత డైక్‌స్ట్రా — వరద-అవగాహన రక్షణ మార్గం · எடையிட்ட டைக்ஸ்ட்ரா — வெள்ள-விழிப்பு மீட்பு வழி · ഭാരിത ഡൈക്സ്ട്ര — പ്രളയ-ബോധമുള്ള രക്ഷാ റൂട്ട്*
 
-![The original 4-minute route uses A–T. After flooding closes A–T, weighted Dijkstra finds a 7-minute detour through B.](docs/assets/readme-gifs-mono/weighted-dijkstra.gif)
+The original 4-minute route uses A–T. After flooding closes A–T, weighted Dijkstra finds a 7-minute detour through B.
 
 [View static diagram](docs/assets/algorithms/weighted-dijkstra.svg)
 
@@ -867,7 +849,7 @@ The depot is S and the incident is T. Each road costs `distanceKm × 60 / speedK
 
 > *ನಿರ್ಬಂಧಿತ ಸಂಪನ್ಮೂಲ ಹಂಚಿಕೆ — ರಕ್ಷಣಾ ತಂಡ ಆಯ್ಕೆ · बाधित संसाधन आवंटन — बचाव इकाई चयन · నిర్బంధిత వనరుల కేటాయింపు — రక్షణ బృంద ఎంపిక · கட்டுப்பாட்டு வள ஒதுக்கீடு — மீட்புக் குழு தேர்வு · നിയന്ത്രിത വിഭവ വിന്യാസം — രക്ഷാ യൂണിറ്റ് തിരഞ്ഞെടുപ്പ്*
 
-![A medical SOS for five people filters out a unit without medical gear. M1 scores 7.00 and ranks ahead of M2 at 7.75.](docs/assets/readme-gifs-mono/unit-fit.gif)
+A medical SOS for five people filters out a unit without medical gear. M1 scores 7.00 and ranks ahead of M2 at 7.75.
 
 <details>
 <summary>Static unit selection diagram</summary>
@@ -906,7 +888,7 @@ flowchart TB
 
 > *ಎಲ್ಲಾ-ಜೋಡಿ ಮಾರ್ಗ ಪೂರ್ವಗಣನೆ — ನ್ಯಾಯಯುತ ಮರುಪ್ರದರ್ಶನ · सर्व-युग्म मार्ग पूर्वगणना — निष्पक्ष नीति पुनरावृत्ति · అన్ని-జతల మార్గ ముందస్తు గణన — న్యాయమైన పునఃప్రదర్శన · அனைத்து-இணை வழி முன்கணிப்பு — நியாயமான மறுஓட்டம் · എല്ലാ-ജോഡി റൂട്ട് മുൻകണക്കുകൂട്ടൽ — നീതിയുക്ത പുനരാവർത്തനം*
 
-![Close A–T, precompute all 16 route pairs, and reuse the 7-minute route from S to T in both simulation policies.](docs/assets/readme-gifs-mono/all-pairs.gif)
+Close A–T, precompute all 16 route pairs, and reuse the 7-minute route from S to T in both simulation policies.
 
 [View static diagram](docs/assets/algorithms/all-pairs.svg)
 
@@ -920,7 +902,7 @@ flowchart TB
 
 > *ರೇಖೆ–ಬಹುಭುಜ ಛೇದನ — ಮುಳುಗಿದ ರಸ್ತೆಗಳ ಗುರುತು · रेखा–बहुभुज प्रतिच्छेदन — बाढ़ग्रस्त सड़कों की पहचान · రేఖ–బహుభుజి ఖండన — మునిగిన రహదారుల గుర్తింపు · கோடு–பலகோண வெட்டு — வெள்ளச் சாலைகளை அடையாளம் காணுதல் · രേഖ–ബഹുഭുജ ഛേദനം — വെള്ളം കയറിയ റോഡുകൾ കണ്ടെത്തൽ*
 
-![R04 lies outside active flood polygon F01. R05 crosses its boundary twice and is blocked.](docs/assets/readme-gifs-mono/flood-intersection.gif)
+R04 lies outside active flood polygon F01. R05 crosses its boundary twice and is blocked.
 
 [View static diagram](docs/assets/algorithms/flood-intersection.svg)
 
@@ -936,7 +918,7 @@ flowchart TB
 
 > *ಸಮೀಪದ ನೆರೆ ಹುಡುಕಾಟ — SOS ಅನ್ನು ಗ್ರಾಫ್ ನೋಡ್‌ಗೆ ಜೋಡಿಸು · निकटतम पड़ोसी खोज — SOS को ग्राफ़ नोड से जोड़ें · సమీప పొరుగు శోధన — SOSను గ్రాఫ్ నోడ్‌కు జతచేయి · அருகிலுள்ள அண்டை தேடல் — SOS-ஐ வரைபட முனையுடன் இணை · ഏറ്റവും അടുത്ത അയൽ തിരയൽ — SOS ഗ്രാഫ് നോഡിലേക്ക്*
 
-![The exercise SOS is compared with nearby nodes. N06 is closest at 311 m, so the report snaps to N06.](docs/assets/readme-gifs-mono/nearest-node.gif)
+The exercise SOS is compared with nearby nodes. N06 is closest at 311 m, so the report snaps to N06.
 
 [View static diagram](docs/assets/algorithms/nearest-node.svg)
 
@@ -951,7 +933,7 @@ flowchart TB
 
 > *ಹ್ಯಾವರ್ಸೈನ್ ಸೂತ್ರ — ಭೌಗೋಳಿಕ ದೂರ · हैवरसाइन सूत्र — भौगोलिक दूरी · హావర్‌సైన్ సూత్రం — భౌగోళిక దూరం · ஹேவர்சைன் சூத்திரம் — புவியியல் தூரம் · ഹാവെർസൈൻ സൂത്രവാക്യം — ഭൂമിശാസ്ത്ര ദൂരം*
 
-![Waypoint coordinates give a central angle and a 1.123 km great-circle arc. The bend allowance yields a 1.258 km exercise road length.](docs/assets/readme-gifs-mono/haversine.gif)
+Waypoint coordinates give a central angle and a 1.123 km great-circle arc. The bend allowance yields a 1.258 km exercise road length.
 
 [View static diagram](docs/assets/algorithms/haversine.svg)
 
@@ -964,7 +946,7 @@ flowchart TB
 
 > *ಕ್ರಿಯಾಶೀಲ ಆದ್ಯತೆ ವೇಳಾಪಟ್ಟಿ — ಸಮಯದೊಂದಿಗೆ ಬದಲಾಗುವ ತುರ್ತು · गतिशील प्राथमिकता निर्धारण — समय के साथ बदलती तात्कालिकता · డైనమిక్ ప్రాధాన్య షెడ్యూలింగ్ — కాలంతో మారే అత్యవసరత · இயங்கு முன்னுரிமை அட்டவணை — நேரத்துடன் மாறும் அவசரம் · ചലനാത്മക മുൻഗണനാ ക്രമീകരണം — സമയത്തിനൊപ്പം മാറുന്ന അടിയന്തരത*
 
-![Report A leads at minute 26. Scores tie at minute 33. At minute 34, report B moves first with 139 points while A stays at 138.](docs/assets/readme-gifs-mono/triage-priority.gif)
+Report A leads at minute 26. Scores tie at minute 33. At minute 34, report B moves first with 139 points while A stays at 138.
 
 <details>
 <summary>Static priority scheduling diagram</summary>
@@ -1000,7 +982,7 @@ flowchart LR
 
 > *ಸ್ಥಿರ-ಕಾಲಹಂತ ಅನುಕರಣೆ — ರಕ್ಷಣಾ ಗಡಿಯಾರ · स्थिर-समय-चरण अनुकरण — बचाव घड़ी · స్థిర-కాల-దశ అనుకరణ — రక్షణ గడియారం · நிலையான நேர-படி உருவகப்படுத்தல் — மீட்புக் கடிகாரம் · സ്ഥിര-സമയഘട്ട സിമുലേഷൻ — രക്ഷാ ഘടികാരം*
 
-![In the seeded exercise the unit dispatches at minute 5, reaches the report at minute 11, and is available again at minute 21.](docs/assets/readme-gifs-mono/replay-timeline.gif)
+In the seeded exercise the unit dispatches at minute 5, reaches the report at minute 11, and is available again at minute 21.
 
 <details>
 <summary>Static simulation clock diagram</summary>
@@ -1034,7 +1016,7 @@ flowchart LR
 
 > *ಬೀಜಾಧಾರಿತ ಯಾದೃಚ್ಛಿಕ ಉತ್ಪಾದನೆ — ಪುನರುತ್ಪಾದಿಸಬಹುದಾದ ಸನ್ನಿವೇಶಗಳು · बीज-आधारित छद्म-यादृच्छिक उत्पादन — पुनरुत्पादनीय परिदृश्य · విత్తన-ఆధారిత యాదృచ్ఛిక ఉత్పత్తి — పునరుత్పాదక దృశ్యాలు · விதை-அடிப்படை போலி-சீரற்ற உருவாக்கம் — மீளுருவாக்கக் காட்சிகள் · സീഡ് അധിഷ്ഠിത വ്യാജ-യാദൃച്ഛിക ഉത്പാദനം — പുനരുത്പാദിപ്പിക്കാവുന്ന സാഹചര്യങ്ങൾ*
 
-![Seed 42 generates three incidents and two starting units. FIFO and FloodVeya each replay the same scenario.](docs/assets/readme-gifs-mono/seed-replay.gif)
+Seed 42 generates three incidents and two starting units. FIFO and FloodVeya each replay the same scenario.
 
 <details>
 <summary>Static seeded generation diagram</summary>
@@ -1266,7 +1248,6 @@ The stack below distinguishes application dependencies, infrastructure, external
 
 ![paired benchmark — illustrated execution trace](docs/assets/readme-v3/visual-paired-benchmark.svg)
 
-[Original animation](docs/assets/monochrome-gifs/paired-benchmark.gif)
 
 <details>
 <summary>Detailed comparison workflow</summary>
@@ -1871,14 +1852,14 @@ curl --fail http://127.0.0.1:8080/api/health
 
 | Role | Typeface | Where you see it |
 | --- | --- | --- |
-| **Headings** | ***Isometra*** | Hero, all 22 section banners, every algorithm GIF title |
-| **Body and translations** | *Playwrite NG Modern* | Sub-titles, GIF trace panels, English captions |
-| **Notes** | *Indie Flower* | Note cards and handwritten annotations inside GIFs |
-| **Signature** | *Mr De Haviland* | Hero, banners, GIF footers and the closing signature |
+| **Headings** | ***Isometra*** | Hero, all 22 section banners, algorithm illustration titles |
+| **Body and translations** | *Playwrite NG Modern* | Sub-titles, algorithm trace panels, English captions |
+| **Notes** | *Indie Flower* | Note cards and handwritten diagram annotations |
+| **Signature** | *Mr De Haviland* | Hero, banners, diagram footers and the closing signature |
 | **Symbols** | *Noto Sans Symbols* | Section icons, ① – ⑫ step markers |
 | **Indian scripts** | *Noto Sans Kannada · Devanagari · Telugu · Tamil · Malayalam* | Six-language captions |
 
-All fonts are embedded as subsets inside the SVGs (GitHub blocks external web fonts), and baked into the GIFs, so the typography renders identically everywhere. Fonts are from Google Fonts under the SIL Open Font License.
+All fonts are embedded as subsets inside the SVGs (GitHub blocks external web fonts), so the typography renders identically everywhere. Fonts are from Google Fonts under the SIL Open Font License.
 </details>
 
 - **© 2026 Manu Bharadwaj.**

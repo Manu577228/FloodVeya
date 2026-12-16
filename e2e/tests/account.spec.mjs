@@ -33,7 +33,7 @@ test('a citizen can register, restore the session, update settings and sign out'
   test.skip(!hostedSmoke && !['127.0.0.1', 'localhost', '[::1]'].includes(hostname),
     'Hosted account writes require an explicit opt-in for the FloodVeya production frontend.');
   const email = `citizen-${randomUUID()}@example.test`;
-  const password = `hydrogrid-qa-${randomUUID()}`;
+  const password = `floodveya-qa-${randomUUID()}`;
   await page.setViewportSize({ width: 390, height: 844 });
   const rejected = await request.get('/api/account/profile');
   expect(rejected.status()).toBe(401);

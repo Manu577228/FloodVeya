@@ -29,7 +29,7 @@ class PublicTrafficCacheTest {
         verify(values).set(anyString(), eq(json), eq(Duration.ofMinutes(5)));
         when(values.get(anyString())).thenReturn(json);
         assertEquals(snapshot, cache.read());
-        assertEquals(1.0, metrics.counter("hydrogrid.redis.traffic.cache", "outcome", "hit").count());
+        assertEquals(1.0, metrics.counter("floodveya.redis.traffic.cache", "outcome", "hit").count());
     }
 
     @Test
@@ -40,7 +40,7 @@ class PublicTrafficCacheTest {
         var cache = new PublicTrafficCache(redis, new ObjectMapper(), metrics);
         assertNull(cache.read());
         assertDoesNotThrow(() -> cache.write(new TrafficFeed.Snapshot("available", null, null, List.of())));
-        assertEquals(1.0, metrics.counter("hydrogrid.redis.traffic.cache", "outcome", "read_error").count());
-        assertEquals(1.0, metrics.counter("hydrogrid.redis.traffic.cache", "outcome", "write_error").count());
+        assertEquals(1.0, metrics.counter("floodveya.redis.traffic.cache", "outcome", "read_error").count());
+        assertEquals(1.0, metrics.counter("floodveya.redis.traffic.cache", "outcome", "write_error").count());
     }
 }

@@ -29,8 +29,8 @@ dc start kafka
 wait_sql "SELECT count(*) FROM kafka_event_receipts WHERE event_id='$second'" 1
 wait_sql "SELECT count(*) FROM realtime_outbox WHERE id='$second' AND kafka_published_at IS NOT NULL" 1
 [[ "$(sql "SELECT count(*) FROM kafka_event_receipts WHERE event_id IN ('$first','$second')")" == 2 ]]
-[[ "$(dc exec -T redis redis-cli SET hydrogrid:ci:probe ok EX 30)" == OK ]]
-[[ "$(dc exec -T redis redis-cli GET hydrogrid:ci:probe)" == ok ]]
+[[ "$(dc exec -T redis redis-cli SET floodveya:ci:probe ok EX 30)" == OK ]]
+[[ "$(dc exec -T redis redis-cli GET floodveya:ci:probe)" == ok ]]
 dc stop redis
 curl --fail http://127.0.0.1:8080/api/health
 dc start redis

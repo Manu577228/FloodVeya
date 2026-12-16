@@ -26,7 +26,7 @@
 import { useEffect, useState } from 'react'
 
 export type ThemePreference = 'system' | 'light' | 'dark'
-const key = 'hydrogrid-theme'
+const key = 'floodveya-theme'
 
 function readPreference(): ThemePreference {
   try {

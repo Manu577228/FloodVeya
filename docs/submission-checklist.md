@@ -16,7 +16,7 @@ The competition brief governs this checklist. Keep workshop details and particip
 ## Package to review
 
 - [ ] Confirm the final review branch and exact commit. Inspect the file list, secret checks, CI and review disposition before approving the PR.
-- [ ] Open the [repository](https://github.com/Manu577228/FloodVeya), [live app](https://hydrogrid-demo-7v9f.onrender.com/), [Codex evidence index](judging.md) and [reproducible local setup](setup.md).
+- [ ] Open the [repository](https://github.com/Manu577228/FloodVeya), [live app](https://floodveya-response.vercel.app/), [Codex evidence index](judging.md) and [reproducible local setup](setup.md).
 - [ ] Match the hosted app to the SHA or tree in the release verification record. Keep the live release SHA distinct from newer submission documentation if they differ.
 - [ ] In a signed-out tab, complete the [guest judge walkthrough](demo.md) with synthetic data. A free-host cold wake is excluded from the walkthrough timing.
 - [ ] Review the [benchmark tradeoffs](benchmarks.md), [source terms](attribution.md) and published limits. Confirm the deck, form and video describe the exercise and sampled data accurately.

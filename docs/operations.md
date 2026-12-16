@@ -1,6 +1,6 @@
 # Bengaluru city operations
 
-[Open City operations](https://hydrogrid-demo-7v9f.onrender.com/#/operations) for official links and, if you are enrolled, the private board. This page uses separate permissions from FloodVeya's exercise and private GPS test.
+[Open City operations](https://floodveya-response.vercel.app/#/operations) for official links and, if you are enrolled, the private board. This page uses separate permissions from FloodVeya's exercise and private GPS test.
 
 | Capability | Verified source | Access needed for activation |
 | --- | --- | --- |

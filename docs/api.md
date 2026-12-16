@@ -71,7 +71,7 @@ The hosted exercise normalizes summary text and snaps the position to the seeded
 | `GET /api/shelters/<id>/reservations` | C or S. A shelter must exist in the exercise. | `200 [{"id":"<id>","shelterId":"<id>","incidentId":null,"people":3,"status":"RESERVED"}]`. |
 | `POST /api/shelters/<id>/reservations` with `{"clientId":"<id>","people":3}` | C or S. Client ID required, 1–200 people, optional in-scope `incidentId`. | `200 {"id":"<id>","shelterId":"<id>","incidentId":null,"people":3,"status":"RESERVED"}`. Capacity and conflicting retries return 409. |
 | `POST /api/shelters/<id>/reservations/<id>/admit` | C or S. No request body needed. The reservation must belong to that shelter. | `200 {"id":"<id>","people":3,"status":"ADMITTED",...}`. Repeat admission returns the current record. |
-| `POST /api/simulation` with `{"seed":42,"incidents":100,"units":15,"floodIntensity":40,"networkDisruption":30}` | C. Requires seed, 1–250 incidents, 1–40 units and 0–100 for both percentages. | `200 {"scenario":{...},"summary":{"horizonMinutes":120,...},"baseline":{...},"hydroGrid":{...},"incidents":[...],"units":[...],"baselineDispatches":[...],"hydroGridDispatches":[...]}`. |
+| `POST /api/simulation` with `{"seed":42,"incidents":100,"units":15,"floodIntensity":40,"networkDisruption":30}` | C. Requires seed, 1–250 incidents, 1–40 units and 0–100 for both percentages. | `200` with scenario, summary, baseline and optimized-policy metrics, incidents, units and policy-specific dispatch lists. See the [response record](../backend/src/main/java/com/floodveya/engine/HydroEngine.java) for exact wire keys. |
 
 ## Exercise dashboard
 
@@ -98,7 +98,7 @@ The backend calculates counts, triage and route feasibility. Groq receives a fix
 
 ## Citizen accounts
 
-Account mutations require the exact `Origin` of the app, HTTPS outside loopback, and a same-origin `Sec-Fetch-Site` when present. Account POST bodies and profile PATCH use JSON. Refresh and logout can send an empty JSON body. Successful auth returns a 10-minute access token and, where applicable, a rotating `hydrogrid-account-refresh` cookie scoped to `/api/account`.
+Account mutations require the exact `Origin` of the app, HTTPS outside loopback, and a same-origin `Sec-Fetch-Site` when present. Account POST bodies and profile PATCH use JSON. Refresh and logout can send an empty JSON body. Successful auth returns a 10-minute access token and, where applicable, a rotating account refresh cookie scoped to `/api/account`.
 
 | Request | Authorization and validation | Example response or error |
 | --- | --- | --- |
