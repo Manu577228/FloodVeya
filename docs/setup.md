@@ -38,7 +38,7 @@ In a second terminal run the API on port 8081, passing the same local password a
 
 ```sh
 cd backend
-PORT=8081 SPRING_DATASOURCE_PASSWORD="${FLOODVEYA_DB_PASSWORD:-hydrogrid-local-only}" mvn spring-boot:run
+PORT=8081 SPRING_DATASOURCE_PASSWORD="${FLOODVEYA_DB_PASSWORD:-floodveya-local-only}" mvn spring-boot:run
 ```
 
 ```sh
@@ -65,9 +65,9 @@ Start the Compose application first for Playwright, accessibility checks and the
 For the complete browser suite, set local-only field and operator fixtures in the same environment before starting an isolated Compose project. The tests keep these writes on localhost.
 
 ```sh
-export FLOODVEYA_FIELD_ACCESS_CODE="hydrogrid-local-fixture-field-code-only"
+export FLOODVEYA_FIELD_ACCESS_CODE="floodveya-local-fixture-field-code-only"
 export FLOODVEYA_TEST_FIELD_ACCESS_CODE="$FLOODVEYA_FIELD_ACCESS_CODE"
-export FLOODVEYA_TEST_OPERATOR_CODE="hydrogrid-local-fixture-operator-code-only"
+export FLOODVEYA_TEST_OPERATOR_CODE="floodveya-local-fixture-operator-code-only"
 operator_digest=$(printf '%s' "$FLOODVEYA_TEST_OPERATOR_CODE" | openssl dgst -sha256 -r | cut -d ' ' -f 1)
 export FLOODVEYA_OPERATOR_ACCOUNTS="qa-operator:COORDINATOR:$operator_digest"
 FLOODVEYA_PORT=8088 docker compose -p floodveya-audit up -d --build --wait
