@@ -6,7 +6,7 @@ test("peer reference is immutable, HTTPS, labeled and closed-policy allowlisted"
   const network = read("hydrogrid.hocon"), manifest = read("agent-manifest.json");
   const refs = network.tools[0].tools;
   assert.equal(refs.length, 1);
-  assert.match(refs[0], /^https:\/\/raw\.githubusercontent\.com\/Manu577228\/HydroGrid\/[a-f0-9]{40}\/agentic-web\/peer\/exercise_review$/);
+  assert.match(refs[0], /^https:\/\/raw\.githubusercontent\.com\/Manu577228\/FloodVeya\/[a-f0-9]{40}\/agentic-web\/peer\/exercise_review$/);
   assert.deepEqual(manifest.allowed_peers, [new URL(refs[0]).origin]);
   assert.equal(manifest.peer_policy.mode, "closed");
   assert.ok(network.link_labels[refs[0]]);

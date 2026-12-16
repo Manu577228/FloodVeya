@@ -13,9 +13,9 @@
   "file_uploads": false,
   "public_voice_enabled": true,
   "knowledge_sources": [
-    "https://github.com/Manu577228/HydroGrid/blob/01d58fc5b84eb51305862153c1e616dbd0f9dc46/README.md",
-    "https://github.com/Manu577228/HydroGrid/blob/01d58fc5b84eb51305862153c1e616dbd0f9dc46/docs/3.0-release-evidence.md",
-    "https://github.com/Manu577228/HydroGrid/blob/01d58fc5b84eb51305862153c1e616dbd0f9dc46/backend/src/main/java/com/hydrogrid/engine/FleetBatchPlanner.java"
+    "https://github.com/Manu577228/FloodVeya/blob/01d58fc5b84eb51305862153c1e616dbd0f9dc46/README.md",
+    "https://github.com/Manu577228/FloodVeya/blob/01d58fc5b84eb51305862153c1e616dbd0f9dc46/docs/3.0-release-evidence.md",
+    "https://github.com/Manu577228/FloodVeya/blob/01d58fc5b84eb51305862153c1e616dbd0f9dc46/backend/src/main/java/com/hydrogrid/engine/FleetBatchPlanner.java"
   ],
   "prompt_file": "prompt.md",
   "status": "Public voice configured; successful 64-second conversation recorded by ElevenLabs, December 11, 2026. Hosted widget not yet independently microphone-tested.",

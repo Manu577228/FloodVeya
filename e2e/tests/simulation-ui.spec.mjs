@@ -20,7 +20,7 @@ test('analytics restores the latest simulation after a direct offline visit', as
 
   const download = page.waitForEvent('download');
   await comparison.getByRole('button', { name: 'Export JSON' }).click();
-  expect((await download).suggestedFilename()).toBe('hydrogrid-seed-42.json');
+  expect((await download).suggestedFilename()).toBe('floodveya-seed-42.json');
 
   await page.getByRole('link', { name: 'Simulation lab', exact: true }).click();
   await expect(seed).toHaveValue('42');

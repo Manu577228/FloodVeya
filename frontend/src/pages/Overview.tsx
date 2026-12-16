@@ -116,7 +116,7 @@ export function Overview() {
     <section className="landing-project" aria-labelledby="project-title">
       <article><Braces size={21} aria-hidden="true" /><div><h2 id="project-title">About FloodVeya</h2>
         <p>FloodVeya uses React, Spring Boot, PostgreSQL and PostGIS to test offline reporting, spatial routing and coordinated response. The simulation lab compares dispatch strategies using repeatable scenario inputs.</p>
-        <a href="https://github.com/Manu577228/HydroGrid" target="_blank" rel="noreferrer"><Github size={15} aria-hidden="true" /> View project on GitHub <ArrowUpRight size={14} aria-hidden="true" /></a>
+        <a href="https://github.com/Manu577228/FloodVeya" target="_blank" rel="noreferrer"><Github size={15} aria-hidden="true" /> View project on GitHub <ArrowUpRight size={14} aria-hidden="true" /></a>
       </div></article>
       <article><ShieldCheck size={21} aria-hidden="true" /><div><h2>Exercise boundaries</h2>
         <p>Practice reports and missions stay in the exercise workspace. Live Bengaluru lists its data sources and their coverage. In India, use the official 112 number for emergencies.</p>

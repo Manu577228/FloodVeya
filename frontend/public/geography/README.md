@@ -9,7 +9,7 @@ The road preview uses mapped geometry, public motorcar access, one-way streets a
 To regenerate the extract from the repository root, download the bounded XML once with a contactable user agent under the [OpenStreetMap API usage policy](https://operations.osmfoundation.org/policies/api/), record the capture time in UTC, and run the generator using the downloaded file and that timestamp.
 
 ```sh
-curl --fail --user-agent 'HydroGrid/1.0 (+https://github.com/Manu577228/HydroGrid)' \
+curl --fail --user-agent 'HydroGrid/1.0 (+https://github.com/Manu577228/FloodVeya)' \
   --output bengaluru.osm 'https://api.openstreetmap.org/api/0.6/map?bbox=77.589,12.965,77.614,12.985'
 python3 deploy/build-street-network.py bengaluru.osm --captured-at "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
 ```
