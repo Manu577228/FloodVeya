@@ -27,18 +27,5 @@
         }
       ]
     }
-  ],
-  "redirects": [
-    {
-      "source": "/:path*",
-      "has": [
-        {
-          "type": "host",
-          "value": "hydrogrid-agentic-desk.vercel.app"
-        }
-      ],
-      "destination": "https://floodveya-agentic-desk.vercel.app/:path*",
-      "permanent": false
-    }
   ]
 }

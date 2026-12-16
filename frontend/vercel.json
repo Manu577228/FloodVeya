@@ -7,7 +7,7 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://hydrogrid-demo-7v9f.onrender.com/api/:path*"
+      "destination": "https://floodveya-api-7v9f.onrender.com/api/:path*"
     }
   ],
   "headers": [
