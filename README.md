@@ -1666,7 +1666,7 @@ npm --version
 **Terminal 1 — Database (repository root):**
 
 ```sh
-docker compose -p hydrogrid-dev -f compose.yaml -f compose.development.yaml up -d --wait db
+docker compose -p floodveya-dev -f compose.yaml -f compose.development.yaml up -d --wait db
 ```
 
 - Starts only PostGIS, exposed locally on port **5433**.
@@ -1676,7 +1676,7 @@ docker compose -p hydrogrid-dev -f compose.yaml -f compose.development.yaml up -
 
 ```sh
 cd backend
-PORT=8081 SPRING_DATASOURCE_PASSWORD="${FLOODVEYA_DB_PASSWORD:-hydrogrid-local-only}" mvn spring-boot:run
+PORT=8081 SPRING_DATASOURCE_PASSWORD="${FLOODVEYA_DB_PASSWORD:-floodveya-local-only}" mvn spring-boot:run
 ```
 
 - Starts Spring Boot on **8081**, using the development database.
@@ -1722,7 +1722,7 @@ Use a separate local project; stop other services occupying the same ports first
 ```sh
 export HYDROGRID_MONITORING_TOKEN="$(openssl rand -hex 32)"
 export HYDROGRID_GRAFANA_PASSWORD="$(openssl rand -hex 24)"
-docker compose -p hydrogrid-monitor -f compose.yaml -f compose.monitoring.yaml up -d --build --wait
+docker compose -p floodveya-monitor -f compose.yaml -f compose.monitoring.yaml up -d --build --wait
 ```
 
 - **Grafana:** [localhost:3000](http://127.0.0.1:3000/) — sign in as `admin` with your generated password.
@@ -1772,7 +1772,7 @@ Run these commands from the repository root. Docker must be running for Testcont
 | Symptom | What to do |
 | --- | --- |
 | Docker daemon unavailable | Start Docker Desktop or Docker Engine; run `docker info`. |
-| Port 8080 occupied | Run `FLOODVEYA_PORT=8088 docker compose -p hydrogrid-alt up -d --build --wait`; use port 8088 in health checks. |
+| Port 8080 occupied | Run `FLOODVEYA_PORT=8088 docker compose -p floodveya-alt up -d --build --wait`; use port 8088 in health checks. |
 | Database not ready | Inspect `docker compose logs db app`; verify architecture support and credentials. |
 | Password changed after initialization | The existing volume retains its original database credentials. Restore matching settings. |
 | Frontend login fails | Use the exact Vite origin and its API proxy. |
@@ -1797,13 +1797,13 @@ docker compose -f compose.yaml -f compose.streaming.yaml down
 **Native development:** Stop Vite and Maven with Ctrl+C, then:
 
 ```sh
-docker compose -p hydrogrid-dev -f compose.yaml -f compose.development.yaml down
+docker compose -p floodveya-dev -f compose.yaml -f compose.development.yaml down
 ```
 
 **Monitoring setup:**
 
 ```sh
-docker compose -p hydrogrid-monitor -f compose.yaml -f compose.monitoring.yaml down
+docker compose -p floodveya-monitor -f compose.yaml -f compose.monitoring.yaml down
 ```
 
 - **Normal shutdown retains data.** Named volumes are not removed by these commands.
