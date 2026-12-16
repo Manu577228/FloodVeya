@@ -18,7 +18,7 @@ curl --fail --retry 25 --retry-delay 2 --retry-all-errors http://127.0.0.1:8080/
 | FloodVeya | `http://127.0.0.1:8080` | Run a synthetic SOS, confirm dispatch, or ask Copilot a question. |
 | Grafana | `http://127.0.0.1:3000` | Sign in as `admin` with the local Grafana password. The **FloodVeya** folder contains **FloodVeya Operational Overview** and **FloodVeya Copilot and Workflows**. |
 | Prometheus | `http://127.0.0.1:9090/targets` | Check the health and latest scrape of the `floodveya` target. |
-| Jaeger | `http://127.0.0.1:16686` | Select service `hydrogrid` and search for a recent API trace. |
+| Jaeger | `http://127.0.0.1:16686` | Select service `floodveya` and search for a recent API trace. |
 
 Override host bindings with `FLOODVEYA_PORT`, `FLOODVEYA_GRAFANA_PORT`, `FLOODVEYA_PROMETHEUS_PORT` or `FLOODVEYA_JAEGER_PORT`. Grafana reads its initial password when it creates its database. Use Grafana account settings to change an established password.
 
