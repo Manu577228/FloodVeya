@@ -3,10 +3,10 @@ global:
   scrape_timeout: 5s
 
 scrape_configs:
-  - job_name: hydrogrid
+  - job_name: floodveya
     metrics_path: /actuator/prometheus
     authorization:
       type: Bearer
-      credentials_file: /run/secrets/hydrogrid_monitoring_token
+      credentials_file: /run/secrets/floodveya_monitoring_token
     static_configs:
       - targets: [app:9091]
