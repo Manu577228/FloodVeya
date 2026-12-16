@@ -7,7 +7,7 @@
  * ║  █   █ █   █ █  ██ █   █     █   █ █   █ █   █ █  █  █   █ █   █ ██ ██ █   █ █   █  ║
  * ║  █   █ █   █ █   █  ███      ████  █   █ █   █ █   █ █   █ ████  █   █ █   █  ███   ║
  * ║                                                                                     ║
- * ║  HYDROGRID    — Designed & Developed                                                ║
+ * ║  FLOODVEYA    — Designed & Developed                                                ║
  * ║                                                                                     ║
  * ║  AUTHOR    : Manu Bharadwaj                                                         ║
  * ║  GITHUB    : https://github.com/Manu577228                                          ║
@@ -29,7 +29,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -109,7 +109,7 @@ async function call<T>(url: string, options: RequestInit = {}): Promise<T> {
     if (options.body) headers.set('Content-Type', 'application/json')
     response = await fetch(url, { ...options, headers, cache: 'no-store', signal: options.signal ?? AbortSignal.timeout(8_000) })
   } catch {
-    throw new ApiError(0, 'HydroGrid is unreachable.')
+    throw new ApiError(0, 'FloodVeya is unreachable.')
   }
   if (!response.ok) {
     const data = await response.json().catch(() => null)

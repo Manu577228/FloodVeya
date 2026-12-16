@@ -8,7 +8,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -31,7 +31,7 @@ const hostedSmoke = hostname === 'hydrogrid-response.vercel.app' && process.env.
 
 test('a citizen can register, restore the session, update settings and sign out', async ({ page, request, baseURL }) => {
   test.skip(!hostedSmoke && !['127.0.0.1', 'localhost', '[::1]'].includes(hostname),
-    'Hosted account writes require an explicit opt-in for the HydroGrid production frontend.');
+    'Hosted account writes require an explicit opt-in for the FloodVeya production frontend.');
   const email = `citizen-${randomUUID()}@example.test`;
   const password = `hydrogrid-qa-${randomUUID()}`;
   await page.setViewportSize({ width: 390, height: 844 });
@@ -65,7 +65,7 @@ test('a citizen can register, restore the session, update settings and sign out'
   await page.getByRole('form', { name: 'Account settings' }).getByRole('button', { name: 'Sign out', exact: true }).click();
   await expect(page).toHaveURL(/#\/login$/);
   await page.goto('/#/profile');
-  await expect(page.getByRole('heading', { name: 'Sign in to HydroGrid' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Sign in to FloodVeya' })).toBeVisible();
 
   await page.getByLabel('Email', { exact: true }).fill(email);
   await page.getByLabel('Password', { exact: true }).fill(password);

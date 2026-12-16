@@ -47,7 +47,7 @@ export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   res.setHeader("Vary", "Origin");
   if (!cfg) return reply(503, "Free demo is not configured. Use your own key in AI settings.");
-  if (req.headers.origin !== cfg.origin) return reply(403, "Use the HydroGrid Agentic Desk to access the free demo.");
+  if (req.headers.origin !== cfg.origin) return reply(403, "Use the FloodVeya Agentic Desk to access the free demo.");
   res.setHeader("Access-Control-Allow-Origin", cfg.origin);
   res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
   res.setHeader("Access-Control-Allow-Headers", "Content-Type");

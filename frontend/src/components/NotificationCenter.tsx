@@ -7,7 +7,7 @@
  * ║  █   █ █   █ █  ██ █   █     █   █ █   █ █   █ █  █  █   █ █   █ ██ ██ █   █ █   █  ║
  * ║  █   █ █   █ █   █  ███      ████  █   █ █   █ █   █ █   █ ████  █   █ █   █  ███   ║
  * ║                                                                                     ║
- * ║  HYDROGRID    — Designed & Developed                                                ║
+ * ║  FLOODVEYA    — Designed & Developed                                                ║
  * ║                                                                                     ║
  * ║  AUTHOR    : Manu Bharadwaj                                                         ║
  * ║  GITHUB    : https://github.com/Manu577228                                          ║
@@ -29,7 +29,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -134,7 +134,7 @@ export function NotificationCenter({ queue }: { queue: QueueRecord[] }) {
     if (restored) rows.push({ id: 'connection-' + restored, title: 'Connection restored',
       detail: 'Queued updates can synchronize.', at: restored, href: '/sos', kind: 'Connection', toast: true })
     if (simulation.data) rows.push({ id: 'simulation-' + simulation.dataUpdatedAt, title: 'Simulation completed',
-      detail: 'Seed ' + simulation.data.scenario.seed + ' · Compare FIFO and HydroGrid.',
+      detail: 'Seed ' + simulation.data.scenario.seed + ' · Compare FIFO and FloodVeya.',
       at: simulation.dataUpdatedAt, href: '/simulation', kind: 'Simulation', toast: true })
     return rows.sort((a, b) => new Date(b.at ?? 0).getTime() - new Date(a.at ?? 0).getTime()).slice(0, 60)
   }, [audit.data, incidents.data, queue, restored, shelters.data, simulation.data, simulation.dataUpdatedAt])

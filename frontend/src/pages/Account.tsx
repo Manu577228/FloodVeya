@@ -7,7 +7,7 @@
  * ║  █   █ █   █ █  ██ █   █     █   █ █   █ █   █ █  █  █   █ █   █ ██ ██ █   █ █   █  ║
  * ║  █   █ █   █ █   █  ███      ████  █   █ █   █ █   █ █   █ ████  █   █ █   █  ███   ║
  * ║                                                                                     ║
- * ║  HYDROGRID    — Designed & Developed                                                ║
+ * ║  FLOODVEYA    — Designed & Developed                                                ║
  * ║                                                                                     ║
  * ║  AUTHOR    : Manu Bharadwaj                                                         ║
  * ║  GITHUB    : https://github.com/Manu577228                                          ║
@@ -29,7 +29,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -54,7 +54,7 @@ import './account.css'
 function AccountLayout({ title, description, children }: PropsWithChildren<{ title: string; description: string }>) {
   return <main className="account-layout">
     <aside className="account-intro">
-      <Link to="/" className="account-brand"><Droplets size={27} aria-hidden="true" /> HydroGrid</Link>
+      <Link to="/" className="account-brand"><Droplets size={27} aria-hidden="true" /> FloodVeya</Link>
       <div className="account-intro-copy">
         <span className="account-emblem" aria-hidden="true"><ShieldCheck size={42} /></span>
         <strong>Every SOS Counts.</strong>
@@ -63,7 +63,7 @@ function AccountLayout({ title, description, children }: PropsWithChildren<{ tit
       </div>
     </aside>
     <section className="account-panel" aria-labelledby="account-heading">
-      <Link to="/" className="account-back"><ArrowLeft size={15} aria-hidden="true" /> Back to HydroGrid</Link>
+      <Link to="/" className="account-back"><ArrowLeft size={15} aria-hidden="true" /> Back to FloodVeya</Link>
       <header><h1 id="account-heading">{title}</h1><p>{description}</p></header>
       {children}
     </section>
@@ -104,8 +104,8 @@ function AccountForm({ registering }: { registering: boolean }) {
   }
 
   if (account.status === 'signedIn') return <Navigate replace to="/profile" />
-  return <AccountLayout title={registering ? 'Create your account' : 'Sign in to HydroGrid'}
-    description={registering ? 'Create a citizen profile for HydroGrid.' : 'Open your citizen profile and account settings.'}>
+  return <AccountLayout title={registering ? 'Create your account' : 'Sign in to FloodVeya'}
+    description={registering ? 'Create a citizen profile for FloodVeya.' : 'Open your citizen profile and account settings.'}>
     <form className="account-form" onSubmit={(event) => void submit(event)} aria-busy={busy}>
       {registering && <label className="field-label">Display name<input name="displayName" autoComplete="name" maxLength={80} required /></label>}
       <label className="field-label">Email<input name="email" type="email" autoComplete="username" autoCapitalize="none" maxLength={254} required /></label>
@@ -120,7 +120,7 @@ function AccountForm({ registering }: { registering: boolean }) {
         {busy ? 'Please wait…' : registering ? 'Create account' : 'Sign in'}
       </Button>
     </form>
-    <p className="account-alternate">{registering ? 'Have an account?' : 'New to HydroGrid?'}{' '}
+    <p className="account-alternate">{registering ? 'Have an account?' : 'New to FloodVeya?'}{' '}
       <Link to={registering ? '/login' : '/register'}>{registering ? 'Sign in' : 'Create an account'}</Link>
     </p>
   </AccountLayout>

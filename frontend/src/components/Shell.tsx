@@ -7,7 +7,7 @@
  * ║  █   █ █   █ █  ██ █   █     █   █ █   █ █   █ █  █  █   █ █   █ ██ ██ █   █ █   █  ║
  * ║  █   █ █   █ █   █  ███      ████  █   █ █   █ █   █ █   █ ████  █   █ █   █  ███   ║
  * ║                                                                                     ║
- * ║  HYDROGRID    — Designed & Developed                                                ║
+ * ║  FLOODVEYA    — Designed & Developed                                                ║
  * ║                                                                                     ║
  * ║  AUTHOR    : Manu Bharadwaj                                                         ║
  * ║  GITHUB    : https://github.com/Manu577228                                          ║
@@ -29,7 +29,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -118,9 +118,9 @@ function dismissFlyout(event: ReactKeyboardEvent<HTMLDetailsElement>) {
 }
 
 function Brand({ onClick }: { onClick?: () => void }) {
-  return <Link className="platform-brand" to="/" aria-label="HydroGrid home" onClick={onClick}>
+  return <Link className="platform-brand" to="/" aria-label="FloodVeya home" onClick={onClick}>
     <span className="platform-brand-mark"><Droplets size={20} aria-hidden="true" /></span>
-    <span className="platform-brand-name">HydroGrid</span>
+    <span className="platform-brand-name">FloodVeya</span>
   </Link>
 }
 
@@ -184,7 +184,7 @@ function AccountMenu({ exercise, signOut }: { exercise: boolean; signOut: () => 
       {signedIn && account.profile?.displayName ? <span className="platform-account-initial">{account.profile.displayName[0].toUpperCase()}</span> : <UserRound size={17} aria-hidden="true" />}
     </summary>
     <div className="platform-flyout">
-      <strong>{signedIn ? account.profile?.displayName ?? 'Citizen account' : exercise ? 'Demo participant' : 'HydroGrid account'}</strong>
+      <strong>{signedIn ? account.profile?.displayName ?? 'Citizen account' : exercise ? 'Demo participant' : 'FloodVeya account'}</strong>
       {signedIn && <p className="platform-account-detail">Citizen account</p>}
       {signedIn ? <>
         <Link className="platform-menu-item" to="/profile" onClick={closeFlyout}><Settings size={16} /> Account settings</Link>
@@ -324,7 +324,7 @@ export function Shell({ children }: PropsWithChildren) {
     <Dialog.Portal>
       <Dialog.Overlay className="platform-drawer-overlay" />
       <Dialog.Content className="platform-drawer">
-          <Dialog.Title className="sr-only">HydroGrid navigation</Dialog.Title>
+          <Dialog.Title className="sr-only">FloodVeya navigation</Dialog.Title>
           <Dialog.Description className="sr-only">Public pages and the demonstration workspace.</Dialog.Description>
           <div className="platform-drawer-head"><Brand onClick={() => setMobileOpen(false)} />
             <Dialog.Close asChild><Button variant="ghost" size="icon" aria-label="Close navigation"><X size={19} /></Button></Dialog.Close>

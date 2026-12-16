@@ -1,11 +1,11 @@
-// Curated excerpts from the pinned public HydroGrid documentation. No model or live operation.
+// Curated excerpts from the pinned public FloodVeya documentation. No model or live operation.
 export const topics = [
   {
     "id": "overview",
     "title": "The 90-second product story",
     "tag": "PRODUCT",
-    "keywords": "overview introduction demo what is innovation hydrogrid sos citizen rescue workflow",
-    "answer": "HydroGrid is a synthetic disaster-response practice platform. A citizen submits an exercise SOS, even with intermittent connectivity. A coordinator inspects explainable triage, eligible units and routes, then explicitly approves dispatch. Responders record milestones and shelter operators manage admission. The database and audit history reflect committed changes. HydroGrid is not an emergency service.",
+    "keywords": "overview introduction demo what is innovation floodveya sos citizen rescue workflow",
+    "answer": "FloodVeya is a synthetic disaster-response practice platform. A citizen submits an exercise SOS, even with intermittent connectivity. A coordinator inspects explainable triage, eligible units and routes, then explicitly approves dispatch. Responders record milestones and shelter operators manage admission. The database and audit history reflect committed changes. FloodVeya is not an emergency service.",
     "source": "README.md#experience-hydrogrid-in-90-seconds",
     "url": "https://github.com/Manu577228/HydroGrid/blob/01d58fc5b84eb51305862153c1e616dbd0f9dc46/README.md#experience-hydrogrid-in-90-seconds"
   },
@@ -68,7 +68,7 @@ export const topics = [
     "title": "What the benchmark really shows",
     "tag": "EVIDENCE",
     "keywords": "benchmark results metrics fifo 138 141 930 654 670 comparison performance critical served",
-    "answer": "Nine paired seeded scenarios contain 930 synthetic reports, including 141 critical reports, with the same 120-minute horizon. FIFO reached 92/141 critical and 670/930 overall. HydroGrid 2.0 reached 135/141 and 659/930. Initial 3.0 multi-unit reached 138/141 and 648/930. Experimental beam reached 138/141 and 654/930: six additional overall reports versus initial 3.0, but no critical gain and fewer total reports than FIFO. These are synthetic replays, not lives saved or production guarantees.",
+    "answer": "Nine paired seeded scenarios contain 930 synthetic reports, including 141 critical reports, with the same 120-minute horizon. FIFO reached 92/141 critical and 670/930 overall. FloodVeya 2.0 reached 135/141 and 659/930. Initial 3.0 multi-unit reached 138/141 and 648/930. Experimental beam reached 138/141 and 654/930: six additional overall reports versus initial 3.0, but no critical gain and fewer total reports than FIFO. These are synthetic replays, not lives saved or production guarantees.",
     "source": "docs/3.0-release-evidence.md#dispatch-simulation",
     "url": "https://github.com/Manu577228/HydroGrid/blob/01d58fc5b84eb51305862153c1e616dbd0f9dc46/docs/3.0-release-evidence.md#dispatch-simulation"
   },
@@ -95,7 +95,7 @@ export const topics = [
     "title": "Safety and responsible use",
     "tag": "BOUNDARIES",
     "keywords": "emergency real disaster dispatch live safety privacy private credentials emergency service 112 rescue",
-    "answer": "HydroGrid is a synthetic practice prototype, not a real emergency service. ARIA only explains public documentation; it cannot dispatch, reserve shelters, access private incidents, or confirm that a real route is safe. For actual emergencies in India, call 112. Do not share private information or credentials.",
+    "answer": "FloodVeya is a synthetic practice prototype, not a real emergency service. ARIA only explains public documentation; it cannot dispatch, reserve shelters, access private incidents, or confirm that a real route is safe. For actual emergencies in India, call 112. Do not share private information or credentials.",
     "source": "README.md#limitations-and-responsible-use",
     "url": "https://github.com/Manu577228/HydroGrid/blob/01d58fc5b84eb51305862153c1e616dbd0f9dc46/README.md#limitations-and-responsible-use"
   },

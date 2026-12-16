@@ -7,7 +7,7 @@
  * ║  █   █ █   █ █  ██ █   █     █   █ █   █ █   █ █  █  █   █ █   █ ██ ██ █   █ █   █  ║
  * ║  █   █ █   █ █   █  ███      ████  █   █ █   █ █   █ █   █ ████  █   █ █   █  ███   ║
  * ║                                                                                     ║
- * ║  HYDROGRID    — Designed & Developed                                                ║
+ * ║  FLOODVEYA    — Designed & Developed                                                ║
  * ║                                                                                     ║
  * ║  AUTHOR    : Manu Bharadwaj                                                         ║
  * ║  GITHUB    : https://github.com/Manu577228                                          ║
@@ -29,7 +29,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -168,7 +168,7 @@ export function SosPage() {
           <PanelTitle icon={offline ? <WifiOff size={18} /> : <Wifi size={18} />} title="Connection" detail={offline ? 'Offline · reports save on this device' : 'Online · reports send automatically'} />
           <div className="panel-body form-stack">
             <label className="toggle-row"><input type="checkbox" checked={simulated} onChange={(event) => setSimulated(event.target.checked)} /> Simulate offline</label>
-            <p className="muted small">{offline ? 'When you reconnect, HydroGrid sends any queued reports.' : 'Turn this on to try saving a report during an outage.'}</p>
+            <p className="muted small">{offline ? 'When you reconnect, FloodVeya sends any queued reports.' : 'Turn this on to try saving a report during an outage.'}</p>
           </div>
         </section>
         <section className="panel" aria-label="SOS delivery log" ref={log} tabIndex={-1}>

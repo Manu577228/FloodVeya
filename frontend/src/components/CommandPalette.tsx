@@ -7,7 +7,7 @@
  * ║  █   █ █   █ █  ██ █   █     █   █ █   █ █   █ █  █  █   █ █   █ ██ ██ █   █ █   █  ║
  * ║  █   █ █   █ █   █  ███      ████  █   █ █   █ █   █ █   █ ████  █   █ █   █  ███   ║
  * ║                                                                                     ║
- * ║  HYDROGRID    — Designed & Developed                                                ║
+ * ║  FLOODVEYA    — Designed & Developed                                                ║
  * ║                                                                                     ║
  * ║  AUTHOR    : Manu Bharadwaj                                                         ║
  * ║  GITHUB    : https://github.com/Manu577228                                          ║
@@ -29,7 +29,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -110,7 +110,7 @@ export function CommandPalette({ open, onOpenChange, pages, exercise }: {
     navigate(result.href)
   }
 
-  return <Modal open={open} onOpenChange={(value) => value ? onOpenChange(true) : close()} title="Search HydroGrid" initialFocus={inputRef}
+  return <Modal open={open} onOpenChange={(value) => value ? onOpenChange(true) : close()} title="Search FloodVeya" initialFocus={inputRef}
     description={exercise ? 'Search this exercise for incidents, units, shelters, missions and pages.' : 'Find public pages and open the Bengaluru exercise.'}>
     <div className="palette-input">
       <Search size={18} aria-hidden="true" />

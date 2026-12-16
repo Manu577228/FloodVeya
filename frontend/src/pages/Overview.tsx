@@ -7,7 +7,7 @@
  * ║  █   █ █   █ █  ██ █   █     █   █ █   █ █   █ █  █  █   █ █   █ ██ ██ █   █ █   █  ║
  * ║  █   █ █   █ █   █  ███      ████  █   █ █   █ █   █ █   █ ████  █   █ █   █  ███   ║
  * ║                                                                                     ║
- * ║  HYDROGRID    — Designed & Developed                                                ║
+ * ║  FLOODVEYA    — Designed & Developed                                                ║
  * ║                                                                                     ║
  * ║  AUTHOR    : Manu Bharadwaj                                                         ║
  * ║  GITHUB    : https://github.com/Manu577228                                          ║
@@ -29,7 +29,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -60,7 +60,7 @@ const workflow = [
 const capabilities = [
   {
     icon: FlaskConical, title: 'Compare response strategies', to: '/simulation', action: 'Open simulation lab',
-    detail: 'Compare FIFO, HydroGrid 2.0 and HydroGrid 3.0 under identical incidents, road conditions and resource constraints.',
+    detail: 'Compare FIFO, FloodVeya 2.0 and FloodVeya 3.0 under identical incidents, road conditions and resource constraints.',
   },
   {
     icon: MapPinned, title: 'Explore Bengaluru', to: '/live', action: 'View live Bengaluru',
@@ -114,8 +114,8 @@ export function Overview() {
     </section>
 
     <section className="landing-project" aria-labelledby="project-title">
-      <article><Braces size={21} aria-hidden="true" /><div><h2 id="project-title">About HydroGrid</h2>
-        <p>HydroGrid uses React, Spring Boot, PostgreSQL and PostGIS to test offline reporting, spatial routing and coordinated response. The simulation lab compares dispatch strategies using repeatable scenario inputs.</p>
+      <article><Braces size={21} aria-hidden="true" /><div><h2 id="project-title">About FloodVeya</h2>
+        <p>FloodVeya uses React, Spring Boot, PostgreSQL and PostGIS to test offline reporting, spatial routing and coordinated response. The simulation lab compares dispatch strategies using repeatable scenario inputs.</p>
         <a href="https://github.com/Manu577228/HydroGrid" target="_blank" rel="noreferrer"><Github size={15} aria-hidden="true" /> View project on GitHub <ArrowUpRight size={14} aria-hidden="true" /></a>
       </div></article>
       <article><ShieldCheck size={21} aria-hidden="true" /><div><h2>Exercise boundaries</h2>
@@ -125,7 +125,7 @@ export function Overview() {
     </section>
 
     <footer className="landing-footer">
-      <strong>HydroGrid</strong>
+      <strong>FloodVeya</strong>
       <nav aria-label="Account options"><Link to="/login">Sign in</Link><Link to="/register">Create account</Link></nav>
     </footer>
   </>

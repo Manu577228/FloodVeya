@@ -7,7 +7,7 @@
  * ║  █   █ █   █ █  ██ █   █     █   █ █   █ █   █ █  █  █   █ █   █ ██ ██ █   █ █   █  ║
  * ║  █   █ █   █ █   █  ███      ████  █   █ █   █ █   █ █   █ ████  █   █ █   █  ███   ║
  * ║                                                                                     ║
- * ║  HYDROGRID    — Designed & Developed                                                ║
+ * ║  FLOODVEYA    — Designed & Developed                                                ║
  * ║                                                                                     ║
  * ║  AUTHOR    : Manu Bharadwaj                                                         ║
  * ║  GITHUB    : https://github.com/Manu577228                                          ║
@@ -29,7 +29,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -128,7 +128,7 @@ export function AnalyticsPage() {
     </section>}
     <section className="panel" aria-label="Workspace audit history">
       <PanelTitle icon={<History size={18} />} title="Workspace audit history" detail="Recent committed exercise events · up to 250 entries" actions={
-        <Button size="sm" variant="outline" disabled={!rows.length} onClick={() => downloadCsv('hydrogrid-workspace-audit', ['When (UTC)', 'Type', 'Incident ID', 'Details'],
+        <Button size="sm" variant="outline" disabled={!rows.length} onClick={() => downloadCsv('floodveya-workspace-audit', ['When (UTC)', 'Type', 'Incident ID', 'Details'],
           rows.map((row) => [row.createdAt, row.type, row.incidentId, row.detail]))}><Download size={14} /> Export audit CSV</Button>
       } />
       <div className="intel-filters">

@@ -8,7 +8,7 @@
  *  ║              ██║ ╚═╝ ██║██║  ██║██║ ╚████║╚██████╔╝              ║
  *  ║              ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝ ╚═════╝               ║
  *  ║                                                                  ║
- *  ║                            HYDRO GRID                            ║
+ *  ║                            FLOODVEYA                            ║
  *  ║                                                                  ║
  *  ╠══════════════════════════════════════════════════════════════════╣
  *  ║                                                                  ║
@@ -102,7 +102,7 @@ test('a responder can complete a mission offline and replay both milestones once
   expect(milestones.map(({ type }) => type).sort()).toEqual(['MISSION_ON_SCENE', 'MISSION_RESOLVED']);
 });
 
-test('the mobile navigation reaches HydroGrid’s exercise and public pages', async ({ page }) => {
+test('the mobile navigation reaches FloodVeya’s exercise and public pages', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/');
   const links = [
@@ -131,8 +131,8 @@ test('the simulation UI shows measured outcomes and replays all three policies',
   await page.getByRole('button', { name: 'Run simulation' }).click();
   const comparison = page.getByRole('region', { name: 'Dispatch strategy comparison' });
   await expect(comparison.getByRole('columnheader', { name: 'FIFO' })).toBeVisible();
-  await expect(comparison.getByRole('columnheader', { name: 'HydroGrid 2.0', exact: true })).toBeVisible();
-  await expect(comparison.getByRole('columnheader', { name: 'HydroGrid 3.0', exact: true })).toBeVisible();
+  await expect(comparison.getByRole('columnheader', { name: 'FloodVeya 2.0', exact: true })).toBeVisible();
+  await expect(comparison.getByRole('columnheader', { name: 'FloodVeya 3.0', exact: true })).toBeVisible();
   await expect(comparison.getByRole('row', { name: /Critical incidents served/ })).toContainText('14 / 14');
   const strategy = page.getByRole('combobox', { name: 'Playback strategy' });
   for (const value of ['hydroGrid3', 'hydroGrid', 'baseline']) {
