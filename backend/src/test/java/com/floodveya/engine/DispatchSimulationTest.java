@@ -70,7 +70,11 @@ class DispatchSimulationTest {
         assertTrue(json.has("hydroGridDispatches"));
         assertTrue(json.has("hydroGrid3"));
         assertTrue(json.has("hydroGrid3Dispatches"));
-        assertFalse(json.has("floodVeya"));
+        assertTrue(json.has("floodVeya"));
+        assertEquals(json.get("hydroGrid"), json.get("floodVeya"));
+        assertEquals(json.get("hydroGridDispatches"), json.get("floodVeyaDispatches"));
+        assertEquals(json.get("hydroGrid3"), json.get("floodVeya3"));
+        assertEquals(json.get("hydroGrid3Dispatches"), json.get("floodVeya3Dispatches"));
         assertEquals(result.floodVeya().criticalServed(), json.get("hydroGrid").get("criticalServed").asInt());
     }
 

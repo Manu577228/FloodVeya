@@ -109,13 +109,13 @@ export type Simulation = {
   scenario: Scenario
   summary: { horizonMinutes: number; offlineReports: number; blockedRoadIds: string[]; activeFloodZoneIds: string[] }
   baseline: SimulationMetrics
-  hydroGrid: SimulationMetrics
+  floodVeya: SimulationMetrics
   incidents: SimulationIncident[]
   units: SimulationUnit[]
   baselineDispatches: SimulationDispatch[]
-  hydroGridDispatches: SimulationDispatch[]
-  hydroGrid3?: SimulationMetrics
-  hydroGrid3Dispatches?: SimulationDispatch[]
+  floodVeyaDispatches: SimulationDispatch[]
+  floodVeya3?: SimulationMetrics
+  floodVeya3Dispatches?: SimulationDispatch[]
 }
 export type QueueRecord = {
   localNote?: string

@@ -2,8 +2,6 @@ name: FloodVeya release audit
 
 on:
   workflow_dispatch:
-  push:
-    branches: [hydrogrid-3.0-final-audit]
 
 permissions:
   contents: read

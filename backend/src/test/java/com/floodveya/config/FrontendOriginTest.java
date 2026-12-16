@@ -5,12 +5,12 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class FrontendOriginTest {
     @Test void allowsOnlyTwoExplicitOriginsDuringMigration() {
-        var origins = new FrontendOrigin("https://hydrogrid-response.vercel.app",
+        var origins = new FrontendOrigin("https://migration-test.example",
                 "https://floodveya-response.vercel.app");
-        assertArrayEquals(new String[]{"https://hydrogrid-response.vercel.app",
+        assertArrayEquals(new String[]{"https://migration-test.example",
                 "https://floodveya-response.vercel.app"}, origins.allowedOrigins());
         assertTrue(origins.matches("https://floodveya-response.vercel.app"));
-        assertTrue(origins.matches("https://hydrogrid-response.vercel.app"));
+        assertTrue(origins.matches("https://migration-test.example"));
         assertFalse(origins.matches("https://floodveya-response.vercel.app.evil.example"));
         assertFalse(origins.matches("http://floodveya-response.vercel.app"));
         assertFalse(origins.matches(null));

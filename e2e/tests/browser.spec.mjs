@@ -135,7 +135,7 @@ test('the simulation UI shows measured outcomes and replays all three policies',
   await expect(comparison.getByRole('columnheader', { name: 'FloodVeya 3.0', exact: true })).toBeVisible();
   await expect(comparison.getByRole('row', { name: /Critical incidents served/ })).toContainText('14 / 14');
   const strategy = page.getByRole('combobox', { name: 'Playback strategy' });
-  for (const value of ['hydroGrid3', 'hydroGrid', 'baseline']) {
+  for (const value of ['floodVeya3', 'floodVeya', 'baseline']) {
     await strategy.selectOption(value);
     await expect(strategy).toHaveValue(value);
   }

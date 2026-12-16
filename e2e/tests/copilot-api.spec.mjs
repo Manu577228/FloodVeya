@@ -43,7 +43,7 @@ test('Copilot follows an incident across turns and returns the deterministic all
     expect(planning.allocation.allocations.reduce((sum, { people }) => sum + people, 0)).toBe(incident.people);
     expect(planning.allocation.advisory).toContain('coordinator must review and confirm');
   }
-  if ((process.env.FLOODVEYA_EXPECT_COPILOT_FALLBACK ?? process.env.HYDROGRID_EXPECT_COPILOT_FALLBACK) === '1') {
+  if ((process.env.FLOODVEYA_EXPECT_COPILOT_FALLBACK) === '1') {
     expect(planning).toMatchObject({ mode: 'DETERMINISTIC', model: null, reviewSuggestion: null });
   }
   expect(await incidents()).toEqual(before);

@@ -26,7 +26,7 @@
 import { randomBytes, randomUUID } from 'node:crypto';
 import { performance } from 'node:perf_hooks';
 
-const base = (process.env.FLOODVEYA_BASE_URL ?? process.env.HYDROGRID_BASE_URL) ?? 'http://127.0.0.1:8080';
+const base = (process.env.FLOODVEYA_BASE_URL) ?? 'http://127.0.0.1:8080';
 const session = randomUUID();
 const request = async (path, body, headers) => {
   const response = await fetch(new URL(path, base), {
@@ -105,22 +105,29 @@ function studyMetrics(result, metrics, dispatches, fleet = false) {
   };
 }
 
+function normalizeSimulation(result) {
+  return { ...result, floodVeya: result.floodVeya ?? result.hydroGrid,
+    floodVeyaDispatches: result.floodVeyaDispatches ?? result.hydroGridDispatches,
+    floodVeya3: result.floodVeya3 ?? result.hydroGrid3,
+    floodVeya3Dispatches: result.floodVeya3Dispatches ?? result.hydroGrid3Dispatches };
+}
+
 if (process.argv.includes('--study')) {
   const runs = [];
   for (const { name, ...scenario } of scenarios) {
     for (const seed of seeds) {
       const start = performance.now();
-      const result = await request('/api/simulation', { seed, ...scenario }, headers);
+      const result = normalizeSimulation(await request('/api/simulation', { seed, ...scenario }, headers));
       const requestMs = Math.round((performance.now() - start) * 100) / 100;
       runs.push({
         name, scenario: result.scenario, summary: result.summary, requestMs,
         fifo: studyMetrics(result, result.baseline, result.baselineDispatches),
-        hydroGrid: studyMetrics(result, result.hydroGrid, result.hydroGridDispatches),
-        hydroGrid3: studyMetrics(result, result.hydroGrid3, result.hydroGrid3Dispatches, true),
+        floodVeya: studyMetrics(result, result.floodVeya, result.floodVeyaDispatches),
+        floodVeya3: studyMetrics(result, result.floodVeya3, result.floodVeya3Dispatches, true),
       });
     }
   }
-  console.log(JSON.stringify({ schema: 2, runs }, null, 2));
+  console.log(JSON.stringify({ schema: 3, runs }, null, 2));
 } else {
 
   console.log('# FloodVeya dispatch benchmark');
@@ -130,8 +137,8 @@ if (process.argv.includes('--study')) {
   console.log('| Seed | Strategy | Offline reports | Average response (min) | Critical served | Fleet utilization | Unserved |');
   console.log('| ---: | --- | ---: | ---: | ---: | ---: | ---: |');
   for (const seed of seeds) {
-    const result = await request('/api/simulation', { seed, ...inputs }, headers);
-    for (const [label, metrics] of [['FIFO', result.baseline], ['FloodVeya 2.0', result.hydroGrid], ['FloodVeya 3.0', result.hydroGrid3]]) {
+    const result = normalizeSimulation(await request('/api/simulation', { seed, ...inputs }, headers));
+    for (const [label, metrics] of [['FIFO', result.baseline], ['FloodVeya 2.0', result.floodVeya], ['FloodVeya 3.0', result.floodVeya3]]) {
       const average = metrics.averageResponseMinutes?.toFixed(2) ?? '—';
       const critical = `${metrics.criticalServed}/${metrics.criticalIncidents}`;
       const utilization = `${metrics.utilizationPercent.toFixed(2)}%`;

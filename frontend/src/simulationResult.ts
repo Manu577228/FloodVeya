@@ -22,6 +22,7 @@
 import { skipToken, useQuery } from '@tanstack/react-query'
 import { client } from './api'
 import type { Simulation } from './types'
+import { normalizeSimulation } from './simulationWire'
 
 const queryKey = ['simulation', 'latest']
 const storageKey = 'hydrogrid-last-benchmark'
@@ -30,11 +31,13 @@ function readSavedBenchmark(): Simulation | undefined {
   try {
     const raw = localStorage.getItem(storageKey)
     if (!raw) return
-    const result = JSON.parse(raw) as Simulation | null
-    if (!result?.scenario || !result.summary || !result.baseline || !result.hydroGrid ||
+    const decoded = JSON.parse(raw) as Simulation | null
+    if (!decoded) return
+    const result = normalizeSimulation(decoded)
+    if (!result?.scenario || !result.summary || !result.baseline || !result.floodVeya ||
         !Array.isArray(result.summary.blockedRoadIds) || !Array.isArray(result.summary.activeFloodZoneIds) ||
         !Array.isArray(result.incidents) || !Array.isArray(result.units) ||
-        !Array.isArray(result.baselineDispatches) || !Array.isArray(result.hydroGridDispatches)) return
+        !Array.isArray(result.baselineDispatches) || !Array.isArray(result.floodVeyaDispatches)) return
     return result
   } catch {
     return undefined

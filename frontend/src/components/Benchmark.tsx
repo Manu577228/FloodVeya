@@ -101,18 +101,18 @@ function download(result: Simulation) {
 
 export function Benchmark({ result }: { result: Simulation }) {
   const fifo = responseDetails(result, result.baselineDispatches)
-  const hydroGrid = responseDetails(result, result.hydroGridDispatches)
-  const fleet = result.hydroGrid3Dispatches ? responseDetails(result, result.hydroGrid3Dispatches) : undefined
+  const floodVeya = responseDetails(result, result.floodVeyaDispatches)
+  const fleet = result.floodVeya3Dispatches ? responseDetails(result, result.floodVeya3Dispatches) : undefined
   const points = [
-    { name: 'Critical served', FIFO: criticalCoverage(result.baseline), FloodVeya: criticalCoverage(result.hydroGrid), Fleet: result.hydroGrid3 && criticalCoverage(result.hydroGrid3) },
-    { name: 'Units utilized', FIFO: result.baseline.utilizationPercent, FloodVeya: result.hydroGrid.utilizationPercent, Fleet: result.hydroGrid3?.utilizationPercent },
+    { name: 'Critical served', FIFO: criticalCoverage(result.baseline), FloodVeya: criticalCoverage(result.floodVeya), Fleet: result.floodVeya3 && criticalCoverage(result.floodVeya3) },
+    { name: 'Units utilized', FIFO: result.baseline.utilizationPercent, FloodVeya: result.floodVeya.utilizationPercent, Fleet: result.floodVeya3?.utilizationPercent },
   ]
   return <section className="panel benchmark" aria-label="Dispatch strategy comparison">
     <PanelTitle icon={<ChartNoAxesCombined size={18} />} title="Dispatch strategy comparison" detail={'Seed ' + result.scenario.seed + ' · ' + result.scenario.incidents + ' incidents · ' + result.scenario.units + ' units'} actions={<Button variant="outline" size="sm" onClick={() => download(result)}><Download size={15} /> Export JSON</Button>} />
     <div className="benchmark-strategies">
       {[{ name: 'FIFO', description: 'Arrival order', metrics: result.baseline, tone: 'fifo' },
-        { name: 'FloodVeya 2.0', description: 'Priority dispatch', metrics: result.hydroGrid, tone: 'priority' },
-        ...(result.hydroGrid3 ? [{ name: 'FloodVeya 3.0', description: 'Fleet allocation', metrics: result.hydroGrid3, tone: 'fleet' }] : [])].map(item => <article key={item.name} className={'benchmark-strategy benchmark-' + item.tone}>
+        { name: 'FloodVeya 2.0', description: 'Priority dispatch', metrics: result.floodVeya, tone: 'priority' },
+        ...(result.floodVeya3 ? [{ name: 'FloodVeya 3.0', description: 'Fleet allocation', metrics: result.floodVeya3, tone: 'fleet' }] : [])].map(item => <article key={item.name} className={'benchmark-strategy benchmark-' + item.tone}>
           <strong>{item.name}</strong><small>{item.description}</small>
           <span className="benchmark-rate">{item.metrics.criticalIncidents ? percent(item.metrics.criticalServedPercent) : '—'}</span>
           <small>{item.metrics.criticalIncidents ? item.metrics.criticalServed + ' / ' + item.metrics.criticalIncidents + ' critical incidents served' : 'No critical reports in this run'}</small>
@@ -123,11 +123,11 @@ export function Benchmark({ result }: { result: Simulation }) {
     <div className="benchmark-grid">
       <div className="table-scroll benchmark-table-wrap"><table className="data-table benchmark-table">
         <caption className="sr-only">Dispatch outcomes for simulation seed {result.scenario.seed}</caption>
-        <thead><tr><th scope="col">Metric</th><th scope="col">FIFO</th><th scope="col">FloodVeya 2.0</th>{result.hydroGrid3 && <th scope="col">FloodVeya 3.0</th>}</tr></thead><tbody>
-        {metrics.map(({ label, value }) => <tr key={label}><th scope="row">{label}</th><td>{value(result.baseline)}</td><td>{value(result.hydroGrid)}</td>{result.hydroGrid3 && <td>{value(result.hydroGrid3)}</td>}</tr>)}
-        <tr><th scope="row">Median response time</th><td>{fifo.response}</td><td>{hydroGrid.response}</td>{result.hydroGrid3 && <td>{fleet?.response ?? '—'}</td>}</tr>
-        <tr><th scope="row">Median critical wait before dispatch</th><td>{fifo.criticalWait}</td><td>{hydroGrid.criticalWait}</td>{result.hydroGrid3 && <td>{fleet?.criticalWait ?? '—'}</td>}</tr>
-        <tr><th scope="row">People at served incidents</th><td>{fifo.people}</td><td>{hydroGrid.people}</td>{result.hydroGrid3 && <td>{fleet?.people ?? '—'}</td>}</tr>
+        <thead><tr><th scope="col">Metric</th><th scope="col">FIFO</th><th scope="col">FloodVeya 2.0</th>{result.floodVeya3 && <th scope="col">FloodVeya 3.0</th>}</tr></thead><tbody>
+        {metrics.map(({ label, value }) => <tr key={label}><th scope="row">{label}</th><td>{value(result.baseline)}</td><td>{value(result.floodVeya)}</td>{result.floodVeya3 && <td>{value(result.floodVeya3)}</td>}</tr>)}
+        <tr><th scope="row">Median response time</th><td>{fifo.response}</td><td>{floodVeya.response}</td>{result.floodVeya3 && <td>{fleet?.response ?? '—'}</td>}</tr>
+        <tr><th scope="row">Median critical wait before dispatch</th><td>{fifo.criticalWait}</td><td>{floodVeya.criticalWait}</td>{result.floodVeya3 && <td>{fleet?.criticalWait ?? '—'}</td>}</tr>
+        <tr><th scope="row">People at served incidents</th><td>{fifo.people}</td><td>{floodVeya.people}</td>{result.floodVeya3 && <td>{fleet?.people ?? '—'}</td>}</tr>
       </tbody></table></div>
       <div className="benchmark-chart" aria-hidden="true">
         <ResponsiveContainer width="100%" height={238} minWidth={130}>
@@ -139,7 +139,7 @@ export function Benchmark({ result }: { result: Simulation }) {
             <Legend formatter={(value) => <span style={{ color: 'var(--text)' }}>{value}</span>} wrapperStyle={{ fontSize: 12, paddingTop: 9 }} />
             <Bar dataKey="FIFO" fill="var(--benchmark-fifo)" legendType="circle" radius={[4, 4, 0, 0]} isAnimationActive={false} />
             <Bar dataKey="FloodVeya" name="FloodVeya 2.0" fill="var(--benchmark-priority)" legendType="circle" radius={[4, 4, 0, 0]} isAnimationActive={false} />
-            {result.hydroGrid3 && <Bar dataKey="Fleet" name="FloodVeya 3.0" fill="var(--benchmark-fleet)" legendType="circle" radius={[4, 4, 0, 0]} isAnimationActive={false} />}
+            {result.floodVeya3 && <Bar dataKey="Fleet" name="FloodVeya 3.0" fill="var(--benchmark-fleet)" legendType="circle" radius={[4, 4, 0, 0]} isAnimationActive={false} />}
           </BarChart>
         </ResponsiveContainer>
       </div>

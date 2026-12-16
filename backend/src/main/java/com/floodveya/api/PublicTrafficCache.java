@@ -10,7 +10,7 @@ import io.micrometer.core.instrument.MeterRegistry;
 @Component
 @ConditionalOnProperty(name = "floodveya.redis-enabled", havingValue = "true")
 class PublicTrafficCache {
-    private static final String KEY = "hydrogrid:public:traffic:bengaluru:v1";
+    private static final String KEY = "floodveya:public:traffic:bengaluru:v1";
     private final StringRedisTemplate redis;
     private final ObjectMapper mapper;
     private final MeterRegistry metrics;

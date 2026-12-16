@@ -244,8 +244,14 @@ public final class HydroEngine {
     public record Dispatch(String incidentId, String unitId, String fromNodeId, String toNodeId,
                            int dispatchMinute, int arrivalMinute, int availableAgainMinute, Route route) {}
 
-    public record Simulation(ScenarioInput scenario, SimulationSummary summary, Metrics baseline, @JsonProperty("hydroGrid") Metrics floodVeya,
+    public record Simulation(ScenarioInput scenario, SimulationSummary summary, Metrics baseline, Metrics floodVeya,
                              List<SimIncident> incidents, List<SimUnit> units, List<Dispatch> baselineDispatches,
-                             @JsonProperty("hydroGridDispatches") List<Dispatch> floodVeyaDispatches, @JsonProperty("hydroGrid3") Metrics floodVeya3,
-                             @JsonProperty("hydroGrid3Dispatches") List<Dispatch> floodVeya3Dispatches) {}
+                             List<Dispatch> floodVeyaDispatches, Metrics floodVeya3,
+                             List<Dispatch> floodVeya3Dispatches) {
+        // Keep older independently deployed clients readable during the staged API migration.
+        @JsonProperty("hydroGrid") public Metrics legacyPriorityMetrics() { return floodVeya; }
+        @JsonProperty("hydroGridDispatches") public List<Dispatch> legacyPriorityDispatches() { return floodVeyaDispatches; }
+        @JsonProperty("hydroGrid3") public Metrics legacyFleetMetrics() { return floodVeya3; }
+        @JsonProperty("hydroGrid3Dispatches") public List<Dispatch> legacyFleetDispatches() { return floodVeya3Dispatches; }
+    }
 }

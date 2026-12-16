@@ -31,8 +31,8 @@ import { chromium } from 'playwright';
 
 const require = createRequire(import.meta.url);
 const axePath = require.resolve('axe-core/axe.min.js');
-const origin = (process.env.FLOODVEYA_BASE_URL ?? process.env.HYDROGRID_BASE_URL) ?? 'http://127.0.0.1:8080';
-const screenshots = (process.env.FLOODVEYA_SCREENSHOTS_DIR ?? process.env.HYDROGRID_SCREENSHOTS_DIR);
+const origin = (process.env.FLOODVEYA_BASE_URL) ?? 'http://127.0.0.1:8080';
+const screenshots = (process.env.FLOODVEYA_SCREENSHOTS_DIR);
 const widths = [1920, 1440, 1024, 768, 390, 360, 320];
 const core = ['', 'dashboard', 'command', 'incidents', 'sos', 'responder', 'shelters', 'simulation'];
 const extra = ['analytics', 'units', 'live', 'operations', 'login', 'register'];
@@ -41,7 +41,7 @@ const viewports = widths.flatMap((width) => ['dark', 'light'].map((theme) => ({
   width, theme, routes: expandedWidths.has(width) ? [...core, ...extra] : core,
 })));
 if (screenshots) await mkdir(screenshots, { recursive: true });
-const browser = await chromium.launch({ executablePath: (process.env.FLOODVEYA_CHROME_PATH ?? process.env.HYDROGRID_CHROME_PATH) });
+const browser = await chromium.launch({ executablePath: (process.env.FLOODVEYA_CHROME_PATH) });
 const results = [];
 
 async function scan({ width, theme, routes }) {

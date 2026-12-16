@@ -97,7 +97,7 @@ test('a fixed seed returns the same replay and accounts for every report', async
   expect(replay.incidents).toHaveLength(100);
   expect(replay.units).toHaveLength(15);
   expect(replay.summary.offlineReports).toBeGreaterThan(0);
-  for (const metrics of [replay.baseline, replay.hydroGrid]) {
+  for (const metrics of [replay.baseline, replay.floodVeya]) {
     expect(metrics.criticalServedPercent).toBeGreaterThanOrEqual(0);
     expect(metrics.criticalServedPercent).toBeLessThanOrEqual(100);
     expect(metrics.servedIncidents + metrics.unservedIncidents).toBe(scenario.incidents);
@@ -127,7 +127,7 @@ test('STOMP delivers new incident events to the correct workspace', async ({ pag
   const citizen = await apiRole(request, session, 'CITIZEN');
   const coordinator = await apiRole(request, session, 'COORDINATOR');
   await page.goto('/');
-  const url = new URL((process.env.FLOODVEYA_TEST_WS_URL ?? process.env.HYDROGRID_TEST_WS_URL) ?? '/ws', baseURL);
+  const url = new URL((process.env.FLOODVEYA_TEST_WS_URL) ?? '/ws', baseURL);
   if (url.protocol === 'https:') url.protocol = 'wss:';
   if (url.protocol === 'http:') url.protocol = 'ws:';
 

@@ -48,7 +48,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 
 @Testcontainers(disabledWithoutDocker = true)
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT,
-        properties = {"floodveya.frontend-origin=https://hydrogrid-response.vercel.app",
+        properties = {"floodveya.frontend-origin=https://migration-test.example",
                 "floodveya.additional-frontend-origin=https://floodveya-response.vercel.app"})
 class CitizenAccountIntegrationTest {
     private static final String EMAIL = "qa-citizen@example.test";
@@ -56,7 +56,7 @@ class CitizenAccountIntegrationTest {
 
     @Container
     static final PostgreSQLContainer<?> POSTGIS = new PostgreSQLContainer<>(DockerImageName.parse(
-            System.getProperty("floodveya.postgis.image", System.getProperty("hydrogrid.postgis.image", "postgis/postgis:16-3.5")))
+            System.getProperty("floodveya.postgis.image", "postgis/postgis:16-3.5"))
             .asCompatibleSubstituteFor("postgres"));
 
     @DynamicPropertySource
@@ -76,19 +76,19 @@ class CitizenAccountIntegrationTest {
     @Test
     void frontendRewriteRequiresExactOriginAndSameOriginBrowserMetadata() throws Exception {
         try (var client = HttpClient.newHttpClient()) {
-            assertThat(proxiedRefresh(client, "https://hydrogrid-response.vercel.app", "same-origin", "https"))
+            assertThat(proxiedRefresh(client, "https://migration-test.example", "same-origin", "https"))
                     .isEqualTo(204);
             assertThat(proxiedRefresh(client, "https://floodveya-response.vercel.app", "same-origin", "https"))
                     .isEqualTo(204);
             assertThat(proxiedRefresh(client, "https://floodveya-response.vercel.app", "cross-site", "https"))
                     .isEqualTo(403);
-            assertThat(proxiedRefresh(client, "https://hydrogrid-response.vercel.app", "cross-site", "https"))
+            assertThat(proxiedRefresh(client, "https://migration-test.example", "cross-site", "https"))
                     .isEqualTo(403);
-            assertThat(proxiedRefresh(client, "https://hydrogrid-response.vercel.app", null, "https"))
+            assertThat(proxiedRefresh(client, "https://migration-test.example", null, "https"))
                     .isEqualTo(403);
             assertThat(proxiedRefresh(client, "https://other.vercel.app", "same-origin", "https"))
                     .isEqualTo(403);
-            assertThat(proxiedRefresh(client, "https://hydrogrid-response.vercel.app", "same-origin", "http"))
+            assertThat(proxiedRefresh(client, "https://migration-test.example", "same-origin", "http"))
                     .isEqualTo(403);
         }
     }
@@ -167,7 +167,7 @@ class CitizenAccountIntegrationTest {
     private int proxiedRefresh(HttpClient client, String browserOrigin, String fetchSite, String proto) throws Exception {
         var request = HttpRequest.newBuilder(URI.create(origin() + "/api/account/refresh"))
                 .header("Origin", browserOrigin)
-                .header("X-Forwarded-Host", "hydrogrid-demo-7v9f.onrender.com")
+                .header("X-Forwarded-Host", "backend-test.example")
                 .header("X-Forwarded-Proto", proto)
                 .header("Content-Type", "application/json")
                 .POST(HttpRequest.BodyPublishers.ofString("{}"));

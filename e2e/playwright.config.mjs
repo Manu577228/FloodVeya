@@ -34,9 +34,9 @@ export default defineConfig({
   reporter: 'list',
   retries: 0,
   use: {
-    baseURL: (process.env.FLOODVEYA_BASE_URL ?? process.env.HYDROGRID_BASE_URL) ?? 'http://127.0.0.1:8080',
+    baseURL: (process.env.FLOODVEYA_BASE_URL) ?? 'http://127.0.0.1:8080',
     ...devices['Desktop Chrome'],
-    launchOptions: { executablePath: (process.env.FLOODVEYA_CHROME_PATH ?? process.env.HYDROGRID_CHROME_PATH) },
+    launchOptions: { executablePath: (process.env.FLOODVEYA_CHROME_PATH) },
     trace: 'retain-on-failure',
   },
 });

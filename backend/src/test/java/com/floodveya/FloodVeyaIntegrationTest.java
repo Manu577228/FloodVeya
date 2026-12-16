@@ -85,7 +85,7 @@ class FloodVeyaIntegrationTest {
 
     @Container
     static final PostgreSQLContainer<?> POSTGIS = new PostgreSQLContainer<>(DockerImageName.parse(
-            System.getProperty("floodveya.postgis.image", System.getProperty("hydrogrid.postgis.image", "postgis/postgis:16-3.5")))
+            System.getProperty("floodveya.postgis.image", "postgis/postgis:16-3.5"))
             .asCompatibleSubstituteFor("postgres"));
 
     @DynamicPropertySource

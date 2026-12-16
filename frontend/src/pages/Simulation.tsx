@@ -77,8 +77,8 @@ export function SimulationPage() {
   const [to, setTo] = useState('N07')
   const [minute, setMinute] = useState(0)
   const [playing, setPlaying] = useState(false)
-  const [strategy, setStrategy] = useState<'hydroGrid' | 'baseline' | 'hydroGrid3'>(() =>
-    result?.hydroGrid3Dispatches ? 'hydroGrid3' : 'hydroGrid')
+  const [strategy, setStrategy] = useState<'floodVeya' | 'baseline' | 'floodVeya3'>(() =>
+    result?.floodVeya3Dispatches ? 'floodVeya3' : 'floodVeya')
   const [routeFlood, setRouteFlood] = useState(40)
   const graph = useQuery({ queryKey: ['graph'], queryFn: () => api.graph(), enabled: !offline })
   const route = useQuery({ queryKey: ['route', from, to], queryFn: () => api.route(from, to), enabled: !offline })
@@ -87,7 +87,7 @@ export function SimulationPage() {
     onSuccess: (data) => {
       saveLatestSimulation(data)
       setMinute(0)
-      setStrategy(data.hydroGrid3Dispatches ? 'hydroGrid3' : 'hydroGrid')
+      setStrategy(data.floodVeya3Dispatches ? 'floodVeya3' : 'floodVeya')
       setPlaying(false)
     },
   })
@@ -139,7 +139,7 @@ export function SimulationPage() {
         </form>
       </section>
       <section className="panel simulation-playback">
-        <PanelTitle icon={<Activity size={18} />} title="Scenario playback" detail={result ? 'Seed ' + result.scenario.seed + ' · ' + result.summary.offlineReports + ' reports delayed' : 'Run a simulation to see the reports arrive and rescue teams move'} actions={result && <select className="standalone-select" aria-label="Playback strategy" value={strategy} onChange={(event) => setStrategy(event.target.value as typeof strategy)}>{result.hydroGrid3Dispatches && <option value="hydroGrid3">FloodVeya 3.0 · fleet allocation</option>}<option value="hydroGrid">FloodVeya 2.0 · by urgency</option><option value="baseline">FIFO · by arrival order</option></select>} />
+        <PanelTitle icon={<Activity size={18} />} title="Scenario playback" detail={result ? 'Seed ' + result.scenario.seed + ' · ' + result.summary.offlineReports + ' reports delayed' : 'Run a simulation to see the reports arrive and rescue teams move'} actions={result && <select className="standalone-select" aria-label="Playback strategy" value={strategy} onChange={(event) => setStrategy(event.target.value as typeof strategy)}>{result.floodVeya3Dispatches && <option value="floodVeya3">FloodVeya 3.0 · fleet allocation</option>}<option value="floodVeya">FloodVeya 2.0 · by urgency</option><option value="baseline">FIFO · by arrival order</option></select>} />
         {playback ? <OperatingMap graph={playback.graph} incidents={playback.incidents} units={playback.units} /> : graph.data ? <OperatingMap graph={graph.data} /> : offline ? <Empty>The scenario map loads when connected.</Empty> : graph.isError && !graph.isFetching ? <div className="simulation-map-state">
           <ErrorNotice error={graph.error} />
           <Button variant="outline" size="sm" onClick={() => void graph.refetch()}><RefreshCw size={15} /> Retry map</Button>
@@ -179,9 +179,9 @@ export function SimulationPage() {
   </div>
 }
 
-function scenarioMap(result: Simulation, source: Graph, strategy: 'baseline' | 'hydroGrid' | 'hydroGrid3', minute: number) {
+function scenarioMap(result: Simulation, source: Graph, strategy: 'baseline' | 'floodVeya' | 'floodVeya3', minute: number) {
   const active = new Set(result.summary.activeFloodZoneIds)
-  const dispatches = strategy === 'baseline' ? result.baselineDispatches : strategy === 'hydroGrid3' ? (result.hydroGrid3Dispatches ?? result.hydroGridDispatches) : result.hydroGridDispatches
+  const dispatches = strategy === 'baseline' ? result.baselineDispatches : strategy === 'floodVeya3' ? (result.floodVeya3Dispatches ?? result.floodVeyaDispatches) : result.floodVeyaDispatches
   const byIncident = new Map<string, SimulationDispatch>()
   for (const dispatch of dispatches) {
     if (dispatch.arrivalMinute >= (byIncident.get(dispatch.incidentId)?.arrivalMinute ?? -1)) byIncident.set(dispatch.incidentId, dispatch)

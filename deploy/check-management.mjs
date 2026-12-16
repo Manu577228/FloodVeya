@@ -1,5 +1,5 @@
 // Run against an isolated default Compose deployment, never production.
-const base = new URL((process.env.FLOODVEYA_BASE_URL ?? process.env.HYDROGRID_BASE_URL) || "http://127.0.0.1:8080");
+const base = new URL((process.env.FLOODVEYA_BASE_URL) || "http://127.0.0.1:8080");
 if (!["127.0.0.1", "localhost", "[::1]"].includes(base.hostname)) {
   throw new Error("Management smoke check requires a loopback target");
 }

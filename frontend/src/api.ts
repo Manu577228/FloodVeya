@@ -46,6 +46,7 @@
 
 import { QueryClient } from '@tanstack/react-query'
 import { Client, ReconnectionTimeMode } from '@stomp/stompjs'
+import { normalizeSimulation } from './simulationWire'
 import type {
   Cluster, FleetAdvisory, Graph, Incident, IncidentInput, IncidentStatus, MultiUnitPlan, Recommendations, Reservation,
   Role, Route, Scenario, Severity, Shelter, Simulation, TimelineEvent, Unit,
@@ -198,7 +199,7 @@ export const api = {
   reservations: (id: string) => request<Reservation[]>('SHELTER', '/shelters/' + id + '/reservations'),
   reserve: (id: string, input: { clientId: string; incidentId?: string; people: number }) => request<Reservation>('SHELTER', '/shelters/' + id + '/reservations', input),
   admit: (id: string, reservationId: string) => request<Reservation>('SHELTER', '/shelters/' + id + '/reservations/' + reservationId + '/admit', {}),
-  simulation: (scenario: Scenario) => request<Simulation>('COORDINATOR', '/simulation', scenario),
+  simulation: (scenario: Scenario) => request<Simulation>('COORDINATOR', '/simulation', scenario).then(normalizeSimulation),
 }
 
 export function refreshExercise() {

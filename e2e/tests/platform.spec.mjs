@@ -29,7 +29,7 @@ import { randomUUID } from 'node:crypto';
 test.use({ serviceWorkers: 'block' });
 
 test('the dashboard reacts to committed exercise events and supports chart and search drilldown', async ({ page, request, context }) => {
-  const deployedSocketUrl = (process.env.FLOODVEYA_TEST_WS_URL ?? process.env.HYDROGRID_TEST_WS_URL);
+  const deployedSocketUrl = (process.env.FLOODVEYA_TEST_WS_URL);
   let socketConnected = false;
   if (deployedSocketUrl) {
     page.on('websocket', (socket) => {

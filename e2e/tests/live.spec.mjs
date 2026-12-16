@@ -25,8 +25,8 @@
 
 import { expect, test } from '@playwright/test';
 
-const fieldCode = (process.env.FLOODVEYA_TEST_FIELD_ACCESS_CODE ?? process.env.HYDROGRID_TEST_FIELD_ACCESS_CODE);
-const testHost = new URL((process.env.FLOODVEYA_BASE_URL ?? process.env.HYDROGRID_BASE_URL) ?? 'http://127.0.0.1:8080').hostname;
+const fieldCode = (process.env.FLOODVEYA_TEST_FIELD_ACCESS_CODE);
+const testHost = new URL((process.env.FLOODVEYA_BASE_URL) ?? 'http://127.0.0.1:8080').hostname;
 const sample = { latitude: 12.9752, longitude: 77.605, accuracy: 8 };
 
 test('Live Bengaluru routes on mapped streets and reads device GPS with permission', async ({ page, context, request }) => {

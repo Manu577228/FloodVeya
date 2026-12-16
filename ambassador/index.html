@@ -7,7 +7,7 @@ const $=id=>document.getElementById(id), log=$("log"),input=$("query"), status=$
 const BASE="https://github.com/Manu577228/FloodVeya/blob/main/";
 
 const STOP=new Set(("i a an the is are was were it its this that what which who whom how when where why do does did can could would should you your me my tell explain please about of for to in on at by and or with from as has have had be been being project app "+"floodveya").split(" "));
-function norm(q){return String(q).normalize("NFKC").toLowerCase().replace(/[’‘]/g,"'").replace(/\b(?:what'?s|wats|whts)\b/g,"what is").replace(/\b(?:who'?s|whos)\b/g,"who is").replace(/\b(?:abt|abotu)\b/g,"about").replace(/\b(?:proj|projet|projec)\b/g,"project").replace(/\b(?:ur)\b/g,"your").replace(/\b(?:pls|plz)\b/g,"please").replace(/\b(?:hydro grid)\b/g,m=>m.replace(" ","")).replace(/[?!,;:]+/g," ").replace(/\s+/g," ").trim()}
+function norm(q){return String(q).normalize("NFKC").toLowerCase().replace(/[’‘]/g,"'").replace(/\b(?:what'?s|wats|whts)\b/g,"what is").replace(/\b(?:who'?s|whos)\b/g,"who is").replace(/\b(?:abt|abotu)\b/g,"about").replace(/\b(?:proj|projet|projec)\b/g,"project").replace(/\b(?:ur)\b/g,"your").replace(/\b(?:pls|plz)\b/g,"please").replace(/[?!,;:]+/g," ").replace(/\s+/g," ").trim()}
 const tokens=s=>norm(s).replace(/[^a-z0-9]+/g," ").split(/\s+/).filter(w=>w&&!STOP.has(w)).map(w=>w.length>5?w.replace(/(?:ing|ed|s)$/,""):w);
 const prepare=(x,i,kind)=>({...x,i,kind,terms:new Set(tokens(x.keys)),titleTerms:new Set(tokens(x.title))});
 const cards=DATA.cards.map((x,i)=>prepare(x,i,"card")),chunks=DATA.chunks.map((x,i)=>prepare(x,i,"doc"));
