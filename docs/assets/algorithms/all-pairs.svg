@@ -92,6 +92,6 @@
   </g>
 
   <rect x="20" y="744" width="680" height="106" rx="18" fill="#ecfdf5" stroke="#a7f3d0"/>
-  <text x="42" y="784" class="heading green">Same lookup in FIFO and HydroGrid</text>
+  <text x="42" y="784" class="heading green">Same lookup in FIFO and FloodVeya</text>
   <text x="42" y="818" class="label green">Unit at S, incident at T · reachable via B · 7 min</text>
 </svg>

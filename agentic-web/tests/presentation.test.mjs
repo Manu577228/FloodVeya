@@ -44,6 +44,6 @@ test("chat uses compact supported markup and readable contained tables",()=>{
 
 test("developer navigation links to the canonical Aria voice guide",()=>{
   const html=read("index.html");
-  assert.match(html,/href="https:\/\/hydrogrid-voice-guide\.vercel\.app\/"[^>]*>[\s\S]*?<span>Aria voice guide<\/span>/);
+  assert.match(html,/href="https:\/\/floodveya-voice-guide\.vercel\.app\/"[^>]*>[\s\S]*?<span>Aria voice guide<\/span>/);
   assert.doesNotMatch(html,/href="\.\/aria\/"/);
 });

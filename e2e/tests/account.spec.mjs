@@ -16,7 +16,7 @@
  *  ║  GITHUB     : https://github.com/Manu577228                      ║
  *  ║  YOUTUBE    : https://www.youtube.com/@code-with-Bharadwaj       ║
  *  ║  PORTFOLIO  : https://manu-bharadwaj-portfolio.vercel.app/       ║
- *  ║  DEPLOYMENT : https://hydrogrid-response.vercel.app/             ║
+ *  ║  DEPLOYMENT : https://floodveya-response.vercel.app/             ║
  *  ║                                                                  ║
  *  ║  © 2026 Manu Bharadwaj. All rights reserved.                     ║
  *  ║                                                                  ║
@@ -27,7 +27,7 @@ import { expect, test } from '@playwright/test';
 import { randomUUID } from 'node:crypto';
 
 const hostname = new URL(process.env.HYDROGRID_BASE_URL ?? 'http://127.0.0.1:8080').hostname;
-const hostedSmoke = hostname === 'hydrogrid-response.vercel.app' && process.env.HYDROGRID_TEST_HOSTED_ACCOUNT === '1';
+const hostedSmoke = hostname === 'floodveya-response.vercel.app' && process.env.HYDROGRID_TEST_HOSTED_ACCOUNT === '1';
 
 test('a citizen can register, restore the session, update settings and sign out', async ({ page, request, baseURL }) => {
   test.skip(!hostedSmoke && !['127.0.0.1', 'localhost', '[::1]'].includes(hostname),

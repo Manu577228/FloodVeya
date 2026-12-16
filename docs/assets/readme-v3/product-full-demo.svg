@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
-<title id="title">HydroGrid 3.0 — Product Full Demo</title><desc id="desc">Click to watch the full demo. Every SOS counts. Citizen SOS, dispatch, routing, shelters and analytics.</desc>
+<title id="title">FloodVeya 3.0 — Product Full Demo</title><desc id="desc">Click to watch the full demo. Every SOS counts. Citizen SOS, dispatch, routing, shelters and analytics.</desc>
 <defs>
 <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#f2f6fb"/></linearGradient>
 <linearGradient id="blue" x2=".2" y2="1"><stop stop-color="#52a7ff"/><stop offset="1" stop-color="#1356bf"/></linearGradient>
@@ -12,7 +12,7 @@
 <path d="M14 15H340Q224 174 14 196Z" fill="#eaf1fc"/><path d="M1586 38Q1260 160 1080 353L1586 216Z" fill="#edf2fa"/>
 <path d="M14 677Q230 708 430 888H14Z" fill="url(#wave)"/><path d="M1586 715Q1390 758 1160 888H1586Z" fill="url(#wave)"/>
 <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
-<text x="800" y="135" font-size="106" font-weight="800" letter-spacing="-5" fill="#202936">HydroGrid <tspan fill="#2375df">3.0</tspan></text>
+<text x="800" y="135" font-size="106" font-weight="800" letter-spacing="-5" fill="#202936">FloodVeya <tspan fill="#2375df">3.0</tspan></text>
 <rect x="485" y="166" width="630" height="70" rx="35" fill="#e1edfd"/>
 <text x="800" y="216" font-size="52" font-weight="700" fill="#273344">Product Full Demo</text>
 <path d="M445 282H541M1059 282H1155" stroke="#cbd5e2" stroke-width="3" stroke-linecap="round"/>

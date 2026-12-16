@@ -1,9 +1,9 @@
 # Understand
 
-## HydroGrid 3.0 extension — 4 December 2026
+## FloodVeya 3.0 extension — 4 December 2026
 
 - 3.0 addresses larger incidents, multi-unit allocation, interrupted connectivity, operational insight and resilient events while retaining the original synthetic exercise boundary.
-- Citizens need durable reporting; coordinators need feasible advice; responders need consistent mission state; shelter operators need capacity protection. The [roadmap](../../../HYDROGRID_ROADMAP.md) and [PR #41](https://github.com/Manu577228/HydroGrid/pull/41) document the next engineering scope.
+- Citizens need durable reporting; coordinators need feasible advice; responders need consistent mission state; shelter operators need capacity protection. The [roadmap](../../../HYDROGRID_ROADMAP.md) and [PR #41](https://github.com/Manu577228/FloodVeya/pull/41) document the next engineering scope.
 - Acceptance criteria: scoped data, deterministic eligibility, coordinator confirmation, matched benchmark inputs, clear source provenance and reproducible recovery.
 - No new field research, actual rescues or private Codex prompts were inspected.
 
@@ -41,7 +41,7 @@ flowchart LR
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"darkMode":false,"background":"#ffffff","mainBkg":"#ffffff","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#111111","secondaryColor":"#eeeeee","tertiaryColor":"#f5f5f5","lineColor":"#111111","textColor":"#111111","fontFamily":"Arial, Helvetica, sans-serif","fontSize":"16px","clusterBkg":"#f5f5f5","clusterBorder":"#333333","edgeLabelBackground":"#ffffff","actorBkg":"#ffffff","actorBorder":"#111111","actorTextColor":"#111111","actorLineColor":"#555555","signalColor":"#111111","signalTextColor":"#111111","labelBoxBkgColor":"#ffffff","labelBoxBorderColor":"#111111","labelTextColor":"#111111","noteBkgColor":"#eeeeee","noteBorderColor":"#333333","noteTextColor":"#111111","activationBkgColor":"#eeeeee","activationBorderColor":"#111111","sequenceNumberColor":"#ffffff","attributeBackgroundColorOdd":"#ffffff","attributeBackgroundColorEven":"#eeeeee"}}}%%
 flowchart LR
-    Citizen(["Citizen"]) -->|practice SOS| H["HydroGrid guest exercise"]
+    Citizen(["Citizen"]) -->|practice SOS| H["FloodVeya guest exercise"]
     Coordinator(["Coordinator"]) -->|triage and confirm| H
     Responder(["Responder"]) -->|record milestones| H
     Shelter(["Shelter operator"]) -->|reserve and admit| H
@@ -75,6 +75,6 @@ The real-world map scope is a central Bengaluru street extract and seven landmar
 
 Codex inspected the original brief, decomposed the roles and constraints, and checked the existing implementation against the later request for sourced data. The participant chose the problem, steered the scope toward live context, and required protected tests. The audit maps stakeholder needs from those requests and from the committed product. It records no user research interview or field trial. The main corrective scope decision was to add the sourced view and private modules alongside the synthetic exercise so their signals cannot be confused.
 
-The original scaffold and later scoped source commits are the durable outputs. Browser and source checks establish the prototype outcomes. [Scaffold](https://github.com/Manu577228/HydroGrid/commit/8214ee577bec0b8b5e1c247532d055749d398d08) · [Sourced Bengaluru and private GPS](https://github.com/Manu577228/HydroGrid/commit/9fc76a0f84045d2ec656ac3801b9384fc2de96c3) · [Scoped agency operations](https://github.com/Manu577228/HydroGrid/commit/920716d1c524f55fd8e5af2d416bb48a7152e2af)
+The original scaffold and later scoped source commits are the durable outputs. Browser and source checks establish the prototype outcomes. [Scaffold](https://github.com/Manu577228/FloodVeya/commit/8214ee577bec0b8b5e1c247532d055749d398d08) · [Sourced Bengaluru and private GPS](https://github.com/Manu577228/FloodVeya/commit/9fc76a0f84045d2ec656ac3801b9384fc2de96c3) · [Scoped agency operations](https://github.com/Manu577228/FloodVeya/commit/920716d1c524f55fd8e5af2d416bb48a7152e2af)
 
 **Recorded Codex configuration** · `gpt-6.2-sol` / `ultra`. The decision log distinguishes observed settings from retrospective task-fit explanation. [Model record D1 and D3](../MODEL_DECISION_LOG.md) · [Plan](02-plan.md)

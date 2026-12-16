@@ -1,6 +1,6 @@
-# HydroGrid architecture and engineering
+# FloodVeya architecture and engineering
 
-HydroGrid runs a single Spring Boot service on Render and serves the primary React frontend on Vercel. Vercel rewrites relative API requests to Render. The browser opens the socket directly on Render. The deployed JAR also serves the combined same-origin app. Java owns dispatch and consistency rules, PostgreSQL holds application state, and PostGIS evaluates spatial predicates. Public conditions and experimental rescue data enter through separate paths. [Architecture suite](architecture/README.md) · [Production topology](architecture/deployment.md)
+FloodVeya runs a single Spring Boot service on Render and serves the primary React frontend on Vercel. Vercel rewrites relative API requests to Render. The browser opens the socket directly on Render. The deployed JAR also serves the combined same-origin app. Java owns dispatch and consistency rules, PostgreSQL holds application state, and PostGIS evaluates spatial predicates. Public conditions and experimental rescue data enter through separate paths. [Architecture suite](architecture/README.md) · [Production topology](architecture/deployment.md)
 
 The component path below shows the combined fallback. Both frontend deployments use the same backend and data model.
 
@@ -90,7 +90,7 @@ The STOMP client on Vercel connects directly to the configured Render `/ws` endp
 
 ### Simulation
 
-[`DispatchSimulation`](../backend/src/main/java/com/hydrogrid/engine/DispatchSimulation.java) generates one seeded workload, fleet, closure set and disruption schedule, then replays both dispatch policies for a 120-minute model horizon. FIFO chooses the earliest available report and the fastest eligible unit. HydroGrid orders by deterministic priority and ranks eligible units using route, capacity and equipment. The served-report mean must be read alongside critical service rate and unserved counts. [Reproduction and mixed benchmark results](benchmarks.md).
+[`DispatchSimulation`](../backend/src/main/java/com/hydrogrid/engine/DispatchSimulation.java) generates one seeded workload, fleet, closure set and disruption schedule, then replays both dispatch policies for a 120-minute model horizon. FIFO chooses the earliest available report and the fastest eligible unit. FloodVeya orders by deterministic priority and ranks eligible units using route, capacity and equipment. The served-report mean must be read alongside critical service rate and unserved counts. [Reproduction and mixed benchmark results](benchmarks.md).
 
 ## Stack and design rationale
 

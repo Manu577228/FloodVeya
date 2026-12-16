@@ -13,7 +13,7 @@ Release verification covers the deployed main revision `940edb064d90053414370add
 | GitHub Actions | Deployed main | Backend and release jobs passed on the same commit that Render serves. |
 | CI and hosted verification | Initial submission candidate | Superseded by the authorized split rollout below. |
 
-[Deployed main CI run](https://github.com/Manu577228/HydroGrid/actions/runs/45938609328) · [Deployment and recovery evidence](deployment.md) · [Reviewed findings](evidence/REVIEW_FINDINGS.md)
+[Deployed main CI run](https://github.com/Manu577228/FloodVeya/actions/runs/45938609328) · [Deployment and recovery evidence](deployment.md) · [Reviewed findings](evidence/REVIEW_FINDINGS.md)
 
 ## Dedicated Vercel release verification
 
@@ -28,15 +28,15 @@ Release verification covers the deployed main revision `940edb064d90053414370add
 | Deployment security and PWA | Both health URLs returned UP, the manifest and worker loaded, no credential markers appeared in 40 served JS chunks, and direct browser cross-site refresh returned 403. |
 | GitHub Actions | Both backend and release jobs passed. The backend job retried after a Maven Central HTTP 429 on the first attempt. |
 
-[Production frontend](https://hydrogrid-response.vercel.app/) · [Render API and fallback](https://hydrogrid-demo-7v9f.onrender.com/) · [Successful Actions run](https://github.com/Manu577228/HydroGrid/actions/runs/45970866151) · [Release details](deployment.md)
+[Production frontend](https://floodveya-response.vercel.app/) · [Render API and fallback](https://hydrogrid-demo-7v9f.onrender.com/) · [Successful Actions run](https://github.com/Manu577228/FloodVeya/actions/runs/45970866151) · [Release details](deployment.md)
 
 Run the public browser suite from `e2e`. Set the hosted-account opt-in only for an authorized synthetic account smoke test. The private GPS and operator write tests use isolated local fixtures.
 
 ```sh
-HYDROGRID_BASE_URL=https://hydrogrid-response.vercel.app \
+HYDROGRID_BASE_URL=https://floodveya-response.vercel.app \
 HYDROGRID_TEST_WS_URL=wss://hydrogrid-demo-7v9f.onrender.com/ws \
 HYDROGRID_TEST_HOSTED_ACCOUNT=1 npm test
-HYDROGRID_BASE_URL=https://hydrogrid-response.vercel.app npm run check:accessibility
+HYDROGRID_BASE_URL=https://floodveya-response.vercel.app npm run check:accessibility
 ```
 
 ## Final submission sanity check
@@ -45,7 +45,7 @@ On November 27, 2026 IST, the unchanged split application passed **25 Java tests
 
 The first public pass returned 13 successes, three scope skips, and one timeout waiting for an offline SOS delivery receipt. Parallel test runners also collided in their shared trace directory, so the first trace could not establish a root cause. After checking readiness and separating the output directories, the targeted offline SOS check passed **three of three** times. A warm public suite with one worker then passed **14 checks**, with three deliberate skips. Those skips cover the synthetic account-write case and the two private write fixtures, which have their own earlier hosted or isolated evidence. This run made no runtime changes.
 
-The previous split release remains the hosted evidence for secure citizen-account registration, cookie attributes, profile restoration and logout. The fresh Vercel suite rechecked direct STOMP, dashboards, route and simulation data, offline work, shelter admission, keyboard navigation and mobile. The latest pre-documentation push and PR verification both passed for the same application tree. [Push CI](https://github.com/Manu577228/HydroGrid/actions/runs/45971879455) · [PR CI](https://github.com/Manu577228/HydroGrid/actions/runs/45972012099)
+The previous split release remains the hosted evidence for secure citizen-account registration, cookie attributes, profile restoration and logout. The fresh Vercel suite rechecked direct STOMP, dashboards, route and simulation data, offline work, shelter admission, keyboard navigation and mobile. The latest pre-documentation push and PR verification both passed for the same application tree. [Push CI](https://github.com/Manu577228/FloodVeya/actions/runs/45971879455) · [PR CI](https://github.com/Manu577228/FloodVeya/actions/runs/45972012099)
 
 ## Reproduce the core checks
 
@@ -84,4 +84,4 @@ The previous 2.0 release measured browser readiness in three warm local Chromium
 
 ## CI history
 
-The first attempt of main run `45895773437` hit HTTP 429 resolving the Spring Boot parent POM inside Docker. A later attempt built the Docker image and exposed a separate account test failure immediately after sign-out. Main run `45938609328` completed both required jobs. The submission branch fixes the competing profile redirects and waits for the expected browser route before exercising protected navigation. The backend framework version remains at Spring Boot 3.5.16. [Historical run](https://github.com/Manu577228/HydroGrid/actions/runs/45895773437) · [Passing main run](https://github.com/Manu577228/HydroGrid/actions/runs/45938609328)
+The first attempt of main run `45895773437` hit HTTP 429 resolving the Spring Boot parent POM inside Docker. A later attempt built the Docker image and exposed a separate account test failure immediately after sign-out. Main run `45938609328` completed both required jobs. The submission branch fixes the competing profile redirects and waits for the expected browser route before exercising protected navigation. The backend framework version remains at Spring Boot 3.5.16. [Historical run](https://github.com/Manu577228/FloodVeya/actions/runs/45895773437) · [Passing main run](https://github.com/Manu577228/FloodVeya/actions/runs/45938609328)

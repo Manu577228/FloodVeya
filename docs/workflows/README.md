@@ -1,4 +1,4 @@
-# HydroGrid workflow diagrams
+# FloodVeya workflow diagrams
 
 Follow a practice SOS from the browser outbox to an acknowledged report, a human-approved assignment, responder milestones and shelter admission. Use the simulation to compare two policies against the same synthetic workload. Public city information and opt-in device sharing have their own workflows and data boundaries. [Judge walkthrough](../demo.md) · [Verification](../testing.md)
 

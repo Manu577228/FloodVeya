@@ -89,6 +89,7 @@ hydrogrid:
   redis-enabled: ${HYDROGRID_REDIS_ENABLED:false}
   demo-enabled: ${HYDROGRID_DEMO_ENABLED:true}
   frontend-origin: ${HYDROGRID_FRONTEND_ORIGIN:}
+  additional-frontend-origin: ${HYDROGRID_ADDITIONAL_FRONTEND_ORIGIN:}
   jwt-secret: ${HYDROGRID_JWT_SECRET:}
   allow-custom-reports: ${HYDROGRID_ALLOW_CUSTOM_REPORTS:false}
   field-access-code: ${HYDROGRID_FIELD_ACCESS_CODE:}

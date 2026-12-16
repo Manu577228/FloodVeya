@@ -1,6 +1,6 @@
 # Local observability
 
-The monitoring overlay adds Prometheus, Grafana OSS and Jaeger to the regular HydroGrid Compose stack. The application exports traces over OTLP/HTTP and emits structured JSON logs. This stack is for local development and synthetic exercises.
+The monitoring overlay adds Prometheus, Grafana OSS and Jaeger to the regular FloodVeya Compose stack. The application exports traces over OTLP/HTTP and emits structured JSON logs. This stack is for local development and synthetic exercises.
 
 ## Start the stack
 
@@ -15,8 +15,8 @@ curl --fail --retry 25 --retry-delay 2 --retry-all-errors http://127.0.0.1:8080/
 
 | Interface | Default address | Purpose |
 | --- | --- | --- |
-| HydroGrid | `http://127.0.0.1:8080` | Run a synthetic SOS, confirm dispatch, or ask Copilot a question. |
-| Grafana | `http://127.0.0.1:3000` | Sign in as `admin` with the local Grafana password. The **HydroGrid** folder contains **HydroGrid Operational Overview** and **HydroGrid Copilot and Workflows**. |
+| FloodVeya | `http://127.0.0.1:8080` | Run a synthetic SOS, confirm dispatch, or ask Copilot a question. |
+| Grafana | `http://127.0.0.1:3000` | Sign in as `admin` with the local Grafana password. The **FloodVeya** folder contains **FloodVeya Operational Overview** and **FloodVeya Copilot and Workflows**. |
 | Prometheus | `http://127.0.0.1:9090/targets` | Check the health and latest scrape of the `hydrogrid` target. |
 | Jaeger | `http://127.0.0.1:16686` | Select service `hydrogrid` and search for a recent API trace. |
 

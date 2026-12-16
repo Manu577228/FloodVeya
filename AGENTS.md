@@ -1,6 +1,6 @@
-# Working on HydroGrid
+# Working on FloodVeya
 
-HydroGrid includes a synthetic disaster response exercise and a sourced Bengaluru view. Keep simulated response recommendations distinct from public street, weather and bulletin data. Device locations and test SOS reports require private field access. Agency operations require an independently enrolled operator. Attribute and timestamp observations and keep handoff references private.
+FloodVeya includes a synthetic disaster response exercise and a sourced Bengaluru view. Keep simulated response recommendations distinct from public street, weather and bulletin data. Device locations and test SOS reports require private field access. Agency operations require an independently enrolled operator. Attribute and timestamp observations and keep handoff references private.
 
 ## Layout and commands
 

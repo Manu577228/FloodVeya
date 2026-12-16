@@ -1,4 +1,4 @@
-# HydroGrid 2.0 architecture
+# FloodVeya 2.0 architecture
 
 The public React frontend is deployed on Vercel. Render runs the Spring Boot application, serves the combined fallback, and hosts the REST and STOMP endpoints. Neon persists the PostgreSQL and PostGIS data. The simulated response workspace and the sourced Bengaluru map are separate flows.
 
@@ -12,7 +12,7 @@ The public React frontend is deployed on Vercel. Render runs the Spring Boot app
 
 The workflow and engineering notes describe selected code-level behavior, including report retry, triage thresholds, Dijkstra routing, concurrent dispatch, shelter admission and paired policy simulation. [Engineering detail](../engineering.md) · [REST and WebSocket API](../api.md) · [Testing and verification](../testing.md) · [Release evidence](../deployment.md)
 
-The split application was verified at [integration commit `5d08129`](https://github.com/Manu577228/HydroGrid/commit/5d08129b5e08847322d509318c9fd637c7f0c883). The diagrams describe that runtime topology and the source in the submission branch. Later documentation commits can advance the branch SHA without changing the runtime architecture.
+The split application was verified at [integration commit `5d08129`](https://github.com/Manu577228/FloodVeya/commit/5d08129b5e08847322d509318c9fd637c7f0c883). The diagrams describe that runtime topology and the source in the submission branch. Later documentation commits can advance the branch SHA without changing the runtime architecture.
 
 ## Optional streaming infrastructure
 

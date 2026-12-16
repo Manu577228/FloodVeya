@@ -1,4 +1,4 @@
-# HydroGrid competition submission checklist
+# FloodVeya competition submission checklist
 
 The competition brief governs this checklist. Keep workshop details and participant information in the organizer’s official form. Use a signed-out browser to check that each submitted link is public.
 
@@ -16,7 +16,7 @@ The competition brief governs this checklist. Keep workshop details and particip
 ## Package to review
 
 - [ ] Confirm the final review branch and exact commit. Inspect the file list, secret checks, CI and review disposition before approving the PR.
-- [ ] Open the [repository](https://github.com/Manu577228/HydroGrid), [live app](https://hydrogrid-demo-7v9f.onrender.com/), [Codex evidence index](judging.md) and [reproducible local setup](setup.md).
+- [ ] Open the [repository](https://github.com/Manu577228/FloodVeya), [live app](https://hydrogrid-demo-7v9f.onrender.com/), [Codex evidence index](judging.md) and [reproducible local setup](setup.md).
 - [ ] Match the hosted app to the SHA or tree in the release verification record. Keep the live release SHA distinct from newer submission documentation if they differ.
 - [ ] In a signed-out tab, complete the [guest judge walkthrough](demo.md) with synthetic data. A free-host cold wake is excluded from the walkthrough timing.
 - [ ] Review the [benchmark tradeoffs](benchmarks.md), [source terms](attribution.md) and published limits. Confirm the deck, form and video describe the exercise and sampled data accurately.
@@ -28,4 +28,4 @@ The competition brief governs this checklist. Keep workshop details and particip
 - [ ] Confirm the official entry form and deadline from the workshop organizer. Confirm eligibility, solo participation, workshop attendance date, and registered email directly with the organizer.
 - [ ] Approve any push or merge before it happens. After merge, replace any review-branch references with the final public Evidence Pack and confirm the link while signed out.
 - [ ] Confirm creator credit and the scope of the project copyright notice. Third-party data and package terms still apply. [Copyright notice](../COPYRIGHT.md) · [Attribution](attribution.md)
-- [ ] Enter the project title **HydroGrid — Real-Time Disaster Response and Rescue Coordination Platform** and final public URLs. Submit from the official entry form when you are satisfied with the evidence.
+- [ ] Enter the project title **FloodVeya — Real-Time Disaster Response and Rescue Coordination Platform** and final public URLs. Submit from the official entry form when you are satisfied with the evidence.

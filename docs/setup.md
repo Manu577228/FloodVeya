@@ -1,4 +1,4 @@
-# Reproduce HydroGrid locally
+# Reproduce FloodVeya locally
 
 For the illustrated beginner walkthrough with twelve steps, see the [complete setup guide in the README](../README.md#complete-setup--from-zero-to-a-working-application). This page retains the detailed local fixture commands and development reference.
 
@@ -7,8 +7,8 @@ For the illustrated beginner walkthrough with twelve steps, see the [complete se
 Install Git and Docker with Compose v2. The Dockerfile builds React with Node 24 and packages the resulting static files in the Java 21 application. The Compose PostGIS image uses Linux amd64, including on Apple Silicon and other ARM hosts. Enable amd64 emulation when your Docker installation requires it.
 
 ```sh
-git clone --branch main --single-branch https://github.com/Manu577228/HydroGrid.git
-cd HydroGrid
+git clone --branch main --single-branch https://github.com/Manu577228/FloodVeya.git
+cd FloodVeya
 docker compose up -d --build --wait
 curl --fail --silent --show-error --retry 25 --retry-delay 2 --retry-all-errors \
   http://127.0.0.1:8080/api/health
@@ -79,7 +79,7 @@ Keep production configuration in the platform secret store. Use `HYDROGRID_DB_PA
 
 ## Local observability
 
-Use the [monitoring Compose overlay](monitoring.md) to collect application metrics and traces and open the HydroGrid Grafana dashboards.
+Use the [monitoring Compose overlay](monitoring.md) to collect application metrics and traces and open the FloodVeya Grafana dashboards.
 
 ## Troubleshooting
 

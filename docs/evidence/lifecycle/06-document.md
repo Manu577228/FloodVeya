@@ -1,12 +1,12 @@
 # Document
 
-## HydroGrid 3.0 extension — 4 December 2026
+## FloodVeya 3.0 extension — 4 December 2026
 
 - Judge path: [main pack](../CODEX_EVIDENCE_PACK.md), [walkthrough](../../demo.md), [checklist](../../submission-checklist.md).
 - Engineer path: [README](../../../README.md), [roadmap](../../../HYDROGRID_ROADMAP.md), [architecture](../../architecture/README.md), [workflows](../../workflows/README.md).
 - Verifier path: [release evidence](../../3.0-release-evidence.md), [tests](../../testing.md), [review](../REVIEW_FINDINGS.md), [traceability](../TRACEABILITY_MATRIX.md).
 - Codex provenance: [capabilities](../CAPABILITY_MATRIX.md), [decision log](../MODEL_DECISION_LOG.md), [AGENTS.md](../../../AGENTS.md). Preserve original exact prompts and settings rather than reconstruct new ones.
-- [PR #57](https://github.com/Manu577228/HydroGrid/pull/57) and [PR #59](https://github.com/Manu577228/HydroGrid/pull/59) record roadmap/showcase and README updates. This documentation-only pass distinguishes source, local measurements, deployment and missing session evidence. No new screenshots or transcripts were fabricated.
+- [PR #57](https://github.com/Manu577228/FloodVeya/pull/57) and [PR #59](https://github.com/Manu577228/FloodVeya/pull/59) record roadmap/showcase and README updates. This documentation-only pass distinguishes source, local measurements, deployment and missing session evidence. No new screenshots or transcripts were fabricated.
 
 ---
 
@@ -14,7 +14,7 @@
 
 **Status** · The repository documentation and evidence are assembled for review. Public availability follows the documented branch and participant approval.
 
-The participant asked for a judge-ready README, source-linked documentation and genuine Codex evidence. Codex audited the repository, existing rollout records and previously captured outputs. A separate workstream compared the browser guide with actual controls and recorded the exercise on an isolated app. This audit turns the previously compact evidence into individually inspectable lifecycle records. [Recorded brief](../CODEX_EVIDENCE_PACK.md#recorded-prompt-excerpts) · [Documentation commit](https://github.com/Manu577228/HydroGrid/commit/fda9b8edc7609aab0458f30429c9b1491a86999a)
+The participant asked for a judge-ready README, source-linked documentation and genuine Codex evidence. Codex audited the repository, existing rollout records and previously captured outputs. A separate workstream compared the browser guide with actual controls and recorded the exercise on an isolated app. This audit turns the previously compact evidence into individually inspectable lifecycle records. [Recorded brief](../CODEX_EVIDENCE_PACK.md#recorded-prompt-excerpts) · [Documentation commit](https://github.com/Manu577228/FloodVeya/commit/fda9b8edc7609aab0458f30429c9b1491a86999a)
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"darkMode":false,"background":"#ffffff","mainBkg":"#ffffff","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#111111","secondaryColor":"#eeeeee","tertiaryColor":"#f5f5f5","lineColor":"#111111","textColor":"#111111","fontFamily":"Arial, Helvetica, sans-serif","fontSize":"16px","clusterBkg":"#f5f5f5","clusterBorder":"#333333","edgeLabelBackground":"#ffffff","actorBkg":"#ffffff","actorBorder":"#111111","actorTextColor":"#111111","actorLineColor":"#555555","signalColor":"#111111","signalTextColor":"#111111","labelBoxBkgColor":"#ffffff","labelBoxBorderColor":"#111111","labelTextColor":"#111111","noteBkgColor":"#eeeeee","noteBorderColor":"#333333","noteTextColor":"#111111","activationBkgColor":"#eeeeee","activationBorderColor":"#111111","sequenceNumberColor":"#ffffff","attributeBackgroundColorOdd":"#ffffff","attributeBackgroundColorEven":"#eeeeee"}}}%%

@@ -80,7 +80,7 @@ flowchart TD
   Any -->|No| Reason["Explain missing capability, blocked routes,<br/>or need for multiple trips or units"]
 ```
 
-Medical incidents require medical equipment. Floods require a boat or high-clearance equipment, and depths of at least 55 cm require a boat. The HydroGrid matcher adds 0.35 per spare seat, 1.25 for using a boat when its specialty is unnecessary, and 0.85 for unnecessary medical equipment. Lower rank wins. Travel time and unit ID resolve ties. Recommendations use a snapshot of current availability and routing. The dispatch transaction rechecks eligibility. Capacity shortfalls receive a suggestion to coordinate multiple units or trips. The app has no automatic multi-unit allocation. [Matcher and tie-breakers](../../backend/src/main/java/com/hydrogrid/engine/HydroEngine.java) · [Recommendation endpoint](../../backend/src/main/java/com/hydrogrid/api/OperationsController.java)
+Medical incidents require medical equipment. Floods require a boat or high-clearance equipment, and depths of at least 55 cm require a boat. The FloodVeya matcher adds 0.35 per spare seat, 1.25 for using a boat when its specialty is unnecessary, and 0.85 for unnecessary medical equipment. Lower rank wins. Travel time and unit ID resolve ties. Recommendations use a snapshot of current availability and routing. The dispatch transaction rechecks eligibility. Capacity shortfalls receive a suggestion to coordinate multiple units or trips. The app has no automatic multi-unit allocation. [Matcher and tie-breakers](../../backend/src/main/java/com/hydrogrid/engine/HydroEngine.java) · [Recommendation endpoint](../../backend/src/main/java/com/hydrogrid/api/OperationsController.java)
 
 ## Transactional dispatch
 

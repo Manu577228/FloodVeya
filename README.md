@@ -2,53 +2,55 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="docs/assets/readme-v3/hero.svg" width="100%" alt="HydroGrid 3.0 — Every SOS counts. Real-time disaster response and rescue coordination, created and built by Manu Bharadwaj.">
+  <img src="docs/assets/readme-v3/hero.svg" width="100%" alt="FloodVeya 3.0 — Every SOS counts. Real-time disaster response and rescue coordination, created and built by Manu Bharadwaj.">
 </p>
 
-<h1 align="center"><img src="docs/assets/readme-icons/solid/wave.svg" width="32" height="32" align="absmiddle" alt=""> HydroGrid 3.0</h1>
+<h1 align="center"><img src="docs/assets/readme-icons/solid/wave.svg" width="32" height="32" align="absmiddle" alt=""> FloodVeya 3.0</h1>
 <h3 align="center">Real-Time Disaster Response and Rescue Coordination Platform</h3>
 <p align="center"><i>Every SOS counts — from an offline citizen report to a human-confirmed rescue, a responder milestone and a shelter bed.</i></p>
 
 <p align="center">
-<a href="https://hydrogrid-response.vercel.app/"><img src="docs/assets/readme-icons/solid/button-play.svg" width="110" height="28" align="absmiddle" alt="Live app"></a>
-<a href="https://hydrogrid-agentic-desk.vercel.app/"><img src="docs/assets/readme-icons/solid/button-bot.svg" width="145" height="28" align="absmiddle" alt="Agentic Desk"></a>
-<a href="https://hydrogrid-voice-guide.vercel.app/"><img src="docs/assets/readme-icons/solid/button-microphone.svg" width="148" height="28" align="absmiddle" alt="ARIA voice guide"></a>
+<a href="https://floodveya-response.vercel.app/"><img src="docs/assets/readme-icons/solid/button-play.svg" width="110" height="28" align="absmiddle" alt="Live app"></a>
+<a href="https://floodveya-agentic-desk.vercel.app/"><img src="docs/assets/readme-icons/solid/button-bot.svg" width="145" height="28" align="absmiddle" alt="Agentic Desk"></a>
+<a href="https://floodveya-voice-guide.vercel.app/"><img src="docs/assets/readme-icons/solid/button-microphone.svg" width="148" height="28" align="absmiddle" alt="ARIA voice guide"></a>
 <a href="https://drive.google.com/file/d/1FmsFFsrT8vD9kF-BMhG-OohGTDQN_t1L/view?usp=drive_link"><img src="docs/assets/readme-icons/solid/button-film.svg" width="118" height="28" align="absmiddle" alt="Full demo video"></a>
 </p>
 
-<p align="center"><a href="https://github.com/Manu577228/HydroGrid/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://github.com/Manu577228/HydroGrid/actions/workflows/ci.yml/badge.svg?branch=main" alt="HydroGrid checks on main"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-111827" alt="MIT License"></a> <img src="https://img.shields.io/badge/Java-21-b45309" alt="Java 21"> <img src="https://img.shields.io/badge/React-19-0369a1" alt="React 19"> <img src="https://img.shields.io/badge/PostGIS-3.5-312e81" alt="PostGIS 3.5"></p>
+<p align="center"><a href="https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml/badge.svg?branch=main" alt="FloodVeya checks on main"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-111827" alt="MIT License"></a> <img src="https://img.shields.io/badge/Java-21-b45309" alt="Java 21"> <img src="https://img.shields.io/badge/React-19-0369a1" alt="React 19"> <img src="https://img.shields.io/badge/PostGIS-3.5-312e81" alt="PostGIS 3.5"></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Manu577228/HydroGrid/main/docs/assets/manu-bharadwaj.png" width="120" alt="Portrait of HydroGrid creator Manu Bharadwaj">
+  <img src="https://raw.githubusercontent.com/Manu577228/FloodVeya/main/docs/assets/manu-bharadwaj.png" width="120" alt="Portrait of FloodVeya creator Manu Bharadwaj">
 </p>
 
-<p align="center"><b>Created and built by <a href="https://github.com/Manu577228">Manu Bharadwaj</a></b><br><i>Solo developer · Built with Codex · HydroGrid 3.0</i></p>
+<p align="center"><b>Created and built by <a href="https://github.com/Manu577228">Manu Bharadwaj</a></b><br><i>Solo developer · Built with Codex · FloodVeya 3.0</i></p>
+
+> **Rebrand notice (16 December 2026):** FloodVeya is the continued project under its new name. Recorded demo footage, historical screenshots and past submission evidence may show the former name; they document the earlier revision and are not new branding.
 
 > [!CAUTION]
-> **HydroGrid is a synthetic practice platform, not an emergency service.** For real emergencies in India, call [112](https://112.gov.in/).
+> **FloodVeya is a synthetic practice platform, not an emergency service.** For real emergencies in India, call [112](https://112.gov.in/).
 
 ## <img src="docs/assets/readme-icons/solid/compass.svg" width="24" height="24" align="absmiddle" alt=""> Judges: choose your track
 
 | | <img src="docs/assets/readme-icons/solid/code.svg" width="16" height="16" align="absmiddle" alt=""> Build with Codex | <img src="docs/assets/readme-icons/solid/network.svg" width="16" height="16" align="absmiddle" alt=""> Cognizant Open Agentic Web |
 | --- | --- | --- |
-| **Submission** | HydroGrid 3.0 platform | HydroGrid Open Agentic Desk |
-| **Try it** | [Live app](https://hydrogrid-response.vercel.app/) | [Agentic Desk](https://hydrogrid-agentic-desk.vercel.app/) |
+| **Submission** | FloodVeya 3.0 platform | FloodVeya Open Agentic Desk |
+| **Try it** | [Live app](https://floodveya-response.vercel.app/) | [Agentic Desk](https://floodveya-agentic-desk.vercel.app/) |
 | **Start reading** | [Competition evidence](#built-with-codex--competition-evidence) | [Challenge section](#open-agentic-web--cognizant-open-agentic-web-challenge) |
 | **Proof** | [Codex Evidence Pack](docs/evidence/CODEX_EVIDENCE_PACK.md) · [Judge walkthrough](docs/demo.md) | [Browser evidence](docs/evidence/cognizant/README.md) · [Official directory entry](https://github.com/cognizant-ai-labs/agentic-web/blob/70125e870b88f244fcd95345fd9346ef393c3be9/docs/agentic_websites.md#L135) |
 
 > [!IMPORTANT]
 > - Live AI testing in the Agentic Desk needs **your own compatible provider key**.
-> - Public evidence buttons and the [ARIA voice guide](https://hydrogrid-voice-guide.vercel.app/) need no visitor API key.
+> - Public evidence buttons and the [ARIA voice guide](https://floodveya-voice-guide.vercel.app/) need no visitor API key.
 > - All exercise outcomes are synthetic.
 
 ## <img src="docs/assets/readme-icons/solid/books.svg" width="24" height="24" align="absmiddle" alt=""> Table of contents
 
 | Part | Sections |
 | --- | --- |
-| **I · Start Here** | [01 · Judge Quick Start](#judge-quick-start--five-minute-review) <br> [02 · Project at a Glance](#start-here--project-at-a-glance) <br> [03 · Experience in 90 Seconds](#experience-hydrogrid-in-90-seconds) |
+| **I · Start Here** | [01 · Judge Quick Start](#judge-quick-start--five-minute-review) <br> [02 · Project at a Glance](#start-here--project-at-a-glance) <br> [03 · Experience in 90 Seconds](#experience-floodveya-in-90-seconds) |
 | **II · Hackathon Tracks** | [04 · Competition Evidence](#built-with-codex--competition-evidence) <br> [05 · Development Lifecycle](#complete-software-development-lifecycle--built-with-codex) <br> [06 · Open Agentic Web](#open-agentic-web--cognizant-open-agentic-web-challenge) |
-| **III · The Product** | [07 · Why It Matters](#why-this-problem-matters) <br> [08 · Product Showcase](#product-showcase) <br> [09 · Role Guide](#step-by-step-role-guide) <br> [10 · Response Loop](#disaster-response-intelligence-loop) <br> [11 · Meet ARIA](#meet-aria--hydrogrid-intelligence-ambassador) |
-| **IV · Engineering** | [12 · System Architecture](#system-architecture) <br> [13 · Algorithms](#algorithmic-engineering-and-decision-intelligence) <br> [14 · The 3.0 Upgrade](#hydrogrid-30--engineering-upgrade) <br> [15 · Kafka and Redis](#optional-kafka-and-redis-infrastructure) <br> [16 · Technology Stack](#technology-stack--what-powers-hydrogrid-30) |
+| **III · The Product** | [07 · Why It Matters](#why-this-problem-matters) <br> [08 · Product Showcase](#product-showcase) <br> [09 · Role Guide](#step-by-step-role-guide) <br> [10 · Response Loop](#disaster-response-intelligence-loop) <br> [11 · Meet ARIA](#meet-aria--floodveya-intelligence-ambassador) |
+| **IV · Engineering** | [12 · System Architecture](#system-architecture) <br> [13 · Algorithms](#algorithmic-engineering-and-decision-intelligence) <br> [14 · The 3.0 Upgrade](#floodveya-30--engineering-upgrade) <br> [15 · Kafka and Redis](#optional-kafka-and-redis-infrastructure) <br> [16 · Technology Stack](#technology-stack--what-powers-floodveya-30) |
 | **V · Evidence** | [17 · Scientific Benchmark](#scientific-benchmark) <br> [18 · Streaming Benchmark](#observed-streaming-benchmark-2026-12-04) <br> [19 · Security and Tests](#security-privacy-and-test-evidence) |
 | **VI · Run It** | [20 · Complete Setup](#complete-setup--from-zero-to-a-working-application) <br> [21 · Run the Demo](#run-the-demo) |
 | **VII · Reference** | [22 · Repository Map](#repository-map) <br> [23 · Limitations](#limitations-and-responsible-use) <br> [24 · Credits](#copyright-and-credits) |
@@ -59,13 +61,13 @@
 
 ## Judge quick start — five-minute review
 
-**HydroGrid is a synthetic disaster-response practice platform, not an emergency service.** For actual emergencies in India, call [112](https://112.gov.in/).
+**FloodVeya is a synthetic disaster-response practice platform, not an emergency service.** For actual emergencies in India, call [112](https://112.gov.in/).
 
 | Review priority | Open directly |
 | --- | --- |
-| Try the product | [Live exercise](https://hydrogrid-response.vercel.app/) · [90-second walkthrough](#experience-hydrogrid-in-90-seconds) |
+| Try the product | [Live exercise](https://floodveya-response.vercel.app/) · [90-second walkthrough](#experience-floodveya-in-90-seconds) |
 | Watch the demo | [Full product video](https://drive.google.com/file/d/1FmsFFsrT8vD9kF-BMhG-OohGTDQN_t1L/view?usp=drive_link) · [Judge guide](docs/demo.md) |
-| Test the agent | [Agentic AI Desk](https://hydrogrid-agentic-desk.vercel.app/) · [Access instructions](#public-navigation-and-judge-access--11-december-2026-ist) (visitor's own Groq API key required) |
+| Test the agent | [Agentic AI Desk](https://floodveya-agentic-desk.vercel.app/) · [Access instructions](#public-navigation-and-judge-access--11-december-2026-ist) (visitor's own Groq API key required) |
 | Review technical depth | [12 animated algorithms](#algorithmic-engineering-and-decision-intelligence) · [Architecture](#system-architecture) |
 | Check measured results | [Scientific benchmark](#scientific-benchmark) · [Security and tests](#security-privacy-and-test-evidence) |
 | Review competition evidence | [Codex Evidence Pack](docs/evidence/CODEX_EVIDENCE_PACK.md) · [Cognizant Agentic Web](#open-agentic-web--cognizant-open-agentic-web-challenge) |
@@ -87,7 +89,7 @@
 ### Quick navigation
 
 - [Product demonstrations](#product-showcase)
-- [Try the exercise](#experience-hydrogrid-in-90-seconds)
+- [Try the exercise](#experience-floodveya-in-90-seconds)
 - [Step-by-step role guide](#step-by-step-role-guide)
 - [Algorithms and worked examples](#algorithmic-engineering-and-decision-intelligence)
 - [System architecture](#system-architecture)
@@ -105,12 +107,12 @@
 - **Load:** 76,209 local HTTP requests with zero failures in the recorded load study.
 - **Streaming:** 200/200 synthetic event receipts, 81.71 events/s observed burst drain throughput, 1.73 s p95 receipt latency.
 - **Optimization:** 4.70× observed throughput and 83.1% lower p95 receipt latency versus the original relay in separate CI runs.
-- **Verification:** [Main CI](https://github.com/Manu577228/HydroGrid/actions/runs/47293114852) passed. These are revision-specific local and CI measurements, not production guarantees.
-- **Production manual check — 14 December 2026 (IST):** The developer reports that the [live HydroGrid application](https://hydrogrid-response.vercel.app/) and its production functionality worked correctly during manual testing. This is a developer-reported functional check, not independent certification or a production capacity guarantee.
+- **Verification:** [Main CI](https://github.com/Manu577228/FloodVeya/actions/runs/47293114852) passed. These are revision-specific local and CI measurements, not production guarantees.
+- **Production manual check — 14 December 2026 (IST):** The developer reports that the [live FloodVeya application](https://floodveya-response.vercel.app/) and its production functionality worked correctly during manual testing. This is a developer-reported functional check, not independent certification or a production capacity guarantee.
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1FmsFFsrT8vD9kF-BMhG-OohGTDQN_t1L/view?usp=drive_link">
-    <img src="docs/assets/readme-v3/product-full-demo.svg" width="100%" alt="HydroGrid 3.0 — Product Full Demo. Click to watch the complete video on Google Drive.">
+    <img src="docs/assets/readme-v3/product-full-demo.svg" width="100%" alt="FloodVeya 3.0 — Product Full Demo. Click to watch the complete video on Google Drive.">
   </a>
 </p>
 
@@ -120,13 +122,13 @@
 
 **Every SOS Counts.** Practice the path from a citizen’s offline SOS to triage, dispatch, responder updates, and shelter admission. Then replay the same flood scenario under multiple dispatch policies and inspect the trade-offs.
 
-[![HydroGrid checks on main](https://github.com/Manu577228/HydroGrid/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Manu577228/HydroGrid/actions/workflows/ci.yml?query=branch%3Amain)
+[![FloodVeya checks on main](https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml?query=branch%3Amain)
 
-[Live Vercel app](https://hydrogrid-response.vercel.app/) · [Render fallback](https://hydrogrid-demo-7v9f.onrender.com/) · [Backend health](https://hydrogrid-demo-7v9f.onrender.com/api/health) · [Judge walkthrough](docs/demo.md)
+[Live Vercel app](https://floodveya-response.vercel.app/) · [Render fallback](https://hydrogrid-demo-7v9f.onrender.com/) · [Backend health](https://hydrogrid-demo-7v9f.onrender.com/api/health) · [Judge walkthrough](docs/demo.md)
 
-[Codex Evidence Pack](docs/evidence/CODEX_EVIDENCE_PACK.md) · [Architecture](docs/architecture/README.md) · [Latest CI](https://github.com/Manu577228/HydroGrid/actions/workflows/ci.yml?query=branch%3Amain) · [Benchmark results](docs/benchmarks.md) · [Documentation index](docs/README.md)
+[Codex Evidence Pack](docs/evidence/CODEX_EVIDENCE_PACK.md) · [Architecture](docs/architecture/README.md) · [Latest CI](https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml?query=branch%3Amain) · [Benchmark results](docs/benchmarks.md) · [Documentation index](docs/README.md)
 
-- HydroGrid is an accountable disaster-response prototype for citizens, coordinators, responders, and shelter operators.
+- FloodVeya is an accountable disaster-response prototype for citizens, coordinators, responders, and shelter operators.
 - A practice report survives interrupted connectivity.
 - A coordinator can inspect its priority, compare equipped units and open routes, then approve a dispatch.
 - Responders and shelter operators record separate milestones, which the dashboard and audit history reflect after commit.
@@ -138,11 +140,13 @@
 
 <p align="center"><img src="docs/assets/readme-v4/s03.svg" width="100%" alt="Section 3 — Experience in 90 Seconds"></p>
 
-## Experience HydroGrid in 90 Seconds
+<a id="experience-hydrogrid-in-90-seconds"></a>
+
+## Experience FloodVeya in 90 Seconds
 
 | Time after load | Try this | Look for |
 | --- | --- | --- |
-| 0:00–0:20 | Open the [live demo](https://hydrogrid-response.vercel.app/) and choose **Start interactive demo**. Open **Citizen SOS**, select a map location or landmark, and send a fictional report. | The isolated practice workspace opens without registration. The SOS gets a delivery receipt. |
+| 0:00–0:20 | Open the [live demo](https://floodveya-response.vercel.app/) and choose **Start interactive demo**. Open **Citizen SOS**, select a map location or landmark, and send a fictional report. | The isolated practice workspace opens without registration. The SOS gets a delivery receipt. |
 | 0:20–0:55 | Open **Command center**, select the new report, and inspect its priority, unit recommendation, and route. Choose a compatible report or seeded incident if a recommendation is unavailable. Review and confirm dispatch, then open **Responder console**. | Coordinator approval creates an assignment. The responder can mark departure, arrival, and completion. |
 | 0:55–1:30 | Open **Shelters** to see capacity, **Analytics & audit** to see committed events, and **Simulation lab** to compare the included dispatch policies. | Reservations and admissions have separate counts. The compared policies replay the same scenario inputs. |
 
@@ -169,10 +173,10 @@
 | Lifecycle Coverage and Depth · 30 | [Eight stages and their artifacts](docs/evidence/CODEX_EVIDENCE_PACK.md) |
 | Codex Capability Use and Fit · 25 | [Recorded usage and oversight](docs/evidence/CAPABILITY_MATRIX.md) · [Persistent AGENTS.md](AGENTS.md) |
 | Model and Reasoning Discipline · 20 | [Verified settings and limitations](docs/evidence/MODEL_DECISION_LOG.md) |
-| Working Result and Engineering Craft · 15 | [Test report](docs/testing.md) · [Release PR](https://github.com/Manu577228/HydroGrid/pull/1) · [Regression PR](https://github.com/Manu577228/HydroGrid/pull/2) · [Workflow](.github/workflows/ci.yml) |
+| Working Result and Engineering Craft · 15 | [Test report](docs/testing.md) · [Release PR](https://github.com/Manu577228/FloodVeya/pull/1) · [Regression PR](https://github.com/Manu577228/FloodVeya/pull/2) · [Workflow](.github/workflows/ci.yml) |
 | Problem Worth Solving and Originality · 10 | [Judge walkthrough](docs/demo.md) · [Paired dispatch study](docs/benchmarks.md) |
 
-[Full traceability matrix](docs/evidence/TRACEABILITY_MATRIX.md) · [Submission branch history](https://github.com/Manu577228/HydroGrid/commits/submission-final-audit/) · [Submission checklist](docs/submission-checklist.md)
+[Full traceability matrix](docs/evidence/TRACEABILITY_MATRIX.md) · [Submission branch history](https://github.com/Manu577228/FloodVeya/commits/submission-final-audit/) · [Submission checklist](docs/submission-checklist.md)
 
 <p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
@@ -226,22 +230,22 @@ flowchart LR
 
 ## Open Agentic Web — Cognizant Open Agentic Web Challenge
 
-- **Official directory listing — 14 December 2026 (IST):** HydroGrid Open Agentic Desk is listed in the [Cognizant AI Labs Open Agentic Web directory](https://github.com/cognizant-ai-labs/agentic-web/blob/70125e870b88f244fcd95345fd9346ef393c3be9/docs/agentic_websites.md#L135) following the maintainer-approved and merged [PR #214](https://github.com/cognizant-ai-labs/agentic-web/pull/214).
+- **Official directory listing — 14 December 2026 (IST):** FloodVeya Open Agentic Desk is listed in the [Cognizant AI Labs Open Agentic Web directory](https://github.com/cognizant-ai-labs/agentic-web/blob/70125e870b88f244fcd95345fd9346ef393c3be9/docs/agentic_websites.md#L135) following the maintainer-approved and merged [PR #214](https://github.com/cognizant-ai-labs/agentic-web/pull/214).
 - This records public directory inclusion, not a competition award or certification.
 
-- **HydroGrid Open Agentic Desk** is a dedicated, deployed extension of HydroGrid 3.0 for the [Cognizant Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/).
-- It preserves the original GFG / Build with Codex application and evidence, adding a portable, browser-executed, read-only agent that grounds disaster exercise questions in public HydroGrid data.
+- **FloodVeya Open Agentic Desk** is a dedicated, deployed extension of FloodVeya 3.0 for the [Cognizant Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/).
+- It preserves the original GFG / Build with Codex application and evidence, adding a portable, browser-executed, read-only agent that grounds disaster exercise questions in public FloodVeya data.
 
-**[Launch Agentic Desk](https://hydrogrid-agentic-desk.vercel.app/)** · [Original HydroGrid 3.0](https://hydrogrid-response.vercel.app/) · [Agent manifest](https://hydrogrid-agentic-desk.vercel.app/agent-manifest.json) · [Portable network JSON](https://hydrogrid-agentic-desk.vercel.app/hydrogrid.network.json) · [Source and setup](agentic-web/README.md) · [Official MVP specification](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md)
+**[Launch Agentic Desk](https://floodveya-agentic-desk.vercel.app/)** · [Original FloodVeya 3.0](https://floodveya-response.vercel.app/) · [Agent manifest](https://floodveya-agentic-desk.vercel.app/agent-manifest.json) · [Portable network JSON](https://floodveya-agentic-desk.vercel.app/hydrogrid.network.json) · [Source and setup](agentic-web/README.md) · [Official MVP specification](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md)
 
 ### Public navigation and judge access — 11 December 2026 (IST)
 
 <p align="center"><img src="docs/assets/readme-v3/cognizant/section-01.svg" width="100%" alt="Judge access &amp; navigation — Cognizant edition"></p>
 
-- The original [HydroGrid production website](https://hydrogrid-response.vercel.app/) now includes an **Agentic AI Desk** link in its desktop public navigation and the Intelligence section of its workspace sidebar and mobile navigation drawer.
+- The original [FloodVeya production website](https://floodveya-response.vercel.app/) now includes an **Agentic AI Desk** link in its desktop public navigation and the Intelligence section of its workspace sidebar and mobile navigation drawer.
 - It opens the independent Agentic Desk in a new tab, without changing existing exercise workflows, backend authorization, database configuration or adding frontend dependencies.
 
-1. Open HydroGrid and select **Agentic AI Desk** (on mobile: open the navigation menu, then Intelligence).
+1. Open FloodVeya and select **Agentic AI Desk** (on mobile: open the navigation menu, then Intelligence).
 2. In the Agentic Desk provider settings, configure your own Groq API key and select the supported model (the developer used `openai/gpt-oss-120b`).
 3. Ask the reproducible route question below or query exercise status, road closures and historical dispatch evidence.
 
@@ -258,11 +262,11 @@ flowchart LR
 
 | Release check | Recorded result |
 | --- | --- |
-| Navigation integration | [PR #67](https://github.com/Manu577228/HydroGrid/pull/67), merged at [b07a3d6](https://github.com/Manu577228/HydroGrid/commit/b07a3d66e64663f9fdde78c1ddb7b5e9b36d4d5b) |
+| Navigation integration | [PR #67](https://github.com/Manu577228/FloodVeya/pull/67), merged at [b07a3d6](https://github.com/Manu577228/FloodVeya/commit/b07a3d66e64663f9fdde78c1ddb7b5e9b36d4d5b) |
 | Production domain | Vercel production READY and public alias independently matched to the merge commit after an explicit production deployment |
 | Mobile access | Developer confirmed the navigation works on iPhone |
 | Repeat agent test | Developer supplied a Groq key and reported matching N01 → N08 results: 7.76 minutes in both scenarios, N01 → N02 → N03 → N08, roads R01, R02, R30 |
-| [Post-merge CI #434](https://github.com/Manu577228/HydroGrid/actions/runs/48634519896) | Final outcome not recorded in this navigation update |
+| [Post-merge CI #434](https://github.com/Manu577228/FloodVeya/actions/runs/48634519896) | Final outcome not recorded in this navigation update |
 
 </details>
 
@@ -296,7 +300,7 @@ flowchart TB
     User --> UI
     Runtime <-->|"Visitor-selected inference"| Model["LLM provider · BYOK"]
     Graph -->|"Anonymous GET only"| Proxy["Vercel API rewrites"]
-    Proxy --> API["Existing HydroGrid Spring Boot API"]
+    Proxy --> API["Existing FloodVeya Spring Boot API"]
     API --> Store["PostGIS · exercise graph"]
     Git["GitHub · pinned official runtime"] --> CI["Eight tests and official validator"] --> Browser
     classDef mono fill:#f2f5f9,stroke:#172b45,color:#172b45,stroke-width:2px
@@ -309,7 +313,7 @@ flowchart TB
 - Official Cognizant reference runtime and validator pinned to [upstream revision 349b090](https://github.com/cognizant-ai-labs/agentic-web/commit/349b090563e414c23acffd620d690e30dfa60952), with upstream license notices preserved.
 - Data-only Neuro SAN network, public manifest, generated discovery and bridge artifacts, browser orchestration and visitor-controlled inference.
 - Real model exercised by the developer: `openai/gpt-oss-120b`, on 10 December 2026 (IST); no mock inference in that session.
-- Dedicated HTTPS Vercel deployment from [merge commit 7fc6d40](https://github.com/Manu577228/HydroGrid/commit/7fc6d40c4f4f01bb9054baff403b145179e864c9). Production and original HydroGrid are separate projects.
+- Dedicated HTTPS Vercel deployment from [merge commit 7fc6d40](https://github.com/Manu577228/FloodVeya/commit/7fc6d40c4f4f01bb9054baff403b145179e864c9). Production and original FloodVeya are separate projects.
 
 <p align="center"><img src="docs/assets/readme-v3/cognizant/website-actions.svg" width="100%" alt="Grounded website actions — original table and source links available immediately below"></p>
 
@@ -334,10 +338,10 @@ flowchart TB
 
 <p align="center"><img src="docs/assets/readme-v3/cognizant/section-03.svg" width="100%" alt="Cross-origin evidence review — Cognizant edition"></p>
 
-[Interoperability PR #68](https://github.com/Manu577228/HydroGrid/pull/68) · [Peer network source](agentic-web/peer/exercise_review.network.json) · [Peer manifest](agentic-web/peer/agent-manifest.json) · [Trust-boundary tests](agentic-web/tests/peer.test.mjs)
+[Interoperability PR #68](https://github.com/Manu577228/FloodVeya/pull/68) · [Peer network source](agentic-web/peer/exercise_review.network.json) · [Peer manifest](agentic-web/peer/agent-manifest.json) · [Trust-boundary tests](agentic-web/tests/peer.test.mjs)
 
 - The Cognizant edition adds a consent-gated, declarative **Exercise Evidence Reviewer** hosted on a separate HTTPS origin (GitHub raw), pinned to an immutable commit.
-- HydroGrid retrieves public synthetic evidence locally and can ask this peer to review a short summary for unsupported claims and missing assumptions.
+- FloodVeya retrieves public synthetic evidence locally and can ask this peer to review a short summary for unsupported claims and missing assumptions.
 - The peer runs in the caller's browser using the caller-selected inference provider; it is not an independent organization or an independent source of factual verification.
 
 ![Consent-gated evidence intelligence — cross-origin architecture and trust boundaries](docs/assets/readme-v3/visual-peer-intelligence.svg)
@@ -358,14 +362,14 @@ flowchart TB
 
 </details>
 
-**Judge acceptance prompt:** “Read the public dispatch benchmark and ask the exercise review peer to identify unsupported claims in a short synthetic summary. Show the peer's findings separately from HydroGrid's original results.”
+**Judge acceptance prompt:** “Read the public dispatch benchmark and ask the exercise review peer to identify unsupported claims in a short synthetic summary. Show the peer's findings separately from FloodVeya's original results.”
 
 Approve the named peer if desired, inspect the developer log for invocation and result, and repeat with consent declined. No real emergency or private incident data should be supplied.
 
-- **Verified release:** PR #68 merged at [82786e6](https://github.com/Manu577228/HydroGrid/commit/82786e686e3072a116127a00923aad15167c66b9).
-- Pre-merge [Agentic Web CI](https://github.com/Manu577228/HydroGrid/actions/runs/48974431250) and [HydroGrid CI](https://github.com/Manu577228/HydroGrid/actions/runs/48974431235) passed, including npm test and npm run build (official network validator and partner checker).
-- Post-merge [Agentic Web CI](https://github.com/Manu577228/HydroGrid/actions/runs/48974758751) and [HydroGrid CI](https://github.com/Manu577228/HydroGrid/actions/runs/48974758652) also passed.
-- Vercel production deployment dpl_FQZT43S5jxCEAb878n16Ac9kD8WA was independently checked via the Vercel deployment API: READY, Git SHA 82786e6, public alias hydrogrid-agentic-desk.vercel.app assigned.
+- **Verified release:** PR #68 merged at [82786e6](https://github.com/Manu577228/FloodVeya/commit/82786e686e3072a116127a00923aad15167c66b9).
+- Pre-merge [Agentic Web CI](https://github.com/Manu577228/FloodVeya/actions/runs/48974431250) and [FloodVeya CI](https://github.com/Manu577228/FloodVeya/actions/runs/48974431235) passed, including npm test and npm run build (official network validator and partner checker).
+- Post-merge [Agentic Web CI](https://github.com/Manu577228/FloodVeya/actions/runs/48974758751) and [FloodVeya CI](https://github.com/Manu577228/FloodVeya/actions/runs/48974758652) also passed.
+- Vercel production deployment dpl_FQZT43S5jxCEAb878n16Ac9kD8WA was independently checked via the Vercel deployment API: READY, Git SHA 82786e6, public alias floodveya-agentic-desk.vercel.app assigned.
 - Developer-supplied live browser evidence of approved real-model peer interaction is recorded below; consent denial and independent raw-trace verification remain outstanding.
 - Cross-origin site-action bridges remain restricted to same origin; independent third-party peer interoperability and comprehensive specification conformance are not established.
 - The original GFG / Build with Codex application is unchanged.
@@ -374,7 +378,7 @@ Approve the named peer if desired, inspect the developer log for invocation and 
 
 <p align="center"><img src="docs/assets/readme-v3/cognizant/section-04.svg" width="100%" alt="Live peer acceptance — Cognizant edition"></p>
 
-- Developer-supplied browser transcript and three screenshots show the deployed Agentic Desk using **real LLM (openai/gpt-oss-120b)**, four connected website actions, the HydroGrid concierge and the separately hosted Exercise Evidence Reviewer partner network.
+- Developer-supplied browser transcript and three screenshots show the deployed Agentic Desk using **real LLM (openai/gpt-oss-120b)**, four connected website actions, the FloodVeya concierge and the separately hosted Exercise Evidence Reviewer partner network.
 - The transcript records the runtime consent card for `raw.githubusercontent.com`, explicit approval ("Allowed"), and a separate peer-review findings table.
 - The partner panel shows the pinned network at revision `5156cc37742a64674f47815929648df100a1f522`.
 
@@ -399,7 +403,7 @@ Approve the named peer if desired, inspect the developer log for invocation and 
 - Counts must be compared per policy, not added across policies.
 - This is a peer interpretation error, not evidence of inconsistent benchmark data.
 - The reviewer is advisory and does not independently validate the benchmark or real-world rescue outcomes.
-- On 13 December 2026 (IST), the source-level correction explicitly labeled the shared report population in tool evidence, strengthened the concierge and peer instructions, and updated the immutable peer reference to [b0db13c](https://github.com/Manu577228/HydroGrid/commit/b0db13cb6ab016dc19369425adb2c8458ce32fbf).
+- On 13 December 2026 (IST), the source-level correction explicitly labeled the shared report population in tool evidence, strengthened the concierge and peer instructions, and updated the immutable peer reference to [b0db13c](https://github.com/Manu577228/FloodVeya/commit/b0db13cb6ab016dc19369425adb2c8458ce32fbf).
 - The regression test covers the shared denominator contract and instruction guardrails.
 - This does not establish model compliance or live consent rejection; rerun the documented browser acceptance checks on the updated deployment.
 - [Reusable integration pattern and acceptance checklist](agentic-web/README.md#paired-benchmark-correctness-and-reusable-integration-pattern--13-december-2026).
@@ -415,8 +419,8 @@ Approve the named peer if desired, inspect the developer log for invocation and 
 
 | Verification | Observed result |
 | --- | --- |
-| [Agentic CI](https://github.com/Manu577228/HydroGrid/actions/runs/48399097769) | Eight automated tests, official network build and validator check passed |
-| [Original application post-merge CI](https://github.com/Manu577228/HydroGrid/actions/runs/48400087730) | Backend, release and streaming jobs passed |
+| [Agentic CI](https://github.com/Manu577228/FloodVeya/actions/runs/48399097769) | Eight automated tests, official network build and validator check passed |
+| [Original application post-merge CI](https://github.com/Manu577228/FloodVeya/actions/runs/48400087730) | Backend, release and streaming jobs passed |
 | Production hosting | Vercel READY; deployed Git revision verified |
 | Website, manifest, network and runtime entry | HTTP 200 through Vercel fetch |
 | Public API | Health UP, synthetic true; graph endpoint HTTP 200 |
@@ -467,7 +471,7 @@ Developer captures from 10 December 2026 (IST), showing the deployed Cognizant e
 <p align="center"><img src="docs/assets/readme-v3/cognizant/section-07.svg" width="100%" alt="Competition scope — Cognizant edition"></p>
 
 - This integration was added separately on 10 December 2026 with ChatGPT assistance; it is not represented as historical Codex CLI evidence.
-- The original HydroGrid implementation, demo and GFG evidence remain distinct.
+- The original FloodVeya implementation, demo and GFG evidence remain distinct.
 - Official validator success and the live test support the technical submission, but organizer eligibility, licensing requirements, cross-event originality rules and final judging are not independently certified.
 
 <p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
@@ -487,7 +491,7 @@ Developer captures from 10 December 2026 (IST), showing the deployed Cognizant e
 | --- | --- |
 | Ushahidi | Configurable surveys and mapped submissions for crowd reporting and analysis. [Ushahidi surveys](https://docs.ushahidi.com/platform-user-manual/3.-configuring-your-deployment/3.3-surveys) |
 | Sahana Eden | Humanitarian coordination across assets, requests and inventories, plus shelter check-in and check-out. [Sahana Eden archive](https://sahanafoundation.org/products/eden/) |
-| HydroGrid | One repeatable flood exercise linking offline SOS, scored triage, hazard-aware dispatch, responder and shelter state, and a paired policy replay with an audit trail. [Engineering design](docs/engineering.md) · [Benchmark methodology](docs/benchmarks.md) |
+| FloodVeya | One repeatable flood exercise linking offline SOS, scored triage, hazard-aware dispatch, responder and shelter state, and a paired policy replay with an audit trail. [Engineering design](docs/engineering.md) · [Benchmark methodology](docs/benchmarks.md) |
 
 The project contribution is the integration of those decisions into a small, reproducible exercise. The ranking rules, shortest-path algorithm, spatial queries, and transaction mechanisms are established techniques.
 
@@ -497,7 +501,7 @@ The project contribution is the integration of those decisions into a small, rep
 
 ## Product showcase
 
-Short walkthroughs from HydroGrid’s original practice workspace (2.0 media retained as historical examples).
+Short walkthroughs from FloodVeya’s original practice workspace (2.0 media retained as historical examples).
 
 | Operations dashboard | Command center |
 | --- | --- |
@@ -506,7 +510,7 @@ Short walkthroughs from HydroGrid’s original practice workspace (2.0 media ret
 
 | Offline SOS | Dispatch simulation |
 | --- | --- |
-| ![Practice SOS is saved on the device, appears as queued offline, and is ready for delivery after reconnect.](docs/assets/readme-gifs/sos-offline.gif) | ![Simulation lab shows the scenario seed, playback controls, and a FIFO versus HydroGrid comparison for the exercise run.](docs/assets/readme-gifs/simulation.gif) |
+| ![Practice SOS is saved on the device, appears as queued offline, and is ready for delivery after reconnect.](docs/assets/readme-gifs/sos-offline.gif) | ![Simulation lab shows the scenario seed, playback controls, and a FIFO versus FloodVeya comparison for the exercise run.](docs/assets/readme-gifs/simulation.gif) |
 | IndexedDB preserves the practice report until delivery. | Inspect coverage, elapsed response, utilization, and unserved reports. |
 
 <img src="docs/assets/readme-gifs/sos-mobile.gif" width="300" alt="Mobile practice SOS walkthrough shows selecting hazard and urgency, choosing a landmark, and adding people, depth, and conditions." />
@@ -671,19 +675,21 @@ sequenceDiagram
 
 <p align="center"><img src="docs/assets/readme-v4/s11.svg" width="100%" alt="Section 11 — Meet ARIA"></p>
 
-## Meet ARIA — HydroGrid intelligence ambassador
+<a id="meet-aria--hydrogrid-intelligence-ambassador"></a>
 
-<p align="center"><a href="https://hydrogrid-voice-guide.vercel.app/"><img src="docs/assets/aria-voice-guide.svg" width="100%" alt="ARIA — HydroGrid monochrome technical voice guide"></a></p>
+## Meet ARIA — FloodVeya intelligence ambassador
 
-[**Talk to ARIA — fast Google-preferred voice**](https://hydrogrid-voice-guide.vercel.app/) · [Setup and boundaries](docs/VOICE_GUIDE.md) · [Source](ambassador/index.html)
+<p align="center"><a href="https://floodveya-voice-guide.vercel.app/"><img src="docs/assets/aria-voice-guide.svg" width="100%" alt="ARIA — FloodVeya monochrome technical voice guide"></a></p>
+
+[**Talk to ARIA — fast Google-preferred voice**](https://floodveya-voice-guide.vercel.app/) · [Setup and boundaries](docs/VOICE_GUIDE.md) · [Source](ambassador/index.html)
 
 - Explore 24 curated answers, 124 public documentation passages and seven spoken chapters.
 - Browser speech prefers Google Indian English Female, then Google US English; optional Heart neural speech is slower.
 - No visitor API key or paid TTS integration.
 - ARIA is read-only and cannot dispatch rescue or access private incidents.
-- HydroGrid is a synthetic practice application, not an emergency service.
+- FloodVeya is a synthetic practice application, not an emergency service.
 
-[Original ARIA neural guide](https://hydrogrid-agentic-desk.vercel.app/aria/) · [Agent configuration](docs/aria/agent-config.json) · [Original technical answers](agentic-web/aria/knowledge.mjs)
+[Original ARIA neural guide](https://floodveya-agentic-desk.vercel.app/aria/) · [Agent configuration](docs/aria/agent-config.json) · [Original technical answers](agentic-web/aria/knowledge.mjs)
 
 <p align="right"><a href="#top"><img src="docs/assets/readme-icons/solid/arrow-up.svg" width="16" height="16" align="absmiddle" alt=""> Back to top</a></p>
 
@@ -769,9 +775,9 @@ flowchart TB
 
 ## Algorithmic engineering and decision intelligence
 
-HydroGrid combines graph algorithms, data structures, computational geometry, and constrained resource allocation to make disaster-response decisions explainable and reproducible.
+FloodVeya combines graph algorithms, data structures, computational geometry, and constrained resource allocation to make disaster-response decisions explainable and reproducible.
 
-| Algorithm / data structure | How HydroGrid uses it | Implementation |
+| Algorithm / data structure | How FloodVeya uses it | Implementation |
 | --- | --- | --- |
 | State-augmented Dijkstra | Finds shortest-distance routes on a directed Bengaluru street graph while tracking active turn-restriction prefixes. | [geography.ts — findStreetRoute](frontend/src/geography.ts) |
 | Trie (prefix tree) | Represents prohibited road-edge sequences, including multi-edge turn restrictions. | [geography.ts — graphFor](frontend/src/geography.ts) |
@@ -814,7 +820,7 @@ The worked examples use small illustrative graphs and seeded exercise data. Each
 | D · 500 m | None | Queue E at 800 m via edge 4 and F at 900 m via edge 5. Both edges are legal for this arrival at D. |
 | E · 800 m | None | Stop and follow the predecessors back through D, C and A. Return A → C → D → E and 800 m. |
 
-- HydroGrid uses the junction and active prefix IDs together to look up the best distance.
+- FloodVeya uses the junction and active prefix IDs together to look up the best distance.
 - Keeping the 500 m arrival at D lets the router find the legal route.
 - The browser uses this search on the bounded, OpenStreetMap-derived Bengaluru snapshot. [`findStreetRoute`](frontend/src/geography.ts)
 
@@ -873,7 +879,7 @@ The depot is S and the incident is T. Each road costs `distanceKm × 60 / speedK
 
 - Reverse the predecessor chain to get **S → B → T in 7 minutes**.
 - Before the closure, S → A → T took 4 minutes.
-- If the queue empties before reaching T, HydroGrid returns an unreachable result with an empty path. [`RoadNetwork.route`](backend/src/main/java/com/hydrogrid/engine/RoadNetwork.java)
+- If the queue empties before reaching T, FloodVeya returns an unreachable result with an empty path. [`RoadNetwork.route`](backend/src/main/java/com/hydrogrid/engine/RoadNetwork.java)
 
 #### 5. Greedy constrained resource allocation — choosing a rescue unit
 
@@ -906,7 +912,7 @@ flowchart TB
 
 </details>
 
-**How HydroGrid uses it**
+**How FloodVeya uses it**
 
 - **Used for:** ranking eligible rescue units for an incident after equipment, availability, route reachability, and seat capacity constraints are satisfied.
 - **How it works:** the scoring function adds route travel minutes, `0.35 × spareCapacity`, and penalties for reserving specialist boat/medical capability unnecessarily.
@@ -969,7 +975,7 @@ flowchart TB
 
 1. Start with **N06 (12.9806° N, 77.6092° E)** and **N07 (12.9788° N, 77.6194° E)**. Convert the latitude and longitude differences to radians. `Δφ ≈ −0.0000314159 rad` and `Δλ ≈ 0.000178024 rad`.
 2. With `φ₁` and `φ₂` in radians, compute `a = sin²(Δφ/2) + cos(φ₁) cos(φ₂) sin²(Δλ/2) ≈ 7.77014 × 10⁻⁹`. The central angle is `θ = 2 asin(√a) ≈ 0.000176297 rad`.
-3. Multiply by Earth’s modeled radius. `6,371 km × θ ≈ 1.123187 km` along the sphere. HydroGrid combines the factor of two and radius in `12_742 × asin(√a)`.
+3. Multiply by Earth’s modeled radius. `6,371 km × θ ≈ 1.123187 km` along the sphere. FloodVeya combines the factor of two and radius in `12_742 × asin(√a)`.
 4. For exercise road **R05**, apply the bend allowance to the unrounded distance and round to three decimals. `round(1.123186628… × 1.12, 3) = 1.258 km`. [`RoadNetwork.greatCircleKm` and `addRoad`](backend/src/main/java/com/hydrogrid/engine/RoadNetwork.java)
 
 #### 10. Dynamic priority scheduling — triage changes over time
@@ -1000,9 +1006,9 @@ flowchart LR
 
 </details>
 
-**How HydroGrid uses it**
+**How FloodVeya uses it**
 
-- **Used for:** calculating explainable urgency and ordering pending rescue incidents in the HydroGrid simulation replay.
+- **Used for:** calculating explainable urgency and ordering pending rescue incidents in the FloodVeya simulation replay.
 - **How it works:** inferred/reported severity establishes a band; contributions include up to 20 points for people, 25 medical, 15 vulnerable, up to 8 water depth, and up to 30 waiting minutes. Band base is 0/100/200/300.
 - **Result:** pending incidents sort by descending score every replay minute when dispatch is possible, with deterministic FIFO-style tie-breaking.
 - **Comparison:** baseline FIFO uses report availability/creation order rather than dynamic score.
@@ -1035,7 +1041,7 @@ flowchart LR
 
 </details>
 
-**How HydroGrid uses it**
+**How FloodVeya uses it**
 
 - **Used for:** replaying incident arrivals, offline delivery delays, matching, travel, service and unit re-availability over a fixed 120-minute scenario.
 - **How it works:** loop from minute `0` through `119`; add newly delivered incidents, identify available units, optionally reorder pending reports, dispatch eligible pairs, and update the unit's next free minute.
@@ -1046,7 +1052,7 @@ flowchart LR
 
 > *ಬೀಜಾಧಾರಿತ ಯಾದೃಚ್ಛಿಕ ಉತ್ಪಾದನೆ — ಪುನರುತ್ಪಾದಿಸಬಹುದಾದ ಸನ್ನಿವೇಶಗಳು · बीज-आधारित छद्म-यादृच्छिक उत्पादन — पुनरुत्पादनीय परिदृश्य · విత్తన-ఆధారిత యాదృచ్ఛిక ఉత్పత్తి — పునరుత్పాదక దృశ్యాలు · விதை-அடிப்படை போலி-சீரற்ற உருவாக்கம் — மீளுருவாக்கக் காட்சிகள் · സീഡ് അധിഷ്ഠിത വ്യാജ-യാദൃച്ഛിക ഉത്പാദനം — പുനരുത്പാദിപ്പിക്കാവുന്ന സാഹചര്യങ്ങൾ*
 
-![Seed 42 generates three incidents and two starting units. FIFO and HydroGrid each replay the same scenario.](docs/assets/readme-gifs-mono/seed-replay.gif)
+![Seed 42 generates three incidents and two starting units. FIFO and FloodVeya each replay the same scenario.](docs/assets/readme-gifs-mono/seed-replay.gif)
 
 <details>
 <summary>Static seeded generation diagram</summary>
@@ -1060,7 +1066,7 @@ flowchart TB
     A --> I["Fixed scenario inputs"]
     B --> I
     I --> F["FIFO policy replay"]
-    I --> H["HydroGrid policy replay"]
+    I --> H["FloodVeya policy replay"]
     F --> C["Compare like-for-like metrics"]
     H --> C
     classDef seed fill:#f5f5f5,stroke:#111111,color:#111111,stroke-width:3px
@@ -1074,11 +1080,11 @@ flowchart TB
 
 </details>
 
-**How HydroGrid uses it**
+**How FloodVeya uses it**
 
 - **Used for:** generating identical synthetic incident and unit inputs every time a simulation is run with the same seed and scenario settings.
 - **How it works:** Java `SplittableRandom(seed)` supplies split streams for incident and fleet generation; the policy replays consume the same generated incident list, unit list and precomputed route table.
-- **Result:** repeatable FIFO-versus-HydroGrid experiments whose differences come from scheduling/matching policies, not different random scenarios.
+- **Result:** repeatable FIFO-versus-FloodVeya experiments whose differences come from scheduling/matching policies, not different random scenarios.
 - **Boundary:** a seed ensures reproducibility, not real-world predictive validity.
 - **Code:** [`DispatchSimulation.run` / `incidents` / `units`](backend/src/main/java/com/hydrogrid/engine/DispatchSimulation.java).
 
@@ -1093,7 +1099,7 @@ flowchart TB
 
 - **Resource-fit ranking:** Estimated travel minutes + 0.35 × spare capacity + specialist-equipment penalties. Equipment, capacity and route feasibility are checked before ranking; the coordinator retains final dispatch authority.
 - **Priority-aware dispatch:** Severity bands and bounded urgency contributions produce inspectable scores, with deterministic tie-breaking.
-- **Paired policy evaluation:** The same seeded scenario is replayed under FIFO and HydroGrid policies, supporting up to 250 incidents and 40 units over a 120-minute horizon. Metrics include critical coverage, response time, utilization and served/unserved incidents.
+- **Paired policy evaluation:** The same seeded scenario is replayed under FIFO and FloodVeya policies, supporting up to 250 incidents and 40 units over a 120-minute horizon. Metrics include critical coverage, response time, utilization and served/unserved incidents.
 - **Engineering boundaries:** Greedy allocation does not guarantee a globally optimal fleet assignment. Exercise closures and rescue outcomes are synthetic; the separate sourced street graph does not establish real-world road safety or rescue effectiveness.
 
 [Engineering details](docs/engineering.md) · [Backend architecture](docs/architecture/backend.md) · [Benchmark methodology and results](docs/benchmarks.md)
@@ -1102,7 +1108,9 @@ flowchart TB
 
 <p align="center"><img src="docs/assets/readme-v4/s14.svg" width="100%" alt="Section 14 — The 3.0 Upgrade"></p>
 
-## HydroGrid 3.0 — engineering upgrade
+<a id="hydrogrid-30--engineering-upgrade"></a>
+
+## FloodVeya 3.0 — engineering upgrade
 
 The 3.0 release candidate extends the existing exercise without changing its human-confirmed dispatch workflow or production hosting topology.
 
@@ -1237,7 +1245,9 @@ docker compose -f compose.yaml -f compose.streaming.yaml up -d --build --wait
 
 <p align="center"><img src="docs/assets/readme-v4/s16.svg" width="100%" alt="Section 16 — Technology Stack"></p>
 
-## Technology stack — what powers HydroGrid 3.0
+<a id="technology-stack--what-powers-hydrogrid-30"></a>
+
+## Technology stack — what powers FloodVeya 3.0
 
 The stack below distinguishes application dependencies, infrastructure, external data and engineering tools. Kafka and Redis are optional extensions, not requirements for the ordinary exercise.
 
@@ -1284,7 +1294,7 @@ The stack below distinguishes application dependencies, infrastructure, external
 flowchart LR
     A["Seed + workload configuration"] --> B["Generate one scenario"]
     B --> F["FIFO queue and nearest eligible unit"]
-    B --> H["HydroGrid triage and unit-fit ranking"]
+    B --> H["FloodVeya triage and unit-fit ranking"]
     F --> C["Compare matched replays with a 120-minute horizon"]
     H --> C
     C --> D["Critical coverage · served totals · latency · utilization"]
@@ -1306,14 +1316,14 @@ flowchart LR
 
 Three workloads and three seeds gave **nine paired runs**, each with a 120-minute simulation horizon. The policies share the same incident stream, offline delays, hazards, units, and eligibility constraints.
 
-| Pooled result across nine runs | FIFO | HydroGrid |
+| Pooled result across nine runs | FIFO | FloodVeya |
 | --- | ---: | ---: |
 | Critical reports reached by horizon | 92 / 141 | 135 / 141 |
 | Reports reached / unserved | 670 / 260 | 659 / 271 |
 | Median simulated response for reached reports | 24 min | 18 min |
 | p95 simulated response for reached reports | 80 min | 86 min |
 
-- HydroGrid reached 43 more critical reports and 11 fewer reports overall.
+- FloodVeya reached 43 more critical reports and 11 fewer reports overall.
 - The mean and median fell, while the p95 increased.
 - These are synthetic replay outcomes measured among reports reached by the cutoff. [All per-seed results, chart, and reproduction](docs/benchmarks.md) · [Machine-readable study](docs/data/dispatch-study.json)
 
@@ -1322,7 +1332,7 @@ Three workloads and three seeds gave **nine paired runs**, each with a 120-minut
 | Policy | Critical served | Total served | Unserved |
 | --- | ---: | ---: | ---: |
 | FIFO | 92/141 | 670/930 | 260 |
-| HydroGrid 2.0 | 135/141 | 659/930 | 271 |
+| FloodVeya 2.0 | 135/141 | 659/930 | 271 |
 | Initial 3.0 multi-unit | 138/141 | 648/930 | 282 |
 | Experimental 3.0 beam advisory | 138/141 | 654/930 | 276 |
 
@@ -1335,7 +1345,7 @@ Three workloads and three seeds gave **nine paired runs**, each with a 120-minut
 
 ## Observed streaming benchmark (2026-12-04)
 
-- [CI run 47291219432](https://github.com/Manu577228/HydroGrid/actions/runs/47291219432), revision `a13c6f8506f23d09b3f23409a213bc0df3d0c078`: all three jobs passed.
+- [CI run 47291219432](https://github.com/Manu577228/FloodVeya/actions/runs/47291219432), revision `a13c6f8506f23d09b3f23409a213bc0df3d0c078`: all three jobs passed.
 - The 200-event synthetic burst delivered 200 receipts in 11.52 seconds (17.37 events/s observed drain throughput); mean receipt latency 5.57 s, p95 10.27 s.
 - Sequential health probes (200 per mode) measured mean/p95 3.073/3.678 ms disabled and 3.671/4.311 ms enabled.
 - This is a single CI runner observation, not a production capacity or dispatch latency claim.
@@ -1344,7 +1354,7 @@ Three workloads and three seeds gave **nine paired runs**, each with a 120-minut
 
 ### Optimized streaming benchmark (2026-12-04)
 
-[Verified CI run 47291816563](https://github.com/Manu577228/HydroGrid/actions/runs/47291816563), revision `c5f9b2b3df0a074e3ff9e1c6b20d3ac3073a5210`: all three jobs passed.
+[Verified CI run 47291816563](https://github.com/Manu577228/FloodVeya/actions/runs/47291816563), revision `c5f9b2b3df0a074e3ff9e1c6b20d3ac3073a5210`: all three jobs passed.
 
 | Synthetic burst metric | Baseline | Tuned relay |
 |---|---:|---:|
@@ -1373,27 +1383,27 @@ Three workloads and three seeds gave **nine paired runs**, each with a 120-minut
 - The historical 2.0 split release passed **25 backend tests**, **17 local browser/API checks**, and **15 hosted Vercel Playwright checks**.
 - The final sanity rerun passed **14 public Playwright checks** after an initial SOS delivery timeout and three successful focused retries.
 - Two private write workflows passed against isolated fixtures.
-- The Vercel frontend also passed **120** automated accessibility and layout scans. [Verification details](docs/testing.md) · [GitHub Actions on the deployment branch](https://github.com/Manu577228/HydroGrid/actions/workflows/ci.yml?query=branch%3Asubmission-final-audit)
+- The Vercel frontend also passed **120** automated accessibility and layout scans. [Verification details](docs/testing.md) · [GitHub Actions on the deployment branch](https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml?query=branch%3Asubmission-final-audit)
 
-- The integrated 3.0 code at `4f5e1d6` passed [CI #332](https://github.com/Manu577228/HydroGrid/actions/runs/47225483839): **54 backend tests and 28 browser/API checks**.
-- The [final audit](https://github.com/Manu577228/HydroGrid/actions/runs/47225519517) recorded **160 accessibility scans with zero detected issues**, zero frontend runtime and Playwright dependency advisories, and three Java packages with remaining advisory matches.
+- The integrated 3.0 code at `4f5e1d6` passed [CI #332](https://github.com/Manu577228/FloodVeya/actions/runs/47225483839): **54 backend tests and 28 browser/API checks**.
+- The [final audit](https://github.com/Manu577228/FloodVeya/actions/runs/47225519517) recorded **160 accessibility scans with zero detected issues**, zero frontend runtime and Playwright dependency advisories, and three Java packages with remaining advisory matches.
 - The full frontend dependency tree retains six findings, including one critical.
 - Scanner completion does not establish vulnerability-free software or full WCAG compliance.
-- HydroGrid 3.0 is live at the [production application](https://hydrogrid-response.vercel.app/), with working operation confirmed by the developer on 10 December 2026 and again during manual production testing on 14 December 2026 (IST).
+- FloodVeya 3.0 is live at the [production application](https://floodveya-response.vercel.app/), with working operation confirmed by the developer on 10 December 2026 and again during manual production testing on 14 December 2026 (IST).
 - The exact hosted commit has not been independently matched to the CI revision above.
 
 ### Security assessment — methodology and coverage (10 December 2026)
 
-- A read-only, AI-assisted manual source-code review was performed using **OpenAI ChatGPT (GPT-6.2)** and the authenticated **GitHub connector** to retrieve the repository inventory and selected security-sensitive files at [revision `21e0355`](https://github.com/Manu577228/HydroGrid/tree/21e03555718ef52a371824644d64e3e968e141fb).
+- A read-only, AI-assisted manual source-code review was performed using **OpenAI ChatGPT (GPT-6.2)** and the authenticated **GitHub connector** to retrieve the repository inventory and selected security-sensitive files at [revision `21e0355`](https://github.com/Manu577228/FloodVeya/tree/21e03555718ef52a371824644d64e3e968e141fb).
 - The review covered authentication, JWT handling, authorization entry points, WebSocket isolation, browser token storage, deployment defaults and CI/CD configuration.
 - It was a reporting-only assessment, not a penetration test or automated SAST scan.
 
 | Tool / method | Purpose | Evidence / status |
 | --- | --- | --- |
 | ChatGPT + GitHub connector | Manual static review of selected source and configuration files | Performed on 10 December 2026 |
-| `npm audit` | Frontend and end-to-end dependency advisories | Historical [release audit](https://github.com/Manu577228/HydroGrid/actions/runs/47225519517) |
+| `npm audit` | Frontend and end-to-end dependency advisories | Historical [release audit](https://github.com/Manu577228/FloodVeya/actions/runs/47225519517) |
 | Maven `dependency:list` + [OSV API](https://osv.dev/) | Resolved Java runtime dependency advisory matching | Historical [release audit workflow](.github/workflows/release-audit.yml) |
-| Maven verification + Playwright | Backend and browser/API regression checks | Historical [CI evidence](https://github.com/Manu577228/HydroGrid/actions/runs/47225483839) |
+| Maven verification + Playwright | Backend and browser/API regression checks | Historical [CI evidence](https://github.com/Manu577228/FloodVeya/actions/runs/47225483839) |
 | [CodeQL](https://github.com/github/codeql), [Semgrep CE](https://github.com/semgrep/semgrep) | Automated static security analysis | Recommended; not executed in this review |
 | [Trivy](https://github.com/aquasecurity/trivy), [Gitleaks](https://github.com/gitleaks/gitleaks), [OSV-Scanner](https://github.com/google/osv-scanner) | Dependencies, configuration and secret scanning | Recommended; not executed in this review |
 | [OWASP ZAP](https://www.zaproxy.org/) | Dynamic web application security testing | Recommended for authorized isolated environments; not executed |
@@ -1418,7 +1428,7 @@ Three workloads and three seeds gave **nine paired runs**, each with a 120-minut
 
 <p align="center"><img src="docs/assets/readme-v3/note-setup.svg" width="100%" alt="Note: Docker is the easiest path; the hosted demo needs no installation."></p>
 
-**Start here if you have never run HydroGrid before.** Choose one installation path. Docker is recommended because it builds the frontend, Java API and spatial database together. The public demo requires no installation.
+**Start here if you have never run FloodVeya before.** Choose one installation path. Docker is recommended because it builds the frontend, Java API and spatial database together. The public demo requires no installation.
 
 <details>
 <summary><img src="docs/assets/readme-icons/solid/map.svg" width="16" height="16" align="absmiddle" alt=""> <b>View diagram</b></summary>
@@ -1426,7 +1436,7 @@ Three workloads and three seeds gave **nine paired runs**, each with a 120-minut
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"darkMode":false,"background":"#ffffff","mainBkg":"#ffffff","primaryColor":"#ffffff","primaryTextColor":"#111111","primaryBorderColor":"#111111","secondaryColor":"#eeeeee","tertiaryColor":"#f5f5f5","lineColor":"#e05252","textColor":"#111111","fontFamily":"Arial, Helvetica, sans-serif","fontSize":"16px","clusterBkg":"#f5f5f5","clusterBorder":"#333333","edgeLabelBackground":"#ffffff","actorBkg":"#ffffff","actorBorder":"#111111","actorTextColor":"#111111","actorLineColor":"#b77777","signalColor":"#e05252","signalTextColor":"#e05252","labelBoxBkgColor":"#ffffff","labelBoxBorderColor":"#111111","labelTextColor":"#111111","noteBkgColor":"#eeeeee","noteBorderColor":"#333333","noteTextColor":"#111111","activationBkgColor":"#eeeeee","activationBorderColor":"#111111","sequenceNumberColor":"#ffffff","attributeBackgroundColorOdd":"#ffffff","attributeBackgroundColorEven":"#eeeeee"}}}%%
 flowchart TD
-    A["Start here"] --> B{"How do you want to use HydroGrid?"}
+    A["Start here"] --> B{"How do you want to use FloodVeya?"}
     B -->|"Just explore"| C["Open hosted demo"]
     B -->|"Run locally"| D["Install Git and Docker"]
     B -->|"Develop code"| E["Install Java 21, Maven and Node 24"]
@@ -1460,7 +1470,7 @@ flowchart TD
 
 | Path | Who should choose it? | Entry point |
 | --- | --- | --- |
-| **A — Hosted demo** | Judges and visitors | [Open HydroGrid](https://hydrogrid-response.vercel.app/) |
+| **A — Hosted demo** | Judges and visitors | [Open FloodVeya](https://floodveya-response.vercel.app/) |
 | **B — Docker** | First-time local users | [Steps 1–5](#step-1--install-the-required-tools) |
 | **C — Native development** | Developers editing source | [Step 7](#step-7--run-frontend-and-backend-separately) |
 | **D — Extended infrastructure** | Developers evaluating streaming or telemetry | [Steps 6 and 8](#step-6--enable-kafka-and-redis-optional) |
@@ -1490,8 +1500,8 @@ docker info
 Open a terminal in the folder where you want to keep the source.
 
 ```sh
-git clone --branch main --single-branch https://github.com/Manu577228/HydroGrid.git
-cd HydroGrid
+git clone --branch main --single-branch https://github.com/Manu577228/FloodVeya.git
+cd FloodVeya
 git status
 ```
 
@@ -1716,9 +1726,9 @@ docker compose -p hydrogrid-monitor -f compose.yaml -f compose.monitoring.yaml u
 ```
 
 - **Grafana:** [localhost:3000](http://127.0.0.1:3000/) — sign in as `admin` with your generated password.
-- **Prometheus:** [localhost:9090/targets](http://127.0.0.1:9090/targets) — verify the HydroGrid scrape target.
+- **Prometheus:** [localhost:9090/targets](http://127.0.0.1:9090/targets) — verify the FloodVeya scrape target.
 - **Jaeger:** [localhost:16686](http://127.0.0.1:16686/) — inspect recent traces.
-- **Exercise:** Submit a synthetic action, wait for scrapes, and inspect the HydroGrid dashboards.
+- **Exercise:** Submit a synthetic action, wait for scrapes, and inspect the FloodVeya dashboards.
 - **Details:** [Monitoring guide](docs/monitoring.md).
 
 ### Step 9 — Configure optional settings securely
@@ -1806,8 +1816,8 @@ docker compose -p hydrogrid-monitor -f compose.yaml -f compose.monitoring.yaml d
 ## Run the demo
 
 ```sh
-git clone --branch main --single-branch https://github.com/Manu577228/HydroGrid.git
-cd HydroGrid
+git clone --branch main --single-branch https://github.com/Manu577228/FloodVeya.git
+cd FloodVeya
 docker compose up --build -d --wait
 curl --fail http://127.0.0.1:8080/api/health
 ```
@@ -1848,7 +1858,7 @@ curl --fail http://127.0.0.1:8080/api/health
 
 <p align="center"><img src="docs/assets/readme-v3/note-safety.svg" width="100%" alt="Note"></p>
 
-- HydroGrid is a practice tool. Use official emergency services for actual incidents. Dispatch, flood depth, closure polygons, and the exercise shelter register are synthetic.
+- FloodVeya is a practice tool. Use official emergency services for actual incidents. Dispatch, flood depth, closure polygons, and the exercise shelter register are synthetic.
 - The sourced map covers a bounded part of central Bengaluru. Modeled weather and published bulletins have independent update cadences. The authenticated traffic source can return no recent reports. Use the issuing authorities for live safety decisions.
 - Citizen accounts lack email verification and password recovery. Private operator enrollment requires local administrator configuration. Free hosting can sleep. The benchmark and isolated load checks establish prototype behavior.
 - Production extension would require authorized event feeds and operators, verified identity recovery and retention policies, and field validation with an agency. [Security and residual risks](docs/security.md) · [Data attribution and roadmap](docs/attribution.md)
@@ -1859,7 +1869,9 @@ curl --fail http://127.0.0.1:8080/api/health
 
 ## Copyright and credits
 
-### HydroGrid in six languages
+<a id="hydrogrid-in-six-languages"></a>
+
+### FloodVeya in six languages
 
 | Language | *Every SOS counts* | *What it is* | *What it is not* |
 | --- | --- | --- | --- |
@@ -1888,7 +1900,7 @@ All fonts are embedded as subsets inside the SVGs (GitHub blocks external web fo
 </details>
 
 - **© 2026 Manu Bharadwaj.**
-- HydroGrid’s original code, documentation, and project assets are available under the [MIT License](LICENSE).
+- FloodVeya’s original code, documentation, and project assets are available under the [MIT License](LICENSE).
 - You can use, modify, and share them, including commercially, while keeping the copyright and license notices.
 - The creator portrait has separate display permission. [Copyright and asset notices](COPYRIGHT.md)
 
@@ -1896,7 +1908,7 @@ All fonts are embedded as subsets inside the SVGs (GitHub blocks external web fo
 - Open-Meteo, NDMA SACHET, and Bengaluru Traffic Police via IUDX retain their respective terms.
 - The landing artwork is an illustration. [Source attribution and acknowledgments](docs/attribution.md)
 
-[Live HydroGrid](https://hydrogrid-response.vercel.app/) · [Render fallback](https://hydrogrid-demo-7v9f.onrender.com/) · [Public repository](https://github.com/Manu577228/HydroGrid) · [Codex Evidence Pack](docs/evidence/CODEX_EVIDENCE_PACK.md) · [Final checklist](docs/submission-checklist.md)
+[Live FloodVeya](https://floodveya-response.vercel.app/) · [Render fallback](https://hydrogrid-demo-7v9f.onrender.com/) · [Public repository](https://github.com/Manu577228/FloodVeya) · [Codex Evidence Pack](docs/evidence/CODEX_EVIDENCE_PACK.md) · [Final checklist](docs/submission-checklist.md)
 
 ---
 

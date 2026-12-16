@@ -1,6 +1,6 @@
-# HydroGrid 2.0 release notes and evidence
+# FloodVeya 2.0 release notes and evidence
 
-HydroGrid pairs an authentic, isolated disaster response exercise with sourced public conditions and private test workspaces. Open the [live landing page](https://hydrogrid-demo-7v9f.onrender.com/), choose **Start interactive demo**, and follow the [four-minute walkthrough](demo.md). No signup is needed for a practice SOS.
+FloodVeya pairs an authentic, isolated disaster response exercise with sourced public conditions and private test workspaces. Open the [live landing page](https://hydrogrid-demo-7v9f.onrender.com/), choose **Start interactive demo**, and follow the [four-minute walkthrough](demo.md). No signup is needed for a practice SOS.
 
 ## Lifecycle
 
@@ -63,7 +63,7 @@ A final browser pass caught a dashboard query formatting bug and contrast and la
 
 Measured on warm local Docker services with three fresh 1440 px Chromium contexts per view and service workers disabled. Median time from navigation start to the first visible page heading, review action, or dashboard KPI was 94 ms for the baseline landing, 63 ms for the 2.0 landing, 875 ms for the baseline command center, 873 ms for the 2.0 command center, and 881 ms for the new dashboard. These are local readiness measurements. The production build reported 157.14 kB gzip for its main JavaScript chunk and 17.37 kB gzip for the lazy dashboard chunk.
 
-The three [benchmark scenarios](benchmarks.md) were rerun on 2.0. Seed 1337 still served 14 of 14 critical incidents under HydroGrid and 13 of 14 under FIFO, with average simulated response times of 34.16 and 33.72 minutes respectively. Seed 7 still left four more incidents unserved under HydroGrid.
+The three [benchmark scenarios](benchmarks.md) were rerun on 2.0. Seed 1337 still served 14 of 14 critical incidents under FloodVeya and 13 of 14 under FIFO, with average simulated response times of 34.16 and 33.72 minutes respectively. Seed 7 still left four more incidents unserved under FloodVeya.
 
 ## Scope and known limitations
 
