@@ -19,9 +19,9 @@ Open [the local app](http://127.0.0.1:8080/) or the [exercise command center](ht
 Use an independent Compose project when running beside another copy.
 
 ```sh
-FLOODVEYA_PORT=8088 docker compose -p hydrogrid-audit up -d --build --wait
+FLOODVEYA_PORT=8088 docker compose -p floodveya-audit up -d --build --wait
 curl --fail http://127.0.0.1:8088/api/health
-FLOODVEYA_PORT=8088 docker compose -p hydrogrid-audit down
+FLOODVEYA_PORT=8088 docker compose -p floodveya-audit down
 ```
 
 Compose `down` stops the project and retains its database. A deliberate `down -v` deletes that project's local data. Check the project name before removing any volumes.
@@ -31,7 +31,7 @@ Compose `down` stops the project and retains its database. A deliberate `down -v
 Use a JDK 21, Maven 3.9+, and Node.js 24. In the repository root, start the database with the development overlay, which adds a loopback binding for port 5433.
 
 ```sh
-docker compose -p hydrogrid-dev -f compose.yaml -f compose.development.yaml up -d --wait db
+docker compose -p floodveya-dev -f compose.yaml -f compose.development.yaml up -d --wait db
 ```
 
 In a second terminal run the API on port 8081, passing the same local password as the selected Compose database. In a third terminal start the UI on port 5173. Use the exact Vite origin in your browser for cookie-based citizen authentication.
@@ -47,7 +47,7 @@ npm ci
 npm run dev
 ```
 
-Open [the Vite development app](http://127.0.0.1:5173/). Vite proxies `/api` and `/ws` to the backend at `http://localhost:8081` and allows `FLOODVEYA_API_URL` to override its target. Use the release container for offline and service-worker verification. Stop development servers with Ctrl+C and run `docker compose -p hydrogrid-dev -f compose.yaml -f compose.development.yaml down` from the repository root.
+Open [the Vite development app](http://127.0.0.1:5173/). Vite proxies `/api` and `/ws` to the backend at `http://localhost:8081` and allows `FLOODVEYA_API_URL` to override its target. Use the release container for offline and service-worker verification. Stop development servers with Ctrl+C and run `docker compose -p floodveya-dev -f compose.yaml -f compose.development.yaml down` from the repository root.
 
 ## Automated checks
 
@@ -70,9 +70,9 @@ export FLOODVEYA_TEST_FIELD_ACCESS_CODE="$FLOODVEYA_FIELD_ACCESS_CODE"
 export FLOODVEYA_TEST_OPERATOR_CODE="hydrogrid-local-fixture-operator-code-only"
 operator_digest=$(printf '%s' "$FLOODVEYA_TEST_OPERATOR_CODE" | openssl dgst -sha256 -r | cut -d ' ' -f 1)
 export FLOODVEYA_OPERATOR_ACCOUNTS="qa-operator:COORDINATOR:$operator_digest"
-FLOODVEYA_PORT=8088 docker compose -p hydrogrid-audit up -d --build --wait
+FLOODVEYA_PORT=8088 docker compose -p floodveya-audit up -d --build --wait
 (cd e2e && FLOODVEYA_BASE_URL=http://127.0.0.1:8088 npm test)
-FLOODVEYA_PORT=8088 docker compose -p hydrogrid-audit down
+FLOODVEYA_PORT=8088 docker compose -p floodveya-audit down
 ```
 
 Keep production configuration in the platform secret store. Use `FLOODVEYA_DB_PASSWORD` to select a local Compose database password before first initialization, and a stable `FLOODVEYA_JWT_SECRET` of at least 32 UTF-8 bytes only when local signing must survive a restart. See [deployment configuration](deployment.md) and [private operations setup](operations.md).
