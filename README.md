@@ -448,24 +448,6 @@ Approve the named peer if desired, inspect the developer log for invocation and 
 - Raw LLM tool-call traces, behavior under nonzero hosted closures, independent signed-out access and external peer interoperability remain unverified.
 - Screenshots show the actual developer session, not proof of every runtime behavior.
 
-### Screenshot evidence — real browser session
-
-<p align="center"><img src="docs/assets/readme-v3/cognizant/section-06.svg" width="100%" alt="Original browser evidence — Cognizant edition"></p>
-
-Developer captures from 10 December 2026 (IST), showing the deployed Cognizant edition with a real model and its connected tools. [Original captures and evidence notes](docs/evidence/cognizant/README.md).
-
-<p align="center"><img src="docs/evidence/cognizant/01-real-llm-road-status.webp" width="100%" alt="Real LLM connection and exercise road-status response"></p>
-
-<p align="center"><em>Figure 1 — Real LLM connection and exercise road-status response.</em></p>
-
-<p align="center"><img src="docs/evidence/cognizant/02-browser-interface.webp" width="100%" alt="Agentic Desk browser interface and connected website actions"></p>
-
-<p align="center"><em>Figure 2 — Agentic Desk browser interface and connected website actions.</em></p>
-
-<p align="center"><img src="docs/evidence/cognizant/03-exact-route-result.webp" width="100%" alt="Exact N01 to N08 route comparison — 7.76 minutes in both scenarios"></p>
-
-<p align="center"><em>Figure 3 — Exact N01 to N08 route comparison — 7.76 minutes in both scenarios.</em></p>
-
 ### Competition scope
 
 <p align="center"><img src="docs/assets/readme-v3/cognizant/section-07.svg" width="100%" alt="Competition scope — Cognizant edition"></p>
