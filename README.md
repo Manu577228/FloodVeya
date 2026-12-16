@@ -66,6 +66,7 @@
 | --- | --- |
 | Try the product | [Live exercise](https://floodveya-response.vercel.app/) · [90-second walkthrough](#experience-floodveya-in-90-seconds) |
 | Product walkthrough | [Judge guide](docs/demo.md) |
+| Narrated product demo | [Watch the 2:18 FloodVeya walkthrough on Vimeo](https://vimeo.com/1255932519) · Avni voice-over |
 | Test the agent | [Agentic AI Desk](https://floodveya-agentic-desk.vercel.app/) · [Access instructions](#public-navigation-and-judge-access--11-december-2026-ist) (visitor's own Groq API key required) |
 | Review technical depth | [12 animated algorithms](#algorithmic-engineering-and-decision-intelligence) · [Architecture](#system-architecture) |
 | Check measured results | [Scientific benchmark](#scientific-benchmark) · [Security and tests](#security-privacy-and-test-evidence) |
