@@ -1720,8 +1720,8 @@ flowchart LR
 Use a separate local project; stop other services occupying the same ports first. Generate local credentials once and retain them for restarts.
 
 ```sh
-export HYDROGRID_MONITORING_TOKEN="$(openssl rand -hex 32)"
-export HYDROGRID_GRAFANA_PASSWORD="$(openssl rand -hex 24)"
+export FLOODVEYA_MONITORING_TOKEN="$(openssl rand -hex 32)"
+export FLOODVEYA_GRAFANA_PASSWORD="$(openssl rand -hex 24)"
 docker compose -p floodveya-monitor -f compose.yaml -f compose.monitoring.yaml up -d --build --wait
 ```
 
