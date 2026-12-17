@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://drive.google.com/file/d/1ZnH-L6derFLStiwo7Udxi1LEmRLOdH8g/view?usp=drive_link"><img src="docs/assets/readme-v4/demo-video.svg" width="640" alt="Demo Video — watch the FloodVeya 3.0 product walkthrough on Google Drive"></a>
+  <a href="https://drive.google.com/file/d/1Or-HNaM6qcOcM99AqurR5W7DsMm9QQcV/view?usp=drive_link"><img src="docs/assets/readme-v4/demo-video.svg" width="640" alt="Demo Video — watch the FloodVeya 3.0 product walkthrough on Google Drive"></a>
 </p>
 
 <p align="center"><a href="https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml?query=branch%3Amain"><img src="https://github.com/Manu577228/FloodVeya/actions/workflows/ci.yml/badge.svg?branch=main" alt="FloodVeya checks on main"></a> <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-111827" alt="MIT License"></a> <img src="https://img.shields.io/badge/Java-21-b45309" alt="Java 21"> <img src="https://img.shields.io/badge/React-19-0369a1" alt="React 19"> <img src="https://img.shields.io/badge/PostGIS-3.5-312e81" alt="PostGIS 3.5"></p>
@@ -70,7 +70,7 @@
 | --- | --- |
 | Try the product | [Live exercise](https://floodveya-response.vercel.app/) · [90-second walkthrough](#experience-floodveya-in-90-seconds) |
 | Product walkthrough | [Judge guide](docs/demo.md) |
-| Product demo video | [Watch the FloodVeya demo on Google Drive](https://drive.google.com/file/d/1ZnH-L6derFLStiwo7Udxi1LEmRLOdH8g/view?usp=drive_link) · [2:18 narrated Vimeo walkthrough](https://vimeo.com/1255932519) (Avni voice-over) |
+| Product demo video | [Watch the FloodVeya demo on Google Drive](https://drive.google.com/file/d/1Or-HNaM6qcOcM99AqurR5W7DsMm9QQcV/view?usp=drive_link) · [2:18 narrated Vimeo walkthrough](https://vimeo.com/1255932519) (Avni voice-over) |
 | Test the agent | [Agentic AI Desk](https://floodveya-agentic-desk.vercel.app/) · [Access instructions](#public-navigation-and-judge-access--11-december-2026-ist) (visitor's own Groq API key required) |
 | Review technical depth | [12 animated algorithms](#algorithmic-engineering-and-decision-intelligence) · [Architecture](#system-architecture) |
 | Check measured results | [Scientific benchmark](#scientific-benchmark) · [Security and tests](#security-privacy-and-test-evidence) |
