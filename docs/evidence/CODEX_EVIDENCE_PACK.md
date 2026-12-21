@@ -31,8 +31,8 @@
 
 ### Final deliverable and reproducibility
 
-- [Immutable README at final media revision](https://github.com/Manu577228/FloodVeya/blob/27ba06ccaf02711cb084aa03bd5623e4acfe7ed9/PROJECT_GUIDE.md#product-demo--video-showcase) contains every numbered attachment URL, the final mapping, both original archive URLs and the external full-video destinations.
-- [Current video showcase](../../PROJECT_GUIDE.md#product-demo--video-showcase).
+- [Immutable README at final media revision](https://github.com/Manu577228/FloodVeya/blob/27ba06ccaf02711cb084aa03bd5623e4acfe7ed9/README.md#product-demo--video-showcase) contains every numbered attachment URL, the final mapping, both original archive URLs and the external full-video destinations.
+- [Current video showcase](../../README.md#product-demo--video-showcase).
 - The historical product demo (link withdrawn during rebranding) and the historical presentation (link withdrawn during rebranding). External permissions, availability and actual streaming resolution have not been independently checked.
 - Reproducible repository procedure: fetch current README and blob SHA; locate exact section; verify expected counts and unique anchors; edit only intended text; commit with current SHA to main; fetch again and compare complete content. The GitHub connector returned commit and content SHAs. No application code, hosting configuration or database was changed by these README commits.
 - For a future media audit, use ffprobe to record duration, dimensions, frame rates, codecs and file sizes; split at keyframes using stream copy rather than re-encoding; check each output against the actual upload limit; compare decoded frame/audio continuity and record SHA-256 checksums for unchanged originals. These are recommended reproducibility steps, not a claim that these exact commands or checks were executed in the historical session.
