@@ -1,6 +1,6 @@
 # Reproduce FloodVeya locally
 
-For the illustrated beginner walkthrough with twelve steps, see the [complete setup guide in the README](../README.md#complete-setup--from-zero-to-a-working-application). This page retains the detailed local fixture commands and development reference.
+For the illustrated beginner walkthrough with twelve steps, see the [complete setup guide in the README](../PROJECT_GUIDE.md#complete-setup--from-zero-to-a-working-application). This page retains the detailed local fixture commands and development reference.
 
 ## Start the release container
 
