@@ -47,6 +47,7 @@
 import { useQuery } from '@tanstack/react-query'
 import { useCallback, useEffect, useState } from 'react'
 import { ApiError } from './api'
+import { readBrandStorage, writeBrandStorage, removeBrandStorage } from './brandStorage'
 
 export type ObservationKind = 'FLOOD' | 'TRAFFIC' | 'SHELTER'
 export type OpsScope = ObservationKind | 'DISPATCH' | 'COORDINATOR' | 'TRAFFIC_VIEWER'
@@ -95,16 +96,16 @@ export type TrafficFeed = {
   }[]
 }
 
-const sessionKey = 'hydrogrid-agency-operator-session'
+const sessionKey = 'agency-operator-session'
 
 function readSession() {
-  try { return sessionStorage.getItem(sessionKey) ?? '' } catch { return '' }
+  try { return readBrandStorage(sessionStorage, sessionKey) ?? '' } catch { return '' }
 }
 
 function saveSession(token: string) {
   try {
-    if (token) sessionStorage.setItem(sessionKey, token)
-    else sessionStorage.removeItem(sessionKey)
+    if (token) writeBrandStorage(sessionStorage, sessionKey, token)
+    else removeBrandStorage(sessionStorage, sessionKey)
   } catch {
     // Browser storage can be disabled. Keep this session in memory.
   }

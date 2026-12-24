@@ -42,7 +42,7 @@ The first request after idle can take longer while Render starts the container. 
 | Setting | Role |
 | --- | --- |
 | `PORT`, `FLOODVEYA_DEMO_ENABLED` | Container listener and controlled exercise token availability. The blueprint configures port 8080 and enables the exercise. |
-| `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD` | Neon JDBC connection with TLS full verification and required channel binding, entered in the platform secret store. Flyway runs V1 through the current migration on startup. |
+| `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD` | Neon JDBC connection with TLS full verification and required channel binding, entered in the platform secret store. Use the exact Neon database name `FloodVeya` in the JDBC URL; keep the existing database role and credential. Flyway runs V1 through the current migration on startup. |
 | `FLOODVEYA_JWT_SECRET` | Stable signing secret provisioned by the platform. The application requires at least 32 UTF-8 bytes when a secret is configured. |
 | `FLOODVEYA_FIELD_ACCESS_CODE`, `FLOODVEYA_OPERATOR_ACCOUNTS` | Optional and independently authorized private access. |
 | `FLOODVEYA_IUDX_CLIENT_ID`, `FLOODVEYA_IUDX_CLIENT_SECRET` | Optional connector credentials for authorized operator viewing of Bengaluru traffic reports. |

@@ -41,9 +41,9 @@ spring:
       timeout: 500ms
       connect-timeout: 500ms
   datasource:
-    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5433/hydrogrid}
-    username: ${SPRING_DATASOURCE_USERNAME:hydrogrid}
-    password: ${SPRING_DATASOURCE_PASSWORD:hydrogrid}
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5433/${FLOODVEYA_DB_NAME:FloodVeya}}
+    username: ${SPRING_DATASOURCE_USERNAME:${FLOODVEYA_DB_USER:floodveya}}
+    password: ${SPRING_DATASOURCE_PASSWORD:${FLOODVEYA_DB_PASSWORD:floodveya-local-only}}
     hikari:
       maximum-pool-size: 6
       minimum-idle: 1

@@ -40,7 +40,7 @@ test('fleet assignments survive a simulated offline reload and send the selected
   await page.goto('/#/sos');
   const offline = page.getByRole('checkbox', { name: 'Simulate offline' });
   await expect(offline).toBeVisible();
-  const credentials = await page.evaluate(() => JSON.parse(localStorage.getItem('hydrogrid-demo-credentials')));
+  const credentials = await page.evaluate(() => JSON.parse(localStorage.getItem('floodveya-demo-credentials')));
   const login = await request.post('/api/auth/demo', {
     headers: { 'X-Demo-Session': credentials.id, 'X-Demo-Owner': credentials.owner },
     data: { role: 'COORDINATOR' },

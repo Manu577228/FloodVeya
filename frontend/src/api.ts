@@ -47,6 +47,7 @@
 import { QueryClient } from '@tanstack/react-query'
 import { Client, ReconnectionTimeMode } from '@stomp/stompjs'
 import { normalizeSimulation } from './simulationWire'
+import { readBrandStorage, writeBrandStorage } from './brandStorage'
 import type {
   Cluster, FleetAdvisory, Graph, Incident, IncidentInput, IncidentStatus, MultiUnitPlan, Recommendations, Reservation,
   Role, Route, Scenario, Severity, Shelter, Simulation, TimelineEvent, Unit,
@@ -56,7 +57,7 @@ export const client = new QueryClient({
   defaultOptions: { queries: { retry: false, staleTime: 12_000, refetchOnWindowFocus: true } },
 })
 
-const demoStorageKey = 'hydrogrid-demo-credentials'
+const demoStorageKey = 'demo-credentials'
 type DemoCredentials = { id: string; owner: string; legacyId?: string }
 
 export function uuid() {
@@ -68,7 +69,7 @@ export function uuid() {
 }
 
 export function getDemoCredentials(): DemoCredentials {
-  const stored = localStorage.getItem(demoStorageKey)
+  const stored = readBrandStorage(localStorage, demoStorageKey)
   if (stored) {
     try {
       const parsed = JSON.parse(stored) as DemoCredentials
@@ -77,10 +78,10 @@ export function getDemoCredentials(): DemoCredentials {
       // A corrupted credential cannot safely open an existing workspace.
     }
   }
-  const legacyId = localStorage.getItem('hydrogrid-demo-session') ?? undefined
+  const legacyId = readBrandStorage(localStorage, 'demo-session') ?? undefined
   const owner = Array.from(crypto.getRandomValues(new Uint8Array(32)), (byte) => byte.toString(16).padStart(2, '0')).join('')
   const credentials = { id: uuid(), owner, legacyId }
-  localStorage.setItem(demoStorageKey, JSON.stringify(credentials))
+  writeBrandStorage(localStorage, demoStorageKey, JSON.stringify(credentials))
   return credentials
 }
 
@@ -92,11 +93,11 @@ export class ApiError extends Error {
 
 const tokens = new Map<Role, { value: string; refreshAt: number }>()
 const logins = new Map<Role, Promise<string>>()
-let simulatedOffline = localStorage.getItem('hydrogrid-no-network') === 'true'
+let simulatedOffline = readBrandStorage(localStorage, 'no-network') === 'true'
 
 export function setSimulatedOffline(next: boolean) {
   simulatedOffline = next
-  localStorage.setItem('hydrogrid-no-network', String(next))
+  writeBrandStorage(localStorage, 'no-network', String(next))
   window.dispatchEvent(new Event('floodveya-network'))
 }
 
