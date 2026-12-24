@@ -48,8 +48,9 @@ import { useEffect, useRef, useState } from 'react'
 import { useQuery } from '@tanstack/react-query'
 import { ApiError, isSimulatedOffline, uuid } from './api'
 import { type DeviceFix, fixFreshness } from './deviceLocation'
+import { readBrandStorage, writeBrandStorage, removeBrandStorage } from './brandStorage'
 
-const key = 'hydrogrid-field-access'
+const key = 'field-access'
 export type FieldPosition = Pick<DeviceFix, 'lat' | 'lng' | 'accuracy'> & {
   id: string
   label: string
@@ -98,7 +99,7 @@ function coordinates({ lat, lng, accuracy }: DeviceFix) {
 }
 
 export function useFieldWorkspace(fix?: DeviceFix) {
-  const [token, setToken] = useState(() => sessionStorage.getItem(key) ?? '')
+  const [token, setToken] = useState(() => readBrandStorage(sessionStorage, key) ?? '')
   const [board, setBoard] = useState<FieldBoard>()
   const [updated, setUpdated] = useState<number>()
   const [boardFailed, setBoardFailed] = useState(false)
@@ -125,7 +126,7 @@ export function useFieldWorkspace(fix?: DeviceFix) {
 
   function endSession(text = '') {
     active.current = false
-    sessionStorage.removeItem(key)
+    removeBrandStorage(sessionStorage, key)
     pendingReport.current = null
     epoch.current += 1
     setToken('')
@@ -231,7 +232,7 @@ export function useFieldWorkspace(fix?: DeviceFix) {
     try {
       const { token: access } = await (await request('access', { method: 'POST', body: { code } })).json() as { token: string }
       if (!access) throw new Error('Workspace access failed.')
-      sessionStorage.setItem(key, access)
+      writeBrandStorage(sessionStorage, key, access)
       setBoardFailed(false)
       setToken(access)
       return true

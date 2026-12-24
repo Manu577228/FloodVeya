@@ -61,7 +61,7 @@ function event(inbox, id) {
 }
 function receipts(id) {
   return execFileSync('docker', ['compose', '-p', project, '-f', 'compose.yaml', '-f', 'compose.scaling.yaml',
-    'exec', '-T', 'db', 'psql', '-U', 'hydrogrid', '-d', 'hydrogrid', '-Atc',
+    'exec', '-T', 'db', 'sh', '-c', 'exec psql -U "$POSTGRES_USER" -d "$POSTGRES_DB" -Atc "$1"', 'sh',
     "SELECT r.instance_id FROM realtime_delivery_receipts r JOIN realtime_outbox e ON e.id=r.event_id WHERE e.entity_id='" + id + "' AND e.event_type='SOS_REPORTED' ORDER BY r.instance_id"],
     { env, encoding: 'utf8', timeout: 10000 }).trim().split('\n').filter(Boolean);
 }

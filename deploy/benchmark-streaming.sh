@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 dc() { docker compose -f compose.yaml -f compose.streaming.yaml "$@"; }
-sql() { dc exec -T db psql -X -v ON_ERROR_STOP=1 -U hydrogrid -d hydrogrid -Atc "$1"; }
+sql() { dc exec -T db sh -c 'exec psql -X -v ON_ERROR_STOP=1 -U "$POSTGRES_USER" -d "$POSTGRES_DB" -Atc "$1"' sh "$1"; }
 mkdir -p streaming-results
 # Same host, image and endpoint; sequential runs, not a randomized experiment.
 probe() {

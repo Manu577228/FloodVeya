@@ -33,7 +33,7 @@ async function openOfflinePage(page, path, title) {
 }
 
 async function demoWorkspace(page, request) {
-  const session = await page.evaluate(() => JSON.parse(localStorage.getItem('hydrogrid-demo-credentials')));
+  const session = await page.evaluate(() => JSON.parse(localStorage.getItem('floodveya-demo-credentials')));
   const coordinator = await request.post('/api/auth/demo', {
     headers: { 'X-Demo-Session': session.id, 'X-Demo-Owner': session.owner },
     data: { role: 'COORDINATOR' },

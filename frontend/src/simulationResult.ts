@@ -23,13 +23,14 @@ import { skipToken, useQuery } from '@tanstack/react-query'
 import { client } from './api'
 import type { Simulation } from './types'
 import { normalizeSimulation } from './simulationWire'
+import { readBrandStorage, writeBrandStorage, removeBrandStorage } from './brandStorage'
 
 const queryKey = ['simulation', 'latest']
-const storageKey = 'hydrogrid-last-benchmark'
+const storageKey = 'last-benchmark'
 
 function readSavedBenchmark(): Simulation | undefined {
   try {
-    const raw = localStorage.getItem(storageKey)
+    const raw = readBrandStorage(localStorage, storageKey)
     if (!raw) return
     const decoded = JSON.parse(raw) as Simulation | null
     if (!decoded) return
@@ -52,8 +53,8 @@ export function saveLatestSimulation(result: Simulation) {
   client.setQueryData(queryKey, result)
   try {
     const serialized = JSON.stringify(result)
-    if (serialized.length < 1_000_000) localStorage.setItem(storageKey, serialized)
-    else localStorage.removeItem(storageKey)
+    if (serialized.length < 1_000_000) writeBrandStorage(localStorage, storageKey, serialized)
+    else removeBrandStorage(localStorage, storageKey)
   } catch {
     // The result remains available for this tab and can still be exported.
   }

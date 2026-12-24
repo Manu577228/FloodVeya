@@ -51,7 +51,7 @@ test('keyboard dismissal restores theme focus and a failed Copilot prompt can be
 test('a real multi-unit fleet plan requires accessible confirmation before assignment', async ({ page, request }) => {
   await page.goto('/#/command');
   await expect(page.getByRole('button', { name: 'Review selected report' })).toBeVisible();
-  const { id, owner } = await page.evaluate(() => JSON.parse(localStorage.getItem('hydrogrid-demo-credentials')));
+  const { id, owner } = await page.evaluate(() => JSON.parse(localStorage.getItem('floodveya-demo-credentials')));
   const roleHeaders = async (role) => {
     const response = await request.post('/api/auth/demo', {
       headers: { 'X-Demo-Session': id, 'X-Demo-Owner': owner },

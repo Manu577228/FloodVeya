@@ -49,6 +49,7 @@ import { ArrowUpRight, Bell, Check, CircleAlert, X } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { api, client, getSession } from '../api'
+import { readBrandStorage, writeBrandStorage } from '../brandStorage'
 import { useNetwork } from '../network'
 import type { QueueRecord, Simulation, TimelineEvent } from '../types'
 import { Button, Modal, timestamp } from './ui'
@@ -69,7 +70,7 @@ const activity: Record<string, { title: string; kind: NoticeKind; href: string; 
 
 function readIds(key: string): Set<string> {
   try {
-    const ids = JSON.parse(localStorage.getItem(key) ?? '[]')
+    const ids = JSON.parse(readBrandStorage(localStorage, key) ?? '[]')
     if (Array.isArray(ids)) return new Set(ids.filter((id) => typeof id === 'string'))
   } catch { /* use in-memory state */ }
   return new Set()
@@ -88,7 +89,7 @@ function noticeFor(event: TimelineEvent, critical: Set<string>): Notice[] {
 
 export function NotificationCenter({ queue }: { queue: QueueRecord[] }) {
   const { offline, live } = useNetwork()
-  const key = 'hydrogrid-notifications-' + getSession()
+  const key = 'notifications-' + getSession()
   const [read, setRead] = useState(() => readIds(key))
   const [open, setOpen] = useState(false)
   const [filter, setFilter] = useState('all')
@@ -158,7 +159,7 @@ export function NotificationCenter({ queue }: { queue: QueueRecord[] }) {
     setRead((current) => {
       const next = new Set(current)
       ids.forEach((id) => value ? next.add(id) : next.delete(id))
-      try { localStorage.setItem(key, JSON.stringify([...next].slice(-200))) } catch { /* use in-memory state */ }
+      try { writeBrandStorage(localStorage, key, JSON.stringify([...next].slice(-200))) } catch { /* use in-memory state */ }
       return next
     })
   }

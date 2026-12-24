@@ -35,6 +35,7 @@ jobs:
           node-version: "24"
           cache: npm
           cache-dependency-path: e2e/package-lock.json
+      - run: node --test frontend/tests/brandStorage.test.mjs
       - run: npm ci
         working-directory: e2e
       - run: npx playwright install --with-deps chromium

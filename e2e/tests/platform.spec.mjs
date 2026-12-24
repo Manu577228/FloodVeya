@@ -47,7 +47,7 @@ test('the dashboard reacts to committed exercise events and supports chart and s
   const controls = page.getByRole('region', { name: 'Dashboard controls' });
   await expect(controls.getByText('Live workspace', { exact: true })).toBeVisible();
 
-  const { id, owner } = await page.evaluate(() => JSON.parse(localStorage.getItem('hydrogrid-demo-credentials')));
+  const { id, owner } = await page.evaluate(() => JSON.parse(localStorage.getItem('floodveya-demo-credentials')));
   const login = await request.post('/api/auth/demo', {
     headers: { 'X-Demo-Session': id, 'X-Demo-Owner': owner }, data: { role: 'CITIZEN' },
   });

@@ -14,7 +14,9 @@ curl --fail --silent --show-error --retry 25 --retry-delay 2 --retry-all-errors 
   http://127.0.0.1:8080/api/health
 ```
 
-Open [the local app](http://127.0.0.1:8080/) or the [exercise command center](http://127.0.0.1:8080/#/command). From the landing page choose **Start interactive demo**. Health returns `{"status":"UP","synthetic":true}` when the application can read the seeded spatial tables. Flyway applies migrations on startup. The default Compose configuration creates a named database volume and publishes only the app on loopback. The ordinary exercise works with the built-in local database settings and an ephemeral signing key.
+Open [the local app](http://127.0.0.1:8080/) or the [exercise command center](http://127.0.0.1:8080/#/command). From the landing page choose **Start interactive demo**. Health returns `{"status":"UP","synthetic":true}` when the application can read the seeded spatial tables. Flyway applies migrations on startup. The default Compose configuration creates a named database volume and publishes only the app on loopback. The ordinary exercise works with the built-in local database settings and an ephemeral signing key. New local volumes use database `FloodVeya` and role `floodveya`.
+
+Existing volumes must keep their original database, role, and password unless you explicitly migrate them. Set `FLOODVEYA_DB_NAME`, `FLOODVEYA_DB_USER` and `FLOODVEYA_DB_PASSWORD` to the values used when that volume was initialized (for a pre-rebrand volume, the old database and role may be `hydrogrid`). The same variables apply to standalone Spring development. Do not delete an existing volume to apply a name change.
 
 Use an independent Compose project when running beside another copy.
 
@@ -38,7 +40,7 @@ In a second terminal run the API on port 8081, passing the same local password a
 
 ```sh
 cd backend
-PORT=8081 SPRING_DATASOURCE_PASSWORD="${FLOODVEYA_DB_PASSWORD:-floodveya-local-only}" mvn spring-boot:run
+PORT=8081 mvn spring-boot:run
 ```
 
 ```sh

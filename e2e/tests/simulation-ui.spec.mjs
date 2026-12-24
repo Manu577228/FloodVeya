@@ -10,7 +10,7 @@ test('analytics restores the latest simulation after a direct offline visit', as
   const table = comparison.getByRole('table', { name: 'Dispatch outcomes for simulation seed 42' });
   await expect(table.getByRole('columnheader', { name: 'FloodVeya 3.0', exact: true })).toBeVisible();
 
-  await page.evaluate(() => localStorage.setItem('hydrogrid-no-network', 'true'));
+  await page.evaluate(() => localStorage.setItem('floodveya-no-network', 'true'));
   await page.goto('/#/analytics');
   await page.reload();
   await expect(table).toBeVisible();
