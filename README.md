@@ -669,7 +669,7 @@ sequenceDiagram
 
 ## System architecture
 
-![system architecture — illustrated execution trace](docs/assets/readme-v3/visual-system-architecture.svg)
+[![system architecture — illustrated execution trace](docs/assets/readme-v3/visual-system-architecture.svg)](docs/assets/readme-v3/visual-system-architecture.gif)
 
 
 <details>
