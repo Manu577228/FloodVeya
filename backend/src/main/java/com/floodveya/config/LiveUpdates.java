@@ -97,7 +97,7 @@ public class LiveUpdates {
         }
     }
 
-    @Scheduled(initialDelayString = "PT1M", fixedDelayString = "PT1M")
+    @Scheduled(initialDelayString = "${FLOODVEYA_OUTBOX_CLEANUP_DELAY:PT30M}", fixedDelayString = "${FLOODVEYA_OUTBOX_CLEANUP_DELAY:PT30M}")
     public void expire() {
         db.sql("""
                 DELETE FROM realtime_outbox
