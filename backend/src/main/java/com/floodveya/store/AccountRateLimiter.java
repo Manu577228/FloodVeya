@@ -50,7 +50,7 @@ public class AccountRateLimiter {
                 .param("bucket", bucket).param("maximum", axis.maximum).update() == 1;
     }
 
-    @Scheduled(initialDelayString = "PT1M", fixedDelayString = "PT1M")
+    @Scheduled(initialDelayString = "${FLOODVEYA_RATE_LIMIT_CLEANUP_DELAY:PT30M}", fixedDelayString = "${FLOODVEYA_RATE_LIMIT_CLEANUP_DELAY:PT30M}")
     public void clearExpired() {
         for (int batch = 0; batch < CLEANUP_BATCHES; batch++) {
             int deleted = database.sql("""
